@@ -6,7 +6,11 @@ Hooks.once("babele.init", (babele) => {
   });
 
   babele.registerConverters({
+    alignment: Converters.translation(),
+    effectsChanges: Converters.effectsChanges(),
     imperialToMetric: Converters.imperialToMetric(),
+    planarSubtype: Converters.translation(),
+    tableResultRange: Converters.translation(),
     tokens: Converters.tokens(),
   });
 });
@@ -24,6 +28,32 @@ function convertMetricVolume() {
 }
 
 export class Converters {
+  static translation() {
+    const converter = (value, translation) => translation ?? value;
+    converter.prepare = (value) => value;
+    converter.extract = (value) => value;
+    return converter;
+  }
+
+  static effectsChanges() {
+    const converter = (changes, translations) => {
+      if (!translations || !Array.isArray(changes)) return changes;
+
+      return changes.map((change) => {
+        const translation = translations[change?.key];
+        return translation === undefined ? change : { ...change, value: translation };
+      });
+    };
+
+    converter.extract = (changes) => {
+      if (!Array.isArray(changes)) return undefined;
+
+      return Object.fromEntries(changes.filter((change) => change?.key).map((change) => [change.key, change.value]));
+    };
+
+    return converter;
+  }
+
   static imperialToMetric() {
     return (value, translation, data) => Converters._imperialToMetric(value, translation, data);
   }
