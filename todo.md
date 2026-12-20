@@ -22,7 +22,7 @@
   - [x] Classes
   - [x] Feats
   - [x] Equipment
-  - [~] Spells
+  - [x] Spells
   - [ ] Actors
   - [ ] Monster Features
   - [ ] Content

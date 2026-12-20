@@ -100,7 +100,7 @@ export class Converters {
         converted.paces = Object.fromEntries(["air", "land", "water"].map((k) => [k, conversion.converter(value.paces[k])]));
       }
       if (value?.speeds) {
-        converted.speeds = Object.fromEntries(["air", "land", "water"].map((k) => [k, conversion.converter(value.speeds[k])]));
+        converted.speeds = Object.fromEntries(["burrow", "climb", "fly", "swim", "walk", "air", "land", "water"].map((k) => [k, conversion.converter(value.speeds[k])]));
       }
 
       const detectionModeKeys = new Set(["lightPerception", "basicSight", "seeAll", "feelTremor", "blindsight", "senseInvisibility", "seeInvisibility", "senseAll"]);
@@ -124,9 +124,9 @@ export class Converters {
     return {
       ft: { converter: Converters.footsToMeters, units: convertMetricLength() ? "m" : "ft" },
       mi: { converter: Converters.milesToMeters, units: convertMetricLength() ? "km" : "mi" },
-      mph: { converter: Converters.milesToMeters, units: convertMetricLength() ? "km/h" : "mph" },
+      mph: { converter: Converters.milesToMeters, units: convertMetricLength() ? "kph" : "mph" },
       lb: { converter: Converters.lbToKg, units: convertMetricWeight() ? "kg" : "lb" },
-      cubicFoot: { converter: Converters.pcToL, units: convertMetricVolume() ? "L" : "cubicFoot" },
+      cubicFoot: { converter: Converters.pcToL, units: convertMetricVolume() ? "liter" : "cubicFoot" },
     };
   }
 
@@ -204,3 +204,28 @@ export class Converters {
     });
   }
 }
+
+Hooks.once("init", () => {
+  if (game.i18n.lang !== "pt-BR") return;
+  const Sheet = globalThis.dnd5e?.applications?.journal?.JournalClassPageSheet;
+  if (!Sheet) return;
+
+  const re = /^(\d+)(?:st|nd|rd|th)$/;
+  const fix = (cell) => {
+    const m = typeof cell?.content === "string" ? cell.content.match(re) : null;
+    if (m) cell.content = game.i18n.format("DND5E.ORDINAL.other", { number: m[1] });
+  };
+  const fixTable = (table) => {
+    table?.headers?.flat().forEach(fix);
+    table?.rows?.forEach((row) => row?.forEach(fix));
+    return table;
+  };
+
+  for (const method of ["_getTable", "_getOptionalTable"]) {
+    const original = Sheet.prototype[method];
+    if (typeof original !== "function") continue;
+    Sheet.prototype[method] = async function (...args) {
+      return fixTable(await original.apply(this, args));
+    };
+  }
+});

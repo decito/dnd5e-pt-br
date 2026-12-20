@@ -104,13 +104,13 @@
       "converter": "structured",
       "cardinality": "many",
       "container": "keyed",
-      "keys": ["_id", "title"],
+      "keys": ["_id", "name"],
       "mapping": {
-        "title": "title",
+        "name": "name",
         "hint": "hint",
         "_variants": [
           {
-            "_when": { "path": "type", "equals": "ScaleValue" },
+            "_when": { "path": "configuration.type", "equals": "distance" },
             "distance": {
               "path": "configuration.distance",
               "converter": "imperialToMetric"
