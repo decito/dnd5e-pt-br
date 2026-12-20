@@ -55,6 +55,10 @@
         },
         "Phantasm Damage": {
           "name": "Dano Espectral"
+        },
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
         }
       },
       "effects": {
@@ -74,34 +78,19 @@
       "description": "<div><p>Pela duração, a criatura disposta que você tocar terá resistência a um tipo de dano à sua escolha: ácido, elétrico, gélido, ígneo ou trovejante.</p></div>",
       "effects": {
         "Acid Protection": {
-          "name": "Proteção contra Ácido",
-          "changes": {
-            "system.traits.dr.value": "ácido"
-          }
+          "name": "Proteção contra Ácido"
         },
         "Cold Protection": {
-          "name": "Proteção contra Gélido",
-          "changes": {
-            "system.traits.dr.value": "gélido"
-          }
+          "name": "Proteção contra Gélido"
         },
         "Fire Protection": {
-          "name": "Proteção contra Ígneo",
-          "changes": {
-            "system.traits.dr.value": "ígneo"
-          }
+          "name": "Proteção contra Ígneo"
         },
         "Lightning Protection": {
-          "name": "Proteção contra Elétrico",
-          "changes": {
-            "system.traits.dr.value": "elétrico"
-          }
+          "name": "Proteção contra Elétrico"
         },
         "Thunder Protection": {
-          "name": "Proteção contra Trovejante",
-          "changes": {
-            "system.traits.dr.value": "trovejante"
-          }
+          "name": "Proteção contra Trovejante"
         }
       }
     },
@@ -241,7 +230,15 @@
     },
     "phbsplAnimalShap": {
       "name": "Formas Animais",
-      "description": "<p>Escolha qualquer número de criaturas dispostas que você possa ver dentro da distância da magia. Cada alvo se transforma em uma fera Grande ou menor, à sua escolha, que seja de nível de desafio 4 ou menor. Você pode escolher uma forma diferente para cada alvo. Em turnos subsequentes, você pode usar uma ação mágica para transformar os alvos novamente.</p><p>As estatísticas de jogo do alvo são substituídas pelas estatísticas da fera escolhida, mas o alvo mantém seu tipo de criatura; pontos de vida; dados de vida; alinhamento; capacidade de comunicação; e escores de Inteligência, Sabedoria e Carisma. As ações do alvo são limitadas pela anatomia da fera, e ele não pode conjurar magias. O equipamento do alvo se funde com a nova forma, e o alvo não pode usar esses equipamen­tos enquanto estiver nessa forma.</p><p>O alvo ganha um número de pontos de vida tempo­ rários igual aos pontos de vida da primeira forma que assumir. Se houver algum destes pontos de vida tempo­rários quando a magia se encerrar, eles desaparecerão. A transformação se mantém pela duração da magia ou até que o alvo use uma ação bônus para encerrá-la.</p>"
+      "description": "<p>Escolha qualquer número de criaturas dispostas que você possa ver dentro da distância da magia. Cada alvo se transforma em uma fera Grande ou menor, à sua escolha, que seja de nível de desafio 4 ou menor. Você pode escolher uma forma diferente para cada alvo. Em turnos subsequentes, você pode usar uma ação mágica para transformar os alvos novamente.</p><p>As estatísticas de jogo do alvo são substituídas pelas estatísticas da fera escolhida, mas o alvo mantém seu tipo de criatura; pontos de vida; dados de vida; alinhamento; capacidade de comunicação; e escores de Inteligência, Sabedoria e Carisma. As ações do alvo são limitadas pela anatomia da fera, e ele não pode conjurar magias. O equipamento do alvo se funde com a nova forma, e o alvo não pode usar esses equipamen­tos enquanto estiver nessa forma.</p><p>O alvo ganha um número de pontos de vida tempo­ rários igual aos pontos de vida da primeira forma que assumir. Se houver algum destes pontos de vida tempo­rários quando a magia se encerrar, eles desaparecerão. A transformação se mantém pela duração da magia ou até que o alvo use uma ação bônus para encerrá-la.</p>",
+      "activities": {
+        "Initial Transformation": {
+          "name": "Transformação Inicial"
+        },
+        "Follow Up Transformations": {
+          "name": "Transformações Seguintes"
+        }
+      }
     },
     "phbsplAnimateDea": {
       "name": "Animar Mortos",
@@ -297,7 +294,12 @@
     "phbsplAntimagicF": {
       "name": "Campo Antimagia",
       "description": "<p>Uma aura de antimagia o cerca em uma emanação de 3 metros. Ninguém pode conjurar magias, usar ações mágicas ou criar efeitos mágicos dentro da aura, e nenhum efeito, magia ou ação mágica pode alvejar ou afetar algo contido nela.As propriedades mágicas de itens mágicos não funcionam dentro da aura, nem em algo dentro dela.</p><p>As áreas de efeito criadas por magias ou outros efeitos mágicos não podem se estender para dentro da aura, e ninguém pode se teletransportar para dentro ou para fora dela, ou usar viagens planares enquanto nela. Portais se fecham temporariamente enquanto estiverem dentro da aura.</p><p>Magias correntes, exceto aquelas conjuradas por um artefato ou divindade, são suprimidas na área. Enquanto um efeito estiver suprimido ele não funciona, mas o tempo que passa suprimido conta para sua duração.</p><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Dissipar magia}</em> não tem efeito sobre a aura, e auras criadas por diferentes conjurações de <em>campo antimagia</em> não anulam umas às outras.</p>",
-      "materials": "limalha de ferro"
+      "materials": "limalha de ferro",
+      "activities": {
+        "Cast": {
+          "name": "Conjurar"
+        }
+      }
     },
     "phbsplAntipathyS": {
       "name": "Antipatia/Simpatia",
@@ -329,7 +331,8 @@
           "name": "Enfeitiçado",
           "description": "<p>A criatura &Reference[Charmed apply=false]{enfeitiçada} deve usar seu deslocamento em seus turnos para chegar o mais perto possível do alvo, movendo-se pela rota mais segura. Se a criatura estiver a até 1,5 metro do alvo, ela não pode se afastar voluntariamente. Se o alvo causar dano à criatura enfeitiçada, essa criatura poderá fazer uma salvaguarda de Sabedoria para encerrar o efeito conforme descrito abaixo.</p><p><strong>Encerrando o Efeito.</strong> Se a criatura amedrontada ou enfeitiçada terminar seu turno a mais de 36 metros de distância do alvo, a criatura faz uma salvaguarda de Sabedoria. Em uma salvaguarda bem-sucedida, a cria­tura não está mais sob o efeito do alvo. Uma criatura bem-sucedida na salvaguarda fica imune a este efeito por 1 minuto, após o qual pode ser afetada novamente.</p>"
         }
-      }
+      },
+      "target": "Enorme ou menor"
     },
     "phbsplArcaneEye0": {
       "name": "Olho Arcano",
@@ -375,7 +378,8 @@
           "name": "Animação Suspensa",
           "description": "<p>O corpo físico de cada alvo fica em estado de animação suspensa; ele fica sob a condição &Reference[Unconscious apply=false]{incons­ciente}, não precisa de comida ou ar, e não envelhece.</p>"
         }
-      }
+      },
+      "target": "você e até oito criaturas voluntárias"
     },
     "phbsplAugury0000": {
       "name": "Augúrio",
@@ -388,12 +392,6 @@
       "activities": {
         "Create Aura": {
           "name": "Criar Aura"
-        }
-      },
-      "effects": {
-        "Aura of Life": {
-          "name": "Aura de Vitalidade",
-          "description": "<p>Enquanto estiverem na aura, você e seus aliados têm Resistência a dano necrótico, e seus pontos de vida máximos não podem ser reduzidos. Se um aliado com 0 ponto de vida começar o turno dele na aura, esse aliado recupera [[/healing 1 type=healing]]{1 ponto de vida}.</p>"
         }
       }
     },
@@ -582,7 +580,24 @@
     },
     "phbsplCallLightn": {
       "name": "Convocar Relâmpagos",
-      "description": "<p>Uma nuvem de tempestade aparece em um ponto acima de você, dentro da distância da magia e que você possa ver. Ela tem a forma de um cilindro com 3 metros de altura e um raio de 18 metros.</p><p>Ao conjurar a magia, escolha um ponto que você possa ver sob a nuvem. Um raio de eletricidade parte da nuvem até esse ponto. Cada criatura a até 1,5 metro do ponto faz uma salvaguarda de Destreza, sofrendo 3d10 pontos de dano elétrico se falhar, ou metade desse dano em caso de sucesso.</p><p>Pela duração da magia, você pode executar uma ação mágica par a invocar outro raio dessa forma, tendo como alvo o mesmo ponto ou um ponto diferente.</p><p>Se você estiver ao ar livre em condições tempestuosas ao conjurar esta magia, ela lhe confere o controle sobre a tempesta de existente ao invés de criar um a nova. Sob essas condições, o dano da magia aumenta em 1d10.</p><p><strong>Usando Espaços de Magia de Círculo Superior.</strong> O dano aumenta em 1d10 para cada círculo de espaço de magia acima do 3°.</p>"
+      "description": "<p>Uma nuvem de tempestade aparece em um ponto acima de você, dentro da distância da magia e que você possa ver. Ela tem a forma de um cilindro com 3 metros de altura e um raio de 18 metros.</p><p>Ao conjurar a magia, escolha um ponto que você possa ver sob a nuvem. Um raio de eletricidade parte da nuvem até esse ponto. Cada criatura a até 1,5 metro do ponto faz uma salvaguarda de Destreza, sofrendo 3d10 pontos de dano elétrico se falhar, ou metade desse dano em caso de sucesso.</p><p>Pela duração da magia, você pode executar uma ação mágica par a invocar outro raio dessa forma, tendo como alvo o mesmo ponto ou um ponto diferente.</p><p>Se você estiver ao ar livre em condições tempestuosas ao conjurar esta magia, ela lhe confere o controle sobre a tempesta de existente ao invés de criar um a nova. Sob essas condições, o dano da magia aumenta em 1d10.</p><p><strong>Usando Espaços de Magia de Círculo Superior.</strong> O dano aumenta em 1d10 para cada círculo de espaço de magia acima do 3°.</p>",
+      "activities": {
+        "Lightning Strike": {
+          "name": "Descarga de Relâmpago",
+          "chatFlavor": "O raio atinge um ponto sob a nuvem em um raio de 1,5 m",
+          "description": "<p>Faça cair um relâmpago em um ponto sob a nuvem de tempestade. As criaturas a até 1,5 metro desse ponto fazem a salvaguarda de Destreza da magia contra 3d10 de dano elétrico.</p>",
+          "range": "Sob a nuvem de tempestade"
+        },
+        "Cast Spell": {
+          "name": "Conjurar Magia",
+          "description": "<p>Invoque uma imensa nuvem de tempestade acima de você, reunindo trovões e relâmpagos sobre o campo de batalha enquanto assume o controle da tempestade.</p>"
+        },
+        "Lightning Strike (Storm)": {
+          "name": "Descarga de Relâmpago (Tempestade)",
+          "description": "<p>Use esta atividade para uma descarga de uma conjuração intensificada pela tempestade. As criaturas a até 1,5 metro do ponto escolhido fazem a salvaguarda de Destreza da magia contra 4d10 de dano elétrico.</p>",
+          "range": "Sob a nuvem de tempestade"
+        }
+      }
     },
     "phbsplCalmEmotio": {
       "name": "Acalmar Emoções",
@@ -601,7 +616,8 @@
     "phbsplChainLight": {
       "name": "Corrente de Relâmpagos",
       "description": "<p>Você lança um raio de eletricidade em direção a um alvo que você possa ver dentro da distância da magia. Em seguida, três raios saltam do alvo na direção de até três outros alvo s à sua escolha, cada um dos quais deve estar a até 9 metros primeiro alvo. Cada alvo pode ser uma criatura ou um objeto, e só pode ser atingido por apenas um dos raios.</p><p>Cada alvo faz uma salvaguarda de Destreza, sofrendo 8d10 pontos de dano elétrico se falhar, ou metade desse dano em caso de sucesso.</p><p><strong>Usando Espaços de Magia de Círculo Superior.</strong> Um raio adicional salta do alvo inicial, atingindo outro alvo, para cada círculo de espaço de magia acima do 6°.</p>",
-      "materials": "três alfinetes de prata"
+      "materials": "três alfinetes de prata",
+      "target": "os alvos secundários devem estar a até 9 metros do alvo inicial"
     },
     "phbsplCharmMonst": {
       "name": "Enfeitiçar Monstro",
@@ -865,7 +881,8 @@
           "name": "Mudar Condições",
           "roll": "Tempo para Mudança de Clima"
         }
-      }
+      },
+      "target": "clima em um raio de 8 quilômetros"
     },
     "phbsplCounterspe": {
       "name": "Contramagia",
@@ -891,7 +908,8 @@
         "Mentally Command": {
           "name": "Comandar Mentalmente"
         }
-      }
+      },
+      "target": "cadáver de humanoide Médio ou Pequeno ou morto-vivo criado anteriormente"
     },
     "phbsplCreateorDe": {
       "name": "Criar ou Destruir Água",
@@ -974,7 +992,8 @@
     },
     "phbsplDemiplane0": {
       "name": "Semiplano",
-      "description": "<p>Você cria uma porta de sombras de tamanho Médio em uma superfície sólida que você possa ver dentro da distância da magia. Essa porta pode ser aberta e fechada, e leva a um semiplano que é uma sala vazia, um cubo de 9 metros de lado, feita de madeira ou pedra (à sua escolha).</p><p>Quando a magia termina a porta some, e quaisquer objetos dentro do semiplano permanecem lá. Criaturas também permanecem dentro do semiplano a menos que optem por ser arrastadas pela porta quando esta some, ficando sob a condição caído em um espaço desocupado mais próximo ao espaço que a porta ocupava.</p><p>Cada vez que conjurar esta magia, você pode criar um novo semiplano, ou fazer com que a porta da sombras se conecte a um semiplano que tenha criado anteriormente com essa magia. Além disso, se você conhecer a natureza e o conteúdo de um semiplano criado por uma outra criatura que conjurou esta magia, você pode fazer a porta de sombras se conectar a este semiplano ao invés do seu.</p>"
+      "description": "<p>Você cria uma porta de sombras de tamanho Médio em uma superfície sólida que você possa ver dentro da distância da magia. Essa porta pode ser aberta e fechada, e leva a um semiplano que é uma sala vazia, um cubo de 9 metros de lado, feita de madeira ou pedra (à sua escolha).</p><p>Quando a magia termina a porta some, e quaisquer objetos dentro do semiplano permanecem lá. Criaturas também permanecem dentro do semiplano a menos que optem por ser arrastadas pela porta quando esta some, ficando sob a condição caído em um espaço desocupado mais próximo ao espaço que a porta ocupava.</p><p>Cada vez que conjurar esta magia, você pode criar um novo semiplano, ou fazer com que a porta da sombras se conecte a um semiplano que tenha criado anteriormente com essa magia. Além disso, se você conhecer a natureza e o conteúdo de um semiplano criado por uma outra criatura que conjurou esta magia, você pode fazer a porta de sombras se conectar a este semiplano ao invés do seu.</p>",
+      "target": "superfície plana"
     },
     "phbsplDetectEvil": {
       "name": "Detectar o Bem e o Mal",
@@ -1029,12 +1048,19 @@
           "name": "Disfarçado",
           "description": "<p><span style=\"font-family:Signika, sans-serif\">Para descobrir que você está disfarçado, uma criatura pode usar uma ação estudar para inspecionar sua aparência, devendo ser bem-sucedida em um [[/check ability=int skill=inv]]{teste de Inteligência (Investigação)} contra sua CD para evitar magia.</span></p>"
         }
+      },
+      "activities": {
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
+        }
       }
     },
     "phbsplDisintegra": {
       "name": "Desintegrar",
       "description": "<p>Você lança um raio verde em direção a um alvo que você possa ver dentro da distância da magia. O alvo pode ser uma criatura, um objeto não mágico ou uma criação de força mágica, como a barreira criada por <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofForc]{Muralha de Energia}</em>.</p><p>Uma criatura que é alvo dessa magia faz uma salvaguarda de Destreza. Se falhar, o alvo sofre 10d6 + 40 pontos de dano energético. Se esse dano o reduzir a 0 ponto de vida, ele, juntamente com tudo que não seja mágico que ele estiver usando e carregando, se desintegra em um pó cinza. O alvo só pode ser revivido pelas magias <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplTrueResurr]{ressurreição verdadeira}</em> ou <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{desejo}</em>.</p><p>Esta magia desintegra automaticamente um objeto não mágico de tamanho Grande ou menor, ou algo criado de força mágica. Se o alvo for Enorme ou maior, a magia desintegra uma porção dele equivalente a um cubo de 3 metros.</p><p><strong>Usando Espaços de Magia de Círculo Superior.</strong> O dano aumenta em 3d6 para cada círculo de espaço de magia acima do 6°.</p>",
-      "materials": "uma magnetita e poeira"
+      "materials": "uma magnetita e poeira",
+      "target": "uma criatura, um objeto não mágico ou uma criação de energia mágica"
     },
     "phbsplDispelEvil": {
       "name": "Dissipar o Bem e o Mal",
@@ -1111,7 +1137,8 @@
         "Deafened": {
           "name": "Surdo"
         }
-      }
+      },
+      "target": "cada criatura à sua escolha dentro do alcance"
     },
     "phbsplDominateBe": {
       "name": "Dominar Fera",
@@ -1357,7 +1384,8 @@
           "name": "Adoecido",
           "description": "<p>O alvo fica sob a condição [Poisoned apply=false]{envenenado}.</p>"
         }
-      }
+      },
+      "target": "não pode escolher uma criatura que tenha sido bem-sucedida em uma salvaguarda contra esta conjuração"
     },
     "phbsplFabricate0": {
       "name": "Fabricar",
@@ -1420,15 +1448,6 @@
       "activities": {
         "Summon Steed": {
           "name": "Convocar Montaria"
-        },
-        "Summon Flying Steed": {
-          "name": "Convocar Montaria Voadora"
-        }
-      },
-      "effects": {
-        "Flying Steed": {
-          "name": "Montaria Voadora",
-          "description": "<p>A montaria tem deslocamento de voo de 18 m quando convocada utilizando um espaço de magia de 4º círculo ou maior.</p>"
         }
       }
     },
@@ -1439,7 +1458,8 @@
     "phbsplFindthePat": {
       "name": "Encontrar o Caminho",
       "description": "<p>Você compreende magicamente a rota física mais direta para um local que você nomeia. Você deve ser familiarizado com o local, e a magia falha se você nomear um destino em outro plano de existência, um destino itinerante (como uma fortaleza móvel) ou um destino não específico (como “o covil de um dragão verde”).</p><p>Pela duração da magia, se você estiver no mesmo plano de existência do destino, você sabe quão longe e em qual direção ele está. Sempre que se deparar com uma escolha de caminhos em sua jornada até lá, você saberá qual o caminho mais direto.</p>",
-      "materials": "um conjunto de ferramentas divinatórias, como cartas ou runas, no valor de 100 PO ou mais"
+      "materials": "um conjunto de ferramentas divinatórias, como cartas ou runas, no valor de 100 PO ou mais",
+      "target": "deve conhecer o local"
     },
     "phbsplFingerofDe": {
       "name": "Dedo da Morte",
@@ -1469,6 +1489,16 @@
         "Chill Shield": {
           "name": "Escudo Frio",
           "description": "<p>Sempre que uma criatura a até 1,5 metro de você atingi-lo com um ataque corpo a corpo, o atacante sofre [[/damage 2d8 type=cold]]{2d8 pontos de dano gélido}.</p>"
+        }
+      },
+      "activities": {
+        "Cast Spell": {
+          "name": "Conjurar Magia"
+        },
+        "Flame Eruption": {
+          "name": "Erupção de Chamas",
+          "condition": "uma criatura a até 1,5 metro acerta você com um ataque corpo a corpo",
+          "target": "criatura atacante"
         }
       }
     },
@@ -1548,7 +1578,8 @@
           "condition": "criatura de um tipo escolhido entra na área da magia pela primeira vez em um turno ou termina seu turno ali",
           "range": "dentro da área da magia"
         }
-      }
+      },
+      "target": "3.700 metros quadrados até uma altura de 9 metros"
     },
     "phbsplForcecage0": {
       "name": "Cárcere de Energia",
@@ -1701,7 +1732,8 @@
     "phbsplGuardsandW": {
       "name": "Proteger Fortaleza",
       "description": "<p>Você cria uma proteção sobre uma área de até 225 metros quadrados de espaço terrestre. A área protegida pode ter até 6 metros de altura e você pode moldá-Ia como um quadrado de 15 metros, 100 quadrados contíguos de 1,5 metro ou 25 quadrados contíguos de 3 metros.</p><p>Ao conjurar esta magia, você pode especificar indivíduos que não são afetados pelos efeitos dela. Você também pode especificar uma senha que, quando falada em voz alta a até 1,5 m da área protegida, torna o locutor imune a seus efeitos.</p><p>A área protegida é afetada pelos efeitos listados adiante. <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Dissipar magia}</em> não tem efeito sobre <em>proteger fortaleza</em>, mas cada um dos efeitos a seguir pode ser dissipado. Se todos os quatro forem dissipados, <em>proteger fortaleza</em> termina. Se você lançar esta magia diariamente durante 365 dias na mesma área, ela durará até que todos os seus efeitos sejam dissipados.</p><p><strong>Corredores.</strong> Névoa preenche todos os corredores protegidos, tornando-os totalmente obscurecidos. Além disso, em cada cruzamento ou passagem ramificada que ofereça uma opção de direção, há 50% de chance de que uma criatura que não seja você acredite estar indo na direção oposta à que escolheu.</p><p><strong>Portas.</strong> Todas as portas na área protegida são magicamente trancadas, como se tivessem sido seladas pela magia <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplArcaneLock]{tranca arcana}</em>. Além disso, você pode cobrir até dez portas com uma ilusão para fazê-las parecerem seções simples de parede.</p><p><strong>Escadas.</strong> Teias preenchem todas as escadas da área protegida de cima a baixo, como na magia <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]{teia}</em>. Esses fios se regeneram em 10 minutos se forem destruídos enquanto durar <em>proteger fortaleza</em>.</p><p><strong>Outros Efeitos Mágicos. </strong>Coloque um dos seguintes efeitos mágicos dentro da área protegida:</p><ul><li><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{Luzes dançantes}</em> em quatro corredores, com uma programação simples que faz com que as luzes se repitam enquanto <em>proteger fortaleza</em> durar.</li><li><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMouth]{Boca encantada}</em> em dois locais.</li><li><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nuvem fétida}</em> em dois locais (os vapores retornam em 10 minutos se forem dispersos enquanto <em>proteger fortaleza</em> durar).</li><li><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Lufada de vento}</em> em um corredor ou sala (o vento sopra continuamente pela duração da magia).</li><li><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSuggestion]{Sugestão}</em> em um quadrado de 1,5 metro; qualquer criatura que entrar nesse quadrado recebe a sugestão mentalmente.</li></ul>",
-      "materials": "uma vareta de prata no valor de 10 PO ou mais"
+      "materials": "uma vareta de prata no valor de 10 PO ou mais",
+      "target": "até 225 metros quadrados de área de piso"
     },
     "phbsplGuidance00": {
       "name": "Orientação",
@@ -1786,7 +1818,16 @@
     "phbsplHallucinat": {
       "name": "Terreno Alucinatório",
       "description": "<p>Você faz com que o terreno natural em um cubo de 45 metros de lado dentro da distância da magia pareça, soe e cheire como outro tipo de terreno natural. Desta forma, é possível fazer com que campos abertos ou uma estrada se assemelhem a um pântano, colina, fenda ou outro terreno difícil ou intransitável. Você pode fazer um lago parecer um prado gramado, um precipício parecer um suave declive ou um barranco repleto de rochas parecer uma estrada larga e confortável. Criaturas, equipamentos e construções na área não sofrem alteração.</p><p>As características táteis do terreno permanecem inalteradas, portanto as criaturas que entram na área podem perceber a ilusão. Se a diferença não for óbvia ao toque, uma criatura que estiver examinando a ilusão pode executar a ação estudar para fazer um teste de [[/check ability=int skill=inv dc=@attributes.spell.dc]]{Inteligência (Investigação) contra a sua CD para evitar magia} e, assim, deixar de acreditar nela. Se uma criatura discernir que o terreno é ilusório, ela verá uma imagem vaga sobreposta ao terreno real.</p>",
-      "materials": "um cogumelo"
+      "materials": "um cogumelo",
+      "activities": {
+        "Cast Spell": {
+          "name": "Conjurar Magia"
+        },
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
+        }
+      }
     },
     "phbsplHarm000000": {
       "name": "Moléstia",
@@ -1868,7 +1909,8 @@
           "name": "Benefícios do Banquete",
           "description": "<p>A criatura ganha &Reference[damageResistance]{Resistência} a dano venenoso, Imunidade às condições &Reference[Frightened]{amedrontado} e &Reference[Poisoned]{envenenado}, aumento de 2d10 nos pontos de vida máximos e um ganho do mesmo número de pontos de vida.</p>"
         }
-      }
+      },
+      "target": "desocupado"
     },
     "phbsplHeroism000": {
       "name": "Heroísmo",
@@ -2208,9 +2250,6 @@
         },
         "Return from Host": {
           "name": "Retornar do Hospedeiro"
-        },
-        "Transfer Soul": {
-          "name": "Transferir Alma"
         }
       },
       "effects": {
@@ -2222,7 +2261,8 @@
           "name": "Alma Presa",
           "description": "<p>a alma da criatura possuída pode perceber a partir do receptáculo usando seus próprios sentidos, mas não pode se mover e está &Reference[Incapacitated apply=false]{incapacitada}.</p>"
         }
-      }
+      },
+      "target": "e o recipiente usado como componente material"
     },
     "phbsplMagicMissi": {
       "name": "Mísseis Mágicos",
@@ -2263,7 +2303,16 @@
     "phbsplMajorImage": {
       "name": "Imagem Maior",
       "description": "<p>Você cria a imagem de um objeto, criatura ou fenômeno visível que não seja maior do que um cubo de 6 metros. A imagem aparece em um ponto que você possa ver dentro da distância da magia e permanece pela duração da magia. Ela parece real, incluindo sons, cheiros e temperatura apropriados à coisa retratada, mas não pode causar dano ou infligir condições.</p><p>Enquanto estiver dentro da distância da ilusão, você pode executar uma ação mágica para fazer a imagem se mover para qualquer outro local dentro da distância da magia. Conforme a imagem muda de lugar, você pode alterar a aparência dela para que seus movimentos pareçam naturais. Por exemplo, se você criar a imagem de uma criatura e movê-la, poderá alterar a imagem para que ela pareça estar andando. De forma semelhante, é possível fazer a ilusão emitir sons diferentes em momentos distintos, até mesmo fazendo com que ela participe de uma conversa, por exemplo.</p><p>Interação física com a imagem revela que se trata de uma ilusão, pois coisas passam através dela. Uma criatura pode perceber a ilusão ao executar a ação estudar para examinar a imagem e ser bem-sucedida em um teste de  [[/check ability=int skill=inv dc=@attributes.spell.dc]]{Inteligência (Investigação)} contra sua CD para evitar magia. Se uma criatura discernir a ilusão pelo que ela é, a criatura enxerga através da imagem e qualquer som emitido torna-se abafado para a criatura.</p><p><strong>Usando Espaços de Magia de Círculo Superior.</strong> A magia permanece até ser dissipada, sem exigir concentração se for conjurada com um espaço de magia acima do 4° círculo.</p>",
-      "materials": "um pouco de lã"
+      "materials": "um pouco de lã",
+      "activities": {
+        "Create Illusion": {
+          "name": "Criar Ilusão"
+        },
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
+        }
+      }
     },
     "phbsplMassCureWo": {
       "name": "Curar Ferimentos em Massa",
@@ -2374,6 +2423,10 @@
               "name": "Som"
             }
           }
+        },
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
         }
       }
     },
@@ -2384,7 +2437,9 @@
         "Alter Terrain": {
           "name": "Alterar Terreno"
         }
-      }
+      },
+      "range": "dentro do campo de visão",
+      "target": "até 2,5 quilômetros quadrados"
     },
     "phbsplMirrorImag": {
       "name": "Reflexos",
@@ -2501,7 +2556,8 @@
           "name": "Enclausurada na Esfera",
           "description": "<p>Uma criatura presa pode executar uma ação para empurrar as paredes e rolar a esfera com até metade de seu deslocamento.</p>"
         }
-      }
+      },
+      "target": "Grande ou menor"
     },
     "phbsplOttosIrres": {
       "name": "Dança Irresistível",
@@ -2575,7 +2631,8 @@
         "Transport": {
           "name": "Transportar"
         }
-      }
+      },
+      "target": "você e até oito criaturas voluntárias"
     },
     "phbsplPlantGrowt": {
       "name": "Crescimento de Plantas",
@@ -2596,7 +2653,14 @@
     "phbsplPolymorph0": {
       "name": "Polimorfia",
       "description": "<p>Você tenta transformar em fera uma criatura que você possa ver dentro da distância da magia. O alvo deve ser bem-sucedido em uma salvaguarda de Sabedoria, ou se transforma em fera pela duração da magia. Essa forma pode ser qualquer fera à sua escolha que tenha um nível de desafio igual ou inferior ao do alvo (ou o nível do alvo, se ele não tiver nível de desafio). As estatísticas de jogo do alvo são substituídas pelas da fera escolhida, mas o alvo mantém seu alinhamento, personalidade, tipo de criatura, dados de vida e pontos de vida. Veja o apêndice B para uma amostra de blocos de estatísticas de feras.</p><p>O alvo ganha um número de pontos de vida temporários igual aos pontos de vida da fera. Se houver algum destes pontos de vida temporários quando a magia se encerrar, eles desaparecerão. A magia é encerrada antecipadamente sobre o alvo se ele não tiver pontos de vida temporários.</p><p>As ações que o alvo pode executar são limitadas pela anatomia de sua nova forma, e ele não pode falar ou conjurar magias.</p><p>O equipamento do alvo se funde com a nova forma. O alvo não pode usar esses equipamentos nem se beneficiar deles enquanto estiver nessa forma.</p>",
-      "materials": "um casulo de lagarta"
+      "materials": "um casulo de lagarta",
+      "activities": {
+        "transform": {
+          "profiles": {
+            "Creature into Creature": "Criatura em Criatura"
+          }
+        }
+      }
     },
     "phbsplPowerWordH": {
       "name": "Palavra de Poder: Salvar",
@@ -2721,6 +2785,10 @@
       "activities": {
         "Create Illusion": {
           "name": "Criar Ilusão"
+        },
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
         }
       }
     },
@@ -2731,6 +2799,10 @@
       "activities": {
         "Create Illusion": {
           "name": "Criar Ilusão"
+        },
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
         }
       }
     },
@@ -2740,10 +2812,7 @@
       "effects": {
         "Poison Protection": {
           "name": "Proteção contra Veneno",
-          "description": "<p><span style=\"font-family:Signika, sans-serif\">Pela duração da magia, o alvo tem vantagem nas salvaguardas para evitar ou encerrar a condição envenenado e tem resistência a dano venenoso.</span></p>",
-          "changes": {
-            "system.traits.dr.value": "veneno"
-          }
+          "description": "<p><span style=\"font-family:Signika, sans-serif\">Pela duração da magia, o alvo tem vantagem nas salvaguardas para evitar ou encerrar a condição envenenado e tem resistência a dano venenoso.</span></p>"
         }
       }
     },
@@ -2777,7 +2846,8 @@
           "name": "Enfermidade da Ressurreição (Dia 3)",
           "description": "<p>Voltar dos mortos é um tormento. O alvo sofre uma penalidade de −4 nos testes de D20. Toda vez que o alvo termina um descanso longo, a penalidade é reduzida em 1 até chegar a 0.</p>"
         }
-      }
+      },
+      "target": "uma criatura morta"
     },
     "phbsplRarysTelep": {
       "name": "Ligação Telepática",
@@ -2841,7 +2911,8 @@
     "phbsplReincarnat": {
       "name": "Reencarnar",
       "description": "<p>Você toca um humanoide morto ou um pedaço dele. Se a criatura estiver morta há no máximo 10 dias, a magia forma um novo corpo para ela e chama a alma para entrar nesse corpo. @Embed[Compendium.dnd5e.tables24.RollTable.phbsplReincarnat rollable classes=\"caption-top\"]</p><p>A criatura reencarnada faz todas as escolhas oferecidas pela descrição de uma espécie e se lembra de sua vida anterior. Ela mantém as capacidades que tinha em sua forma original, mas perde os traços da espécie anterior e ganha os traços da nova espécie.</p>",
-      "materials": "óleos raros no valor de 1.000 PO ou mais, que a magia consome"
+      "materials": "óleos raros no valor de 1.000 PO ou mais, que a magia consome",
+      "target": "humanoide morto ou um pedaço de um"
     },
     "phbsplRemoveCurs": {
       "name": "Remover Maldição",
@@ -2965,38 +3036,39 @@
       "description": "<p>Você pode ver e ouvir uma criatura à sua escolha e que esteja no mesmo plano de existência que você. O alvo faz uma salvaguarda de Sabedoria, que é modificada (veja as tabelas abaixo) pelo grau de conhecimento que você tem dele e pelo tipo de conexão física que você tem com ele. O alvo não sabe contra o que está fazendo a salvaguarda, apenas que se sente desconfortável.</p><table><thead><tr><td>Seu Conhecimento do Alvo É...</td><td>Modificador da Salvaguarda</td></tr></thead><tbody><tr><td>De segunda mão (ouviu falar do alvo)</td><td>+5</td></tr><tr><td>De primeira mão (encontrou o alvo pessoalmente)</td><td>+0</td></tr><tr><td>Extenso (conhecer bem o alvo)</td><td>−5</td></tr></tbody></table><table><thead><tr><td>O que Você Tem do Alvo É...</td><td>Modificador da Salvaguarda</td></tr></thead><tbody><tr><td>Um retrato ou outra representação</td><td>−2</td></tr><tr><td>Uma roupa ou outro bem</td><td>−4</td></tr><tr><td>Uma parte do corpo, mecha de cabelo ou pedaço de unha</td><td>−10</td></tr></tbody></table><p>Em uma salvaguarda bem-sucedida, o alvo não é afetado e você não pode tentar usar esta magia nova­mente por 24 horas.</p><p>Se falhar, a magia cria um sensor intangível e invi­sível a até 3 metros do alvo. Você pode ver e ouvir através desse sensor como se estivesse no lugar dele. O sensor se desloca com o alvo, permanecendo a até 3 metros dele pela duração da magia. Se algo puder ver o sensor, ele aparece como um orbe luminoso do tamanho de seu punho.</p><p>Em vez de escolher uma criatura como alvo, você pode escolher um local que tenha visto. Se fizer isso, o sensor aparece nesse local e não se move.</p>",
       "materials": "a focus worth 1,000+ GP, such as a crystal ball, mirror, or water-filled font",
       "activities": {
-        "Secondhand e retrato": {
-          "name": "Segunda mão e retrato"
-        },
-        "Secondhand e roupa": {
-          "name": "Segunda mão e Roupa"
-        },
-        "Secondhand e parte do corpo": {
-          "name": "Segunda mão e parte do corpo"
-        },
-        "Firsthand e retrato": {
-          "name": "Primeira mão e retrato"
-        },
-        "Firsthand e roupa": {
-          "name": "Primeira mão e Roupa"
-        },
-        "Firsthand e parte do corpo": {
-          "name": "Primeira mão e parte do corpo"
-        },
-        "Extensive e retrato": {
-          "name": "Extenso e retrato"
-        },
-        "Extensive e roupa": {
-          "name": "Extenso e roupa"
-        },
-        "Extensive e parte do corpo": {
-          "name": "Extenso e parte do corpo"
-        },
         "Create Sensor": {
           "name": "Criar Sensor",
           "target": "local como alvo ou a até 3 metros da criatura"
+        },
+        "Secondhand and Picture": {
+          "name": "Segunda mão e retrato"
+        },
+        "Secondhand and Garment": {
+          "name": "Segunda mão e roupa"
+        },
+        "Secondhand and Body Part": {
+          "name": "Segunda mão e parte do corpo"
+        },
+        "Firsthand and Picture": {
+          "name": "Primeira mão e retrato"
+        },
+        "Firsthand and Garment": {
+          "name": "Primeira mão e roupa"
+        },
+        "Firsthand and Body Part": {
+          "name": "Primeira mão e parte do corpo"
+        },
+        "Extensive and Picture": {
+          "name": "Extenso e retrato"
+        },
+        "Extensive and Garment": {
+          "name": "Extenso e roupa"
+        },
+        "Extensive and Body Part": {
+          "name": "Extenso e parte do corpo"
         }
-      }
+      },
+      "target": "criatura no mesmo plano de existência ou um local que você já viu"
     },
     "phbsplSearingSmi": {
       "name": "Destruição Cauterizante",
@@ -3023,7 +3095,11 @@
       "materials": "um pouco de talco",
       "effects": {
         "See Invisibility": {
-          "name": "Ver o Invisível"
+          "name": "Ver o Invisível",
+          "changes": {
+            "0": ";Criaturas invisíveis",
+            "1": ";Plano Etéreo"
+          }
         }
       }
     },
@@ -3036,6 +3112,10 @@
         },
         "Change Appearance": {
           "name": "Mudar Aparência"
+        },
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
         }
       },
       "effects": {
@@ -3043,7 +3123,8 @@
           "name": "Aparência Alterada",
           "description": "<p>Uma criatura que executar a ação estudar para examinar um alvo pode fazer um teste de [[/check ability=int skill=inv]] contra sua CD para evitar magia. Se for bem-sucedida, ela percebe que o alvo está disfarçado.</p>"
         }
-      }
+      },
+      "target": "criatura visível"
     },
     "phbsplSending000": {
       "name": "Remeter",
@@ -3064,7 +3145,15 @@
     "phbsplShapechang": {
       "name": "Metamorfose",
       "description": "<p>Você se transforma em outra criatura pela duração da magia ou até executar uma ação mágica para se transformar em uma forma elegível diferente. A nova forma deve ser uma criatura cujo nível de desafio não supere o seu nível ou nível de desafio. Você deve ter visto esse tipo de criatura antes, e ela não pode ser um constructo ou morto-vivo.</p><p>Quando você conjura a magia, ganha um número de pontos de vida temporários igual aos pontos de vida da primeira forma em que se transformar. Se ainda houver algum desses pontos de vida temporários quando a magia terminar, eles desaparecem.</p><p>Suas estatísticas de jogo são substituídas pelo bloco de estatísticas da forma escolhida, mas você mantém seu tipo de criatura, alinhamento, personalidade, valores de Inteligência, Sabedoria e Carisma, pontos de vida, dados de vida, proficiências e a habilidade de se comunicar. Se você tiver a característica Conjuração, também a mantém.</p><p>Ao mudar de forma, você determina se seu equipamento cai no chão ou muda de tamanho e forma para se ajustar à nova forma enquanto você estiver transformado.</p>",
-      "materials": "um diadema de jade no valor de 1.500 PO ou mais"
+      "materials": "um diadema de jade no valor de 1.500 PO ou mais",
+      "activities": {
+        "Initial Transformation": {
+          "name": "Transformação Inicial"
+        },
+        "Follow Up Transformations": {
+          "name": "Transformações Seguintes"
+        }
+      }
     },
     "phbsplShatter000": {
       "name": "Despedaçar",
@@ -3100,9 +3189,6 @@
       "activities": {
         "Imbue Weapon": {
           "name": "Imbuir Arma"
-        },
-        "Spellcasting Attack": {
-          "name": "Ataque Mágico"
         }
       },
       "effects": {
@@ -3130,7 +3216,8 @@
             "name": "{} (Bordão Místico)"
           }
         }
-      }
+      },
+      "target": "clava ou bordão empunhado"
     },
     "phbsplShiningSmi": {
       "name": "Destruição Reluzente",
@@ -3160,19 +3247,22 @@
         "Cast": {
           "name": "Conjurar"
         }
-      },
-      "effects": {
-        "Silenced": {
-          "name": "Silenciado",
-          "description": "<p>Qualquer criatura ou objeto inteiramente dentro da esfera tem imunidade a dano trovejante, e as criaturas ficam sob a condição Reference[deafened apply=false] enquanto estiverem inteiramente dentro dela. Conjurar uma magia que inclua um componente verbal é impossível dentro da área de efeito.</p>"
-        }
       }
     },
     "phbsplSilentImag": {
       "name": "Imagem Silenciosa",
       "description": "<p>Você cria a imagem de um objeto, criatura ou algum outro fenômeno visível que não seja maior do que um cubo de 4,5 metros. A imagem surge em um ponto dentro da distância da magia e permanece pela duração da magia. A imagem é puramente visual; ela não é acompanhada por som, cheiro ou outros efeitos sensoriais.</p><p>Como uma ação mágica, você pode fazer a imagem se deslocar para qualquer lugar dentro da distância. Conforme a imagem muda de lugar, você pode alterar a aparência dela para que seus movimentos pareçam naturais. Por exemplo, se você criar a imagem de uma criatura e movê -la, poderá alterar a imagem para que ela pareça estar andando.</p><p>Interação física com a imagem revela que se trata de uma ilusão, pois coisas passam através dela. Uma criatura pode perceber a ilusão ao executar a ação estudar para examinar a imagem e ser bem-sucedida em um teste de [[/check ability=int skill=inv dc=@attributes.spell.dc]] contra sua CD para evitar magia. Se uma criatura discernir a ilusão pelo que ela é, a criatura pode ver através da imagem.</p>",
       "materials": "um pouco de lã",
-      "condition": "um pouco de lã"
+      "condition": "um pouco de lã",
+      "activities": {
+        "Create Illusion": {
+          "name": "Criar Ilusão"
+        },
+        "Study": {
+          "name": "Estudar",
+          "condition": "Ação Estudar realizada por outra criatura"
+        }
+      }
     },
     "phbsplSimulacrum": {
       "name": "Simulacro",
@@ -3182,7 +3272,8 @@
         "Create Simulacrum": {
           "name": "Criar Simulacro"
         }
-      }
+      },
+      "target": "e uma pilha de gelo ou neve"
     },
     "phbsplSleep00000": {
       "name": "Sono",
@@ -3207,16 +3298,7 @@
       "effects": {
         "Slowed": {
           "name": "Desacelerado",
-          "description": "<p>O deslocamento de um alvo afetado é reduzido pela metade, ele sofre uma penalidade de −2 na CA e nas salvaguardas de Destreza e não pode usar reações. Em seus turnos, ele pode executar uma ação ou uma ação bônus, mas não ambas, e só pode fazer um ataque caso execute a ação atacar. Se ele conjurar uma magia com um componente somático, há [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25% de chance} de a magia falhar como resultado de o alvo fazer os gestos muito lentamente.</p><p>Um alvo afetado repete a salvaguarda de [[/save ability=wis]] ao fim de cada um dos turnos dele, encerrando a magia sobre si em caso de sucesso.</p>",
-          "changes": {
-            "system.attributes.ac.bonus": -2,
-            "system.attributes.movement.burrow": 0.5,
-            "system.attributes.movement.climb": 0.5,
-            "system.attributes.movement.fly": 0.5,
-            "system.attributes.movement.swim": 0.5,
-            "system.attributes.movement.walk": 0.5,
-            "system.abilities.dex.bonuses.save": -2
-          }
+          "description": "<p>O deslocamento de um alvo afetado é reduzido pela metade, ele sofre uma penalidade de −2 na CA e nas salvaguardas de Destreza e não pode usar reações. Em seus turnos, ele pode executar uma ação ou uma ação bônus, mas não ambas, e só pode fazer um ataque caso execute a ação atacar. Se ele conjurar uma magia com um componente somático, há [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25% de chance} de a magia falhar como resultado de o alvo fazer os gestos muito lentamente.</p><p>Um alvo afetado repete a salvaguarda de [[/save ability=wis]] ao fim de cada um dos turnos dele, encerrando a magia sobre si em caso de sucesso.</p>"
         }
       }
     },
@@ -3231,7 +3313,8 @@
         "Stabilized": {
           "name": "Estabilizado"
         }
-      }
+      },
+      "target": "0 ponto de vida e não está morta"
     },
     "phbsplSpeakwithA": {
       "name": "Falar com Animais",
@@ -3276,14 +3359,11 @@
       "description": "<p>Você invoca espíritos protetores que esvoaçam ao seu redor em uma emanação de 4,5 metros pela duração da magia. Se você for bom ou neutro, os espíritos assumem formas angelicais ou feéricas (à sua escolha). Se você for maligno, eles se assemelham a ínferos.</p><p>Ao conjurar esta magia, você pode designar criaturas para não serem afetadas por ela. O deslocamento de qualquer outra criatura é diminuído pela metade den­tro da emanação. Além disso, sempre que a emanação entrar no espaço de uma criatura ou uma criatura entrar na emanação ou terminar o turno dela lá, essa criatura deve fazer uma salvaguarda de Sabedoria. Se falhar, sofre 3d8 pontos de dano radiante (se você for bom ou neutro) ou 3d8 pontos de dano necrótico (se for mau). Em uma salvaguarda bem-sucedida, a criatura sofre metade do dano. Cada criatura afetada faz essa salvaguarda apenas uma vez por turno.</p><p><strong>Usando Espaços de Magia de Círculo Superior.</strong> O dano aumenta em 1d8 para cada círculo de espaço de magia acima do 3°.</p>",
       "materials": "um pergaminho de oração",
       "activities": {
-        "Cast and Save": {
-          "name": "Conjuração e Salvaguarda"
-        }
-      },
-      "effects": {
-        "Half Speed": {
-          "name": "Deslocamento pela Metade",
-          "description": "<p>O deslocamento é diminuído pela metade den­tro da emanação.</p>"
+        "Spirit Guardians Save": {
+          "name": "Salvaguarda de Guardiões Espirituais"
+        },
+        "Cast Spell": {
+          "name": "Conjurar Magia"
         }
       }
     },
@@ -3480,7 +3560,8 @@
     },
     "phbsplTeleport00": {
       "name": "Teleportar",
-      "description": "<p>Esta magia transporta instantaneamente você e até oito criaturas dispostas que você possa ver dentro da distância, ou um único objeto que você possa ver dentro da distância, para um destino que você selecionar. Se você tiver um objeto como alvo, ele deve ser Grande ou menor e não pode estar sendo segurado ou carregado por uma criatura involuntária.</p><p>O destino escolhido deve ser conhecido por você e deve estar no mesmo plano de existência que você. Sua familiaridade com o local de destino determina se você chega com sucesso. O MJ rola [[/gmr 1d100]] e consulta a tabela Resultado do Teleporte e as explicações seguintes.</p><details><summary><strong>@UUID[Compendium.dnd5e.tables24.RollTable.phbsplTeleportMi]{Resultado do Teleporte}</strong></summary><table><thead><tr><td>Familiaridade</td><td>Acidente</td><td>Área Similar</td><td>Fora do Alvo</td><td>No Alvo</td></tr></thead><tbody><tr><td>Círculo permanente</td><td>—</td><td>—</td><td>—</td><td>01–00</td></tr><tr><td>Objeto vinculado</td><td>—</td><td>—</td><td>—</td><td>01–00</td></tr><tr><td>Muito familiar</td><td>01–05</td><td>06–13</td><td>14–24</td><td>25–00</td></tr><tr><td>Visto casualmente</td><td>01–33</td><td>34–43</td><td>44–53</td><td>54–00</td></tr><tr><td>Visto uma vez ou descrito</td><td>01–43</td><td>44–53</td><td>54–73</td><td>74–00</td></tr><tr><td>Destino falso</td><td>01–50</td><td>51–00</td><td>—</td><td>—</td></tr></tbody></table></details><p><strong>Familiaridade.</strong> Aqui estão os significados dos termos na coluna Familiaridade da tabela:</p><ul><li>\"Círculo permanente\" significa um círculo de teleporte permanente cuja sequência de símbolos você conhece.</li><li>\"Objeto vinculado\" significa que você possui um objeto retirado do destino desejado nos últimos seis meses, como um livro da biblioteca de um mago.</li><li>\"Muito familiar\" é um lugar que você visita com frequência, um lugar que você estudou a fundo ou um lugar que você possa ver ao conjurar a magia.</li><li>\"Visto casualmente\" é um lugar que você já viu mais de uma vez, mas com o qual não está muito familiarizado.</li><li>\"Visto uma vez ou descrito\" é um local que você viu uma vez, possivelmente usando magia, ou um local que você conhece por meio da descrição de outra pessoa, talvez de um mapa.</li><li>\"Destino falso\" é um lugar que não existe. Talvez você tenha tentado visualizar o santuário de um inimigo, mas acabou vendo uma ilusão, ou esteja tentando se teleportar para um local que não existe mais.</li></ul><p><strong>Acidente.</strong> A imprevisibilidade da magia resulta em uma jornada difícil. Cada criatura que se teleporta (ou o objeto-alvo) sofre [[/damage 3d10 type=force]] de dano, e o MJ rola novamente na tabela para ver aonde você vai parar (vários acidentes podem ocorrer, cada qual causando seu respectivo dano).</p><p><strong>Área Similar.</strong> Você e seu grupo (ou o objeto-alvo) aparecem em uma área diferente que é visual ou tematicamente semelhante à área-alvo. Você aparece no local semelhante mais próximo. Se você estiver indo para seu laboratório, por exemplo, pode acabar aparecendo no laboratório de outra pessoa na mesma cidade.</p><p><strong>Fora do Alvo.</strong> Você e seu grupo (ou o objeto-alvo) aparecem a [[/r 2d12]] × 1,5 quilômetro de distância do destino em uma direção aleatória. Jogue [[/r 1d8]] para saber a direção: 1, leste; 2, sudeste; 3, sul; 4, sudoeste; 5, oeste; 6, noroeste; 7, norte; ou 8, nordeste.</p><p><strong>No Alvo.</strong> Você e seu grupo (ou o objeto-alvo) aparecem no destino conforme planejado.</p>"
+      "description": "<p>Esta magia transporta instantaneamente você e até oito criaturas dispostas que você possa ver dentro da distância, ou um único objeto que você possa ver dentro da distância, para um destino que você selecionar. Se você tiver um objeto como alvo, ele deve ser Grande ou menor e não pode estar sendo segurado ou carregado por uma criatura involuntária.</p><p>O destino escolhido deve ser conhecido por você e deve estar no mesmo plano de existência que você. Sua familiaridade com o local de destino determina se você chega com sucesso. O MJ rola [[/gmr 1d100]] e consulta a tabela Resultado do Teleporte e as explicações seguintes.</p><details><summary><strong>@UUID[Compendium.dnd5e.tables24.RollTable.phbsplTeleportMi]{Resultado do Teleporte}</strong></summary><table><thead><tr><td>Familiaridade</td><td>Acidente</td><td>Área Similar</td><td>Fora do Alvo</td><td>No Alvo</td></tr></thead><tbody><tr><td>Círculo permanente</td><td>—</td><td>—</td><td>—</td><td>01–00</td></tr><tr><td>Objeto vinculado</td><td>—</td><td>—</td><td>—</td><td>01–00</td></tr><tr><td>Muito familiar</td><td>01–05</td><td>06–13</td><td>14–24</td><td>25–00</td></tr><tr><td>Visto casualmente</td><td>01–33</td><td>34–43</td><td>44–53</td><td>54–00</td></tr><tr><td>Visto uma vez ou descrito</td><td>01–43</td><td>44–53</td><td>54–73</td><td>74–00</td></tr><tr><td>Destino falso</td><td>01–50</td><td>51–00</td><td>—</td><td>—</td></tr></tbody></table></details><p><strong>Familiaridade.</strong> Aqui estão os significados dos termos na coluna Familiaridade da tabela:</p><ul><li>\"Círculo permanente\" significa um círculo de teleporte permanente cuja sequência de símbolos você conhece.</li><li>\"Objeto vinculado\" significa que você possui um objeto retirado do destino desejado nos últimos seis meses, como um livro da biblioteca de um mago.</li><li>\"Muito familiar\" é um lugar que você visita com frequência, um lugar que você estudou a fundo ou um lugar que você possa ver ao conjurar a magia.</li><li>\"Visto casualmente\" é um lugar que você já viu mais de uma vez, mas com o qual não está muito familiarizado.</li><li>\"Visto uma vez ou descrito\" é um local que você viu uma vez, possivelmente usando magia, ou um local que você conhece por meio da descrição de outra pessoa, talvez de um mapa.</li><li>\"Destino falso\" é um lugar que não existe. Talvez você tenha tentado visualizar o santuário de um inimigo, mas acabou vendo uma ilusão, ou esteja tentando se teleportar para um local que não existe mais.</li></ul><p><strong>Acidente.</strong> A imprevisibilidade da magia resulta em uma jornada difícil. Cada criatura que se teleporta (ou o objeto-alvo) sofre [[/damage 3d10 type=force]] de dano, e o MJ rola novamente na tabela para ver aonde você vai parar (vários acidentes podem ocorrer, cada qual causando seu respectivo dano).</p><p><strong>Área Similar.</strong> Você e seu grupo (ou o objeto-alvo) aparecem em uma área diferente que é visual ou tematicamente semelhante à área-alvo. Você aparece no local semelhante mais próximo. Se você estiver indo para seu laboratório, por exemplo, pode acabar aparecendo no laboratório de outra pessoa na mesma cidade.</p><p><strong>Fora do Alvo.</strong> Você e seu grupo (ou o objeto-alvo) aparecem a [[/r 2d12]] × 1,5 quilômetro de distância do destino em uma direção aleatória. Jogue [[/r 1d8]] para saber a direção: 1, leste; 2, sudeste; 3, sul; 4, sudoeste; 5, oeste; 6, noroeste; 7, norte; ou 8, nordeste.</p><p><strong>No Alvo.</strong> Você e seu grupo (ou o objeto-alvo) aparecem no destino conforme planejado.</p>",
+      "target": "você e até oito criaturas ou um objeto"
     },
     "phbsplTeleportat": {
       "name": "Círculo de Teleporte",
@@ -3513,7 +3594,8 @@
         "utility": {
           "roll": "Turnos Consecutivos"
         }
-      }
+      },
+      "target": "todas as criaturas, exceto você"
     },
     "phbsplTongues000": {
       "name": "Línguas",
@@ -3527,7 +3609,8 @@
     },
     "phbsplTransportv": {
       "name": "Teleporte via Plantas",
-      "description": "<p>Esta magia cria um vínculo mágico entre uma planta inanimada Grande ou maior dentro da distância e outra planta, a qualquer distância, no mesmo plano de existência. Você deve ter visto ou tocado a planta de destino pelo menos uma vez antes. Pela duração da magia, qualquer criatura pode entrar na planta-alvo e sair da planta de destino usando 1,5 metro de movimento.</p>"
+      "description": "<p>Esta magia cria um vínculo mágico entre uma planta inanimada Grande ou maior dentro da distância e outra planta, a qualquer distância, no mesmo plano de existência. Você deve ter visto ou tocado a planta de destino pelo menos uma vez antes. Pela duração da magia, qualquer criatura pode entrar na planta-alvo e sair da planta de destino usando 1,5 metro de movimento.</p>",
+      "target": "planta inanimada Grande ou maior"
     },
     "phbsplTreeStride": {
       "name": "Passo Arbóreo",
@@ -3536,19 +3619,28 @@
     "phbsplTruePolymo": {
       "name": "Polimorfia Total",
       "description": "<p>Escolha uma criatura ou objeto não mágico que você possa ver dentro da distância da magia. A criatura se transforma em uma criatura diferente ou em um objeto não mágico, ou o objeto se transforma em uma criatura (o objeto não pode estar sendo vestido nem carregado). A transformação permanece pela duração da magia ou até que o alvo morra ou seja destruído, mas, se você mantiver a concentração nesta magia por toda a duração, ela dura até ser dissipada.</p><p>Uma criatura involuntária pode fazer uma salvaguarda de Sabedoria e, se for bem-sucedida, não é afetada por esta magia.</p><p><strong>Criatura em Criatura. </strong>Se você transformar uma criatura em outro tipo de criatura, a nova forma pode ser de qualquer tipo à sua escolha, desde que tenha nível de desafio igual ou inferior ao nível de desafio ou nível do alvo. As estatísticas de jogo do alvo são substituídas pelo bloco de estatísticas da nova forma, mas ele mantém seus pontos de vida, dados de vida, alinhamento e personalidade.</p><p>O alvo ganha um número de pontos de vida temporários igual aos pontos de vida da nova forma. Se ainda houver algum desses pontos de vida temporários quando a magia terminar, eles desaparecem.</p><p>As ações que o alvo pode executar são limitadas pela anatomia de sua nova forma, e ele não pode falar ou conjurar magias.</p><p>O equipamento do alvo se funde com a nova forma. O alvo não pode usar esses equipamentos nem se beneficiar deles enquanto estiver nessa forma.</p><p><strong>Objeto em Criatura. </strong>Você pode transformar um objeto em qualquer tipo de criatura, desde que o tamanho da criatura não seja maior que o do objeto e que ela tenha nível de desafio 9 ou inferior. A criatura é amigável com você e seus aliados. Em combate, ela joga seus turnos imediatamente após o seu e obedece aos seus comandos.</p><p>Se a magia durar mais de uma hora, você não controla mais a criatura. Ela pode permanecer amigável com você, dependendo de como você a tratou.</p><p><strong>Criatura em Objeto. </strong>Se você transformar uma criatura em um objeto, ela se transforma nessa forma junto com tudo o que estiver vestindo e carregando, desde que o tamanho do objeto não seja maior que o da criatura. As estatísticas da criatura passam a ser as do objeto, e a criatura não tem memória do tempo que passou nessa forma depois que a magia termina e ela volta ao normal.</p><section class=\"secret\" id=\"secret-IB4vzIqK9EZU3ho1\"><p><strong>Nota do Foundry</strong></p><p>O Mestre pode arrastar um Ator para a ficha da criatura polimorfada para fazer a transformação.</p></section>",
-      "materials": "uma gota de mercúrio, um pouco de goma arábica e um fio de fumaça"
+      "materials": "uma gota de mercúrio, um pouco de goma arábica e um fio de fumaça",
+      "activities": {
+        "transform": {
+          "profiles": {
+            "Creature into Creature": "Criatura em Criatura",
+            "Object into Creature": "Objeto em Criatura"
+          }
+        }
+      }
     },
     "phbsplTrueResurr": {
       "name": "Ressurreição Verdadeira",
       "description": "<p>Você toca uma criatura morta há no máximo 200 anos e que morreu por qualquer motivo, exceto velhice. A criatura é revivida com todos os seus pontos de vida.</p><p>Esta magia fecha todos os ferimentos, neutraliza qualquer veneno, cura todas as contaminações mágicas e remove todas as maldições que afetavam a criatura quando ela morreu. A magia substitui órgãos e membros danificados ou ausentes. Se a criatura era um morto-vivo, ela é restaurada à sua forma de não morto-vivo.</p><p>Esta magia pode fornecer um novo corpo se o original não existir mais e, nesse caso, você deve dizer o nome da criatura. A criatura então aparece em um espaço desocupado à sua escolha a até 3 metros de você.</p>",
-      "materials": "diamantes no valor de 25.000 PO ou mais, que a magia consome"
+      "materials": "diamantes no valor de 25.000 PO ou mais, que a magia consome",
+      "target": "criatura que esteja morta há no máximo 200 anos e que tenha morrido por qualquer motivo, exceto velhice"
     },
     "phbsplTrueSeeing": {
       "name": "Visão da Verdade",
       "description": "<p>Pela duração da magia, a criatura disposta que você tocar terá visão verdadeira a até 36 metros de distância.</p>",
       "materials": "pó de cogumelo no valor de 25 PO mais, que a magia consome",
       "activities": {
-        "Conceder Visão Verdadeira": {
+        "Grant Truesight": {
           "name": "Conceder Visão Verdadeira"
         }
       },
@@ -3678,7 +3770,8 @@
           "name": "Ar Gélido",
           "condition": "criatura se move pela muralha pela primeira vez em um turno"
         }
-      }
+      },
+      "target": "superfície sólida"
     },
     "phbsplWallofSton": {
       "name": "Muralha de Pedra",
@@ -3777,7 +3870,8 @@
           "name": "Forma de Nuvem",
           "description": "<p>As únicas ações que o alvo pode executar nessa forma são a ação &Reference[Dash] ou uma ação mágica para começar a voltar à sua forma normal. Voltar ao normal demora 1 minuto, durante o qual o alvo fica sob a condição &Reference[Stunned apply=false]. Até a magia terminar, o alvo pode voltar à forma de nuvem, o que também requer uma ação mágica seguida de uma transformação que dura 1 minuto.</p>"
         }
-      }
+      },
+      "target": "você e até dez outras criaturas"
     },
     "phbsplWindWall00": {
       "name": "Muralha de Vento",
@@ -3818,7 +3912,8 @@
         "Designate Sanctuary": {
           "name": "Designar Santuário"
         }
-      }
+      },
+      "target": "você e outras cinco criaturas"
     },
     "phbsplZoneofTrut": {
       "name": "Zona da Verdade",
