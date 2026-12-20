@@ -49,6 +49,11 @@
         "Divine Order: Protector": {
           "name": "Ordem Divina: Protetor"
         }
+      },
+      "advancement": {
+        "Protector": {
+          "name": "Protetor"
+        }
       }
     },
     "phbDivineOrderTh": {
@@ -99,6 +104,11 @@
         "Magician": {
           "name": "Mágico"
         }
+      },
+      "advancement": {
+        "Extra Druid Cantrip": {
+          "name": "Truque de Druida Adicional"
+        }
       }
     },
     "phbPrimalOrderWa": {
@@ -109,46 +119,54 @@
         "Primal Order: Warden": {
           "name": "Ordem Primordial: Guarda"
         }
+      },
+      "advancement": {
+        "Trained for Battle": {
+          "name": "Treinado para a Batalha"
+        }
       }
     },
     "phbbrbBarbarian0": {
       "name": "Bárbaro",
       "description": "<h3>Traços Principais de Bárbaro</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p>Atributo Primário</p></th><td><p>Força</p></td></tr><tr><th><p><strong>Dado de Vida</strong></p></th><td><p>D12 por nível de Bárbaro</p></td></tr><tr><th><p><strong>Proficiências em Salvaguardas</strong></p></th><td><p>Força e Constituição</p></td></tr><tr><th><p><strong>Proficiências em Perícias</strong></p></th><td><p><em>Escolha 2:</em> Lidar com Animais, Atletismo, Intimidação, Natureza, Percepção ou Sobrevivência</p></td></tr><tr><th><p><strong>Proficiências com Armas</strong></p></th><td><p>Armas simples e marciais</p></td></tr><tr><th><p><strong>Treinamento com Armadura</strong></p></th><td><p>Armaduras leves e médias, escudos</p></td></tr><tr><th><p><strong>Equipamento inicial</strong></p></th><td><p><em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepGreataxe00]{Machado Grande}, 4 @UUID[Compendium.dnd5e.equipment24.Item.phbwepHandaxe000]{Machadinhas}, @UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Kit de Explorador} e [[/award 15GP]]; ou (B) [[/award 75GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrbBarbarian0 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um bárbaro …</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços na tabela Traços Principais do Bárbaro.</li><li>Ganhe as características de 1º nível, listadas na tabela Características do Bárbaro.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe os seguintes traços da tabela Traços Principais do Bárbaro: Dado de vida, proficiência com armas marciais e treinamento com escudos.</li><li>Ganhe as características de 1º nível, listadas na tabela Características do Bárbaro.</li></ul>",
       "advancement": {
+        "llft9LHzCcVGZr1R": {
+          "hint": "<p>Você ganha uma subclasse de Bárbaro à sua escolha. As subclasses Trilha do Berserker, Trilha do Coração Selvagem, Trilha da Árvore do Mundo e Trilha do Fanático são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Bárbaro. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Bárbaro ou inferior.</p>"
+        },
         "Rage Damage": {
-          "title": "Dano de Fúria"
+          "name": "Dano de Fúria"
         },
         "Weapon Masteries Known": {
-          "title": "Maestrias com Armas Conhecidas"
+          "name": "Maestrias com Armas Conhecidas"
         },
         "Class Features": {
-          "title": "Características de Classe"
+          "name": "Características de Classe"
         },
         "Primal Knowledge": {
-          "title": "Conhecimento Primordial",
+          "name": "Conhecimento Primordial",
           "hint": "Você ganha proficiência em outra perícia à sua escolha da lista de perícias disponíveis para Bárbaros no 1° nível."
         },
         "Brutal Strike": {
-          "title": "Golpe Brutal"
+          "name": "Golpe Brutal"
         },
         "Saving Throws Proficiencies": {
-          "title": "Proficiências em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
         },
         "Weapon Mastery": {
-          "title": "Maestria com Armas",
+          "name": "Maestria com Armas",
           "hint": "Seu treinamento com armas permite que você use as propriedades de maestria de mais tipos de armas."
         },
         "Rages": {
-          "title": "Fúrias"
+          "name": "Fúrias"
         }
       }
     },
@@ -157,7 +175,7 @@
       "description": "<blockquote><p>Canalize a ira para transformá-la em uma fúria violenta</p></blockquote><p>Os bárbaros que seguem a Trilha do Berserker direcionam sua Fúria principalmente para a violência. Seu caminho é o da fúria desenfreada, e eles se ernocioam com o caos da batalha ao permitir que sua Fúria os domine e os fortaleça.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         }
       }
     },
@@ -174,6 +192,11 @@
         "Hamstrung": {
           "name": "Tendão",
           "description": "<p>Atingido por um golpe no tendão, esse personagem tem deslocamento reduzido em 3 metros até o início do próximo turno do atacante.</p>"
+        }
+      },
+      "advancement": {
+        "Brutal Strike": {
+          "name": "Golpe Brutal"
         }
       }
     },
@@ -303,7 +326,7 @@
       "requirements": "Bárbaro",
       "advancement": {
         "Primal Champion": {
-          "title": "Campeão Primal",
+          "name": "Campeão Primal",
           "hint": "Você personifica o poder primordial. Seus valores de Força e Constituição aumentam em 4, até um máximo de 25."
         }
       }
@@ -315,6 +338,12 @@
       "effects": {
         "Primal Knowledge": {
           "name": "Conhecimento Primordial"
+        }
+      },
+      "advancement": {
+        "Primal Knowledge": {
+          "name": "Conhecimento Primordial",
+          "hint": "Você ganha proficiência em outra perícia à sua escolha da lista de perícias disponíveis para Bárbaros no 1° nível."
         }
       }
     },
@@ -389,44 +418,56 @@
     "phbbrbWeaponMast": {
       "name": "Maestria com Armas",
       "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas à sua escolha com as quais você tem proficiência, como Arcos Longos e Espadas Curtas.</p><p>Sempre que completar um Descanso Longo, você pode alterar os tipos de armas que escolheu. Por exemplo, você pode mudar para usar as propriedades de maestria de Cimitarras e Espadas Longas.</p>",
-      "requirements": "Bárbaro"
+      "requirements": "Bárbaro",
+      "advancement": {
+        "Weapon Mastery": {
+          "name": "Maestria com Armas",
+          "hint": "Seu treinamento com armas permite que você use as propriedades de maestria de mais tipos de armas."
+        }
+      }
     },
     "phbbrdBard000000": {
       "name": "Bardo",
       "description": "<h3>Traços Principais do Bardo</h3><table class=\"core-class-traits\"><tbody><tr><th><p><strong>Atributo Primário</strong></p></th><td><p>Carisma</p></td></tr><tr><th><p><strong>Dado de Vida</strong></p></th><td><p>D8 por nível de bardo</p></td></tr><tr><th><p><strong>Proficiências em Salvaguardas</strong></p></th><td><p>Destreza e Carisma</p></td></tr><tr><th><p><strong>Proficiências em Perícias</strong></p></th><td><p><em>Escolha 3 perícias quaisquer</em></p></td></tr><tr><th><p><strong>Proficiências com Armas</strong></p></th><td><p>Armas simples</p></td></tr><tr><th><p><strong>Proficiências com Ferramentas</strong></p></th><td><p><em>Escolha 3 instrumentos musicais</em></p></td></tr><tr><th><p><strong>Treinamento com Armadura</strong></p></th><td><p>Armaduras leves</p></td></tr><tr><th><p><strong>Equipamento inicial</strong></p></th><td><p><em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de Couro}, 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Adagas}, um instrumento musical à sua escolha, @UUID[Compendium.dnd5e.equipment24.Item.phbagEntertainer]{kit de artista} e [[/award 19gp]]; ou (B) [[/award 90GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrdBard000000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um bardo...</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Bardo.</li><li>Ganhe as características de 1º nível, listadas na tabela Características do Bardo.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe os seguintes traços da tabela Traços Principais do Bardo: dado de vida, proficiência em uma perícia à sua escolha, proficiência em um instrumento musical à sua escolha e treinamento com armaduras leves.</li><li>Ganhe as características de 1º nível, listadas na tabela Características do Bardo. Veja as regras de multiclasse no capítulo 2 para determinar seus espaços de magia disponíveis.</li></ul>",
       "advancement": {
+        "pqZADBERYfrNsOMx": {
+          "hint": "<p>Você ganha uma subclasse de Bardo à sua escolha. As subclasses Colégio da Dança, Colégio do Glamour, Colégio do Conhecimento e Colégio da Bravura são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Bardo. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Bardo ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
-        },
-        "Max Prepared Spells": {
-          "title": "Máximo de Magias Preparadas"
-        },
-        "Cantrips Known": {
-          "title": "Truques Conhecidos"
-        },
-        "Inspiration Die": {
-          "title": "Dado de Inspiração"
+          "name": "Características de Classe"
         },
         "Expertise": {
-          "title": "Especialista"
+          "name": "Especialista"
         },
         "Words of Creation": {
-          "title": "Palavras de Criação"
+          "name": "Palavras de Criação"
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiência em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Tool Proficiencies": {
-          "title": "Proficiências com Ferramentas"
+          "name": "Proficiências com Ferramentas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
+        },
+        "Prepared Spells": {
+          "name": "Magias Preparadas"
+        },
+        "Cantrips": {
+          "name": "Truques"
+        },
+        "Bardic Die": {
+          "name": "Dado de Inspiração"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
@@ -444,6 +485,11 @@
         "Inspired": {
           "name": "Inspirado",
           "description": "<p>Você recebeu Inspiração de Bardo. Uma vez, dentro da próxima uma hora, se você falhar em um teste de d20, você pode jogar o dado de Inspiração de Bardo e adicionar o resultado ao d20, transformando potencialmente a falha em sucesso. O dado de Inspiração de Bardo é gasto após ser jogado.</p>"
+        }
+      },
+      "advancement": {
+        "Recovery": {
+          "name": "Recuperação"
         }
       }
     },
@@ -482,7 +528,12 @@
     "phbbrdExpertise0": {
       "name": "Especialista",
       "description": "<p>Escolha duas perícias em que seja proficiente, mas não seja especialista. Você passa a ser especialista nessas perícias.</p><section class=\"secret\" id=\"secret-8Sp7JCTIzt2U5K6u\"><p><strong>Nota do Foundry</strong></p><p>Você será chamado a fazer a escolha quando alcançar este nível.</p></section>",
-      "requirements": "Bardo"
+      "requirements": "Bardo",
+      "advancement": {
+        "Expertise": {
+          "name": "Especialista"
+        }
+      }
     },
     "phbbrdFontOfInsp": {
       "name": "Fonte de Inspiração",
@@ -509,17 +560,22 @@
       "description": "<blockquote><p>Explore as profundezas do conhecimento mágico</p></blockquote><p>Os bardos do Colégio do Conhecimento coletam magias e segredos de diversas fontes, como tomos acadêmicos, ritos místicos e contos de camponeses. Os membros desse colégio se reúnem em bibliotecas e universidades para compartilhar seus conhecimentos uns com os outros. Eles também se reúnem em festivais ou assuntos de estado, onde podem expor a corrupção, revelar mentiras e zombar de figuras de autoridade presunçosas.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         },
         "Bonus Proficiencies": {
-          "title": "Proficiências Bônus"
+          "name": "Proficiências Bônus"
         }
       }
     },
     "phbbrdMagicalDis": {
       "name": "Descobertas Mágicas",
       "description": "<p>Você aprende duas magias à sua escolha. Elas podem vir da lista de magias do @UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{clérigo}, @UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU]{druida} ou @UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{mago}, ou de qualquer combinação deles. A magia escolhida deve ser um truque ou uma magia para a qual você tenha espaços de magia, conforme a tabela @UUID[Compendium.dnd5e.content24.JournalEntry.phbBard000000000.JournalEntryPage.V8pqIWlaL9GhY61t#equipment]{Características do Bardo}. Você sempre tem essas magias preparadas e, sempre que ganha um nível de bardo, pode substituir uma delas por outra que cumpra esses requisitos.</p>",
-      "requirements": "Colégio do Conhecimento"
+      "requirements": "Colégio do Conhecimento",
+      "advancement": {
+        "Choose Spells": {
+          "name": "Escolha as Magias"
+        }
+      }
     },
     "phbbrdMagicalSec": {
       "name": "Segredos Mágicos",
@@ -550,7 +606,12 @@
     "phbbrdWordsOfCre": {
       "name": "Palavras de Criação",
       "description": "<p>Você dominou duas das Palavras de Criação: as palavras da vida e da morte. Por conta disso, você sempre tem preparadas as magias @UUID[Compendium.dnd5e.spells24.Item.phbsplPowerWordK]{palavra de poder: matar} e @UUID[Compendium.dnd5e.spells24.Item.phbsplPowerWordH]{palavra de poder: salvar}. Ao conjurar qualquer uma delas, você pode atingir uma segunda criatura caso ela esteja a até 3 metros do primeiro alvo.</p><section id=\"secret-aHHp3ZnTrWPHHB7j\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Você recebe essas magias automaticamente à medida que sobe de nível.</p></section>",
-      "requirements": "Bardo"
+      "requirements": "Bardo",
+      "advancement": {
+        "Words of Life and Death": {
+          "name": "Palavras de Vida e Morte"
+        }
+      }
     },
     "phbclcBlessedHea": {
       "name": "Curandeiro Abençoado",
@@ -560,7 +621,13 @@
     "phbclcBlessedStr": {
       "name": "Golpes Abençoados",
       "description": "<p>O poder divino é infundido em você durante a batalha. Você ganha uma das seguintes opções à sua escolha (se uma delas for fornecida por uma subclasse de clérigo disponível em algum livro mais antigo, use apenas a opção escolhida para esta característica).</p><p><strong>Golpe Divino.</strong> Uma vez a cada um de seus turnos, acertar uma criatura com uma jogada de ataque com arma, você pode fazer com que o alvo sofra 1d8 pontos de dano necrótico ou radiante extra (à sua escolha).</p><p><strong>Conjuração Poderosa.</strong> Adicione seu modificador de Sabedoria ao dano que causa com qualquer truque de clérigo.</p><section id=\"secret-1YTjpzZamslVlTTM\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Ao avançar, você poderá escolher a opção de sua preferência.</p></section>",
-      "requirements": "Clérigo"
+      "requirements": "Clérigo",
+      "advancement": {
+        "Blessed Strikes Choice": {
+          "name": "Escolha de Golpes Abençoados",
+          "hint": "O poder divino é infundido em você durante a batalha. Você ganha uma das seguintes opções à sua escolha (se uma delas for fornecida por uma subclasse de clérigo disponível em algum livro mais antigo, use apenas a opção escolhida para esta característica)."
+        }
+      }
     },
     "phbclcChannelDiv": {
       "name": "Canalizar Divindade",
@@ -586,7 +653,7 @@
       },
       "advancement": {
         "Divine Spark Die Count": {
-          "title": "Número de Dados da Centelha Divina"
+          "name": "Número de Dados da Centelha Divina"
         }
       }
     },
@@ -594,43 +661,46 @@
       "name": "Clérigo",
       "description": "<h3>Traços Principais do Clérigo</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p>Atributo Primário</p></th><td><p>Sabedoria</p></td></tr><tr><th scope=\"row\"><p>Dado de Vida</p></th><td><p>D8 por nível de clérigo</p></td></tr><tr><th scope=\"row\"><p>Proficiência em Salvaguardas</p></th><td><p>Carisma, Sabedoria</p></td></tr><tr><th scope=\"row\"><p>Proficiências em Perícias</p></th><td><p><em>Escolha 2: </em>História, Intuição, Medicina, Persuasão ou Religião</p></td></tr><tr><th scope=\"row\"><p>Proficiências com Armas</p></th><td><p>Armas simples</p></td></tr><tr><th scope=\"row\"><p>Treinamento com Armadura</p></th><td><p>Armaduras leves e médias, escudos</p></td></tr><tr><th scope=\"row\"><p>Equipamento Inicial</p></th><td><p><em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbarmChainShirt]{Cota de malha parcial}, @UUID[Compendium.dnd5e.equipment24.Item.phbarmShield0000]{Escudo}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepMace000000]{Maça}, @UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo Sagrado}, @UUID[Compendium.dnd5e.equipment24.Item.phbagPriestsPack]{Kit de Sacerdote} e [[/award 7GP]]; ou (B) [[/award 110GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbclcCleric0000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um clérigo</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Clérigo.</li><li>Ganhe as características de 1º nível do Clérigo, listadas na tabela Características do Clérigo.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe os seguintes traços da tabela Traços Principais do Clérigo: dado de vida e treinamento com armaduras leves, médias e escudos.</li><li>Ganhe as características de 1º nível do Clérigo, listadas na tabela Características do Clérigo. Veja as regras de multiclasse no capítulo 2 para determinar seus espaços de magia disponíveis.</li></ul>",
       "advancement": {
+        "xtHP27K3z3naIFTi": {
+          "hint": "<p>Você ganha uma subclasse de Clérigo à sua escolha. As subclasses Domínio da Vida, Domínio da Luz, Domínio da Trapaça e Domínio da Guerra são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Clérigo. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Clérigo ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
-        },
-        "Channel Divinity Uses": {
-          "title": "Usos de Canalizar Divindade"
-        },
-        "Max Prepared Spells": {
-          "title": "Máximo de Magias Preparadas"
-        },
-        "Cantrips Known": {
-          "title": "Truques Conhecidos"
+          "name": "Características de Classe"
         },
         "Blessed Strikes": {
-          "title": "Golpes Abençoados"
+          "name": "Golpes Abençoados"
         },
         "Divine Order Choice": {
-          "title": "Escolha da Ordem Divina",
+          "name": "Escolha da Ordem Divina",
           "hint": "Você se dedicou a uma das seguintes funções sagradas à sua escolha."
         },
         "Blessed Strikes Choice": {
-          "title": "Opções de Golpes Abençoados",
+          "name": "Opções de Golpes Abençoados",
           "hint": "O poder divino é infundido em você durante a batalha. Você ganha uma das seguintes opções à sua escolha (se uma delas for fornecida por uma subclasse de clérigo disponível em algum livro mais antigo, use apenas a opção escolhida para esta característica)."
         },
         "Divine Strike": {
-          "title": "Golpe Divino"
+          "name": "Golpe Divino"
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiências em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
+        },
+        "Channel Divinity": {
+          "name": "Canalizar Divindade"
+        },
+        "Prepared Spells": {
+          "name": "Magias Preparadas"
+        },
+        "Cantrips": {
+          "name": "Truques"
         }
       }
     },
@@ -652,7 +722,13 @@
     "phbclcDivineOrde": {
       "name": "Ordem Divina",
       "description": "<p>Você se dedicou a um dos seguintes papéis sagrados à sua escolha.</p><p><strong>Protetor.</strong> Treinado para a batalha, você adquire proficiência com armas Marciais e treinamento com Armadura Pesada.</p><p><strong>Taumaturgo.</strong> Você conhece um truque adicional da @UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Lista de magias do clérigo}. Além disso, sua conexão mística com o divino lhe dá um bônus em seus testes de Inteligência (Arcanismo ou Religião). O bônus é igual ao seu modificador de Sabedoria (mínimo de +1).</p><section class=\"secret\" id=\"secret-mBkdTF86GHVjdNKD\"><p><strong>Nota do Foundry</strong></p><p>Ao avançar, você poderá escolher a opção de sua preferência.</p></section>",
-      "requirements": "Clérigo"
+      "requirements": "Clérigo",
+      "advancement": {
+        "Divine Order Choice": {
+          "name": "Escolha de Ordem Divina",
+          "hint": "Você se dedicou a uma das seguintes funções sagradas à sua escolha."
+        }
+      }
     },
     "phbclcEpicBoon00": {
       "name": "Bênção Épica",
@@ -680,17 +756,22 @@
       "description": "<blockquote><p>Acalente as dores do mundo.</p></blockquote><p>O Domínio da Vida concentra-se na energia positiva que ajuda a sustentar toda a vida no multiverso. Os clérigos desse domínio usam essa força vital como mestres em curar feridas.</p><p>A própria existência depende da energia positiva associada a esse domínio, portanto os clérigos de quase todas as tradições religiosas podem escolhê-lo. Esse domínio está particularmente associado a divindades agrícolas, deuses da cura ou da resistência e deuses do lar e da comunidade. As ordens religiosas de cura também buscam a magia desse domínio.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         },
         "Life Domain Spells": {
-          "title": "Magias de Domínio da Vida"
+          "name": "Magias de Domínio da Vida"
         }
       }
     },
     "phbclcLifeSpells": {
       "name": "Magias de Domínio da Vida",
       "description": "<p>Sua conexão com esse domínio divino garante que você sempre tenha certas magias prontas. Ao o atingir nível de clérigo especificado na tabela Magias de Domínio da Vida, você sempre terá as magias listadas preparadas.</p><table><caption>Magias de Domínio da Vida</caption><thead><tr><td>Nível de Clérigo</td><td>Magias Preparadas</td></tr></thead><tbody><tr><td>3</td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAid0000000]{Auxílio}, @UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Benção}, @UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Curar Ferimentos},<br />@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]{Restauração Menor}</p></td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplMassHealin]{Palavra Curativa em Massa}, @UUID[Compendium.dnd5e.spells24.Item.phbsplRevivify00]{Revivificar}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplAuraofLife]{Aura de Devoção}, @UUID[Compendium.dnd5e.spells24.Item.phbsplDeathWard0]{Proteção Contra Morte}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restauração Maior}, @UUID[Compendium.dnd5e.spells24.Item.phbsplMassCureWo]{Curar Ferimentos em Massa}</td></tr></tbody></table><section class=\"secret\" id=\"secret-Z9pAhvumQlf7onuP\"><p><strong>Nota do Foundry</strong></p><p>Essas magias são concedidas automaticamente conforme você avança de nível.</p></section>",
-      "requirements": "Domínio da Vida"
+      "requirements": "Domínio da Vida",
+      "advancement": {
+        "Life Domain Spells": {
+          "name": "Magias do Domínio da Vida"
+        }
+      }
     },
     "phbclcPreserveLi": {
       "name": "Preservar a Vida",
@@ -751,10 +832,10 @@
       "description": "<blockquote><p>Celebre a conexão com o mundo natural</p></blockquote><p>O Círculo da Terra é formado por místicos e sábios que protegem o conhecimento e os ritos antigos. Esses druidas se reúnem em círculos sagrados de árvores ou pedras verticais para sussurrar segredos primordiais em Druídico. Os membros mais sábios do círculo presidem essas cerimônias como sacerdotes principais de suas comunidades.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         },
         "Lands Aid Damage": {
-          "title": "Dano do Auxílio da Terra"
+          "name": "Dano do Auxílio da Terra"
         }
       }
     },
@@ -762,68 +843,88 @@
       "name": "Druida",
       "description": "<h3>Traços Principais do Druida</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p><strong>Atributo Primário</strong></p></th><td><p>Sabedoria</p></td></tr><tr><th scope=\"row\"><p><strong>Dado de Vida</strong></p></th><td><p>D8 por nível de druida</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Salvaguardas</strong></p></th><td><p>Inteligência e Sabedoria</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Perícias</strong></p></th><td><p><em>Escolha 2:</em> Arcanismo, Intuição, Lidar com Animais, Medicina, Natureza, Percepção, Religião ou Sobrevivência</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências com Armas</strong></p></th><td><p>Armas simples</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências com Ferramentas</strong></p></th><td><p>Kit de herbalismo</p></td></tr><tr><th scope=\"row\"><p><strong>Treinamento com Armadura</strong></p></th><td><p>Armaduras leves e escudos</p></td></tr><tr><th scope=\"row\"><p><strong>Equipamento inicial</strong></p></th><td><p><em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de Couro}, @UUID[Compendium.dnd5e.equipment24.Item.phbarmShield0000]{Escudo}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepSickle0000]{Foice}, @UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Foco Druídico} (@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastão}), @UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Kit de Explorador}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulHerbalismK]{Kit de Herbalismo} e [[/award 9GP]]; ou (B) [[/award 50GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbdrdDruid00000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um Druida …</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Druida.</li><li>Ganhe as características de 1º nível, listadas na tabela Características de Druida.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe os seguintes traços da tabela Traços Principais do Druida: Dado de vida e rteinamento com armaduras leves e escudos.</li><li>Ganhe as características de 1º nível, listadas na tabela Características de Druida. Veja as regras de multiclasse no capítulo 2 para determinar seus espaços de magia disponíveis.</li></ul>",
       "advancement": {
+        "jOMGuG8a0KfmaeJd": {
+          "hint": "<p>Você ganha uma subclasse de Druida à sua escolha. As subclasses Círculo da Terra, Círculo da Lua, Círculo do Mar e Círculo das Estrelas são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Druida. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Druida ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
-        },
-        "Cantrips Known": {
-          "title": "Truques Conhecidos"
-        },
-        "Max Prepared Spells": {
-          "title": "Máximo de Magias Preparadas"
+          "name": "Características de Classe"
         },
         "Wild Shape CR": {
-          "title": "ND da Forma Selvagem"
-        },
-        "Wild Shape Uses": {
-          "title": "Usos da Forma Selvagem"
+          "name": "ND da Forma Selvagem"
         },
         "Known Forms": {
-          "title": "Formas Conhecidas"
+          "name": "Formas Conhecidas"
         },
         "Druidic Spells": {
-          "title": "Magias de Druida"
+          "name": "Magias de Druida"
         },
         "Primal Order": {
-          "title": "Ordem Primordial",
+          "name": "Ordem Primordial",
           "hint": "Você se dedicou a uma das seguintes funções sagradas à sua escolha."
         },
         "Elemental Fury": {
-          "title": "Fúria Elemental",
+          "name": "Fúria Elemental",
           "hint": "O poder dos elementos flui através de você. Você ganha uma das seguintes opções à sua escolha."
         },
         "W0d3c6X31SgnFFYM": {
-          "title": "Fúria Elemental"
+          "name": "Fúria Elemental"
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiência em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Tool Proficiencies": {
-          "title": "Proficiências com Ferramentas"
+          "name": "Proficiências com Ferramentas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
         },
         "Druidic": {
-          "title": "Druídico",
+          "name": "Druídico",
           "hint": "Você conhece Druídico, o idioma secreto dos druidas."
+        },
+        "Cantrips": {
+          "name": "Truques"
+        },
+        "Prepared Spells": {
+          "name": "Magias Preparadas"
+        },
+        "Wild Shape": {
+          "name": "Forma Selvagem"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
     "phbdrdDruidic000": {
       "name": "Druídico",
       "description": "<p>Você domina Druídico, o idioma secreto dos Druidas. Ao aprender esse idioma antigo, você também adquiriu a habilidade mágica de se comunicar com animais; você sempre tem a magia  @UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{falar com animais} preparada.</p><p>Você pode usar Druídico para deixar mensagens ocultas. Você e outros que conhecem Druídico identificam automaticamente tal mensagem. Outros podem perceber a presença da mensagem com um teste de [[/check inv 15]], mas não podem decifrá-la sem magia.</p><section class=\"secret\" id=\"secret-5uD3Qi61JX7q2Fk8\"><p><strong>Nota do Foundry</strong></p><p>Druídico e falar com animais são adicionadas automaticamente durante o avanço.</p></section>",
-      "requirements": "Druida"
+      "requirements": "Druida",
+      "advancement": {
+        "Speak with Animals": {
+          "name": "Falar com Animais"
+        },
+        "Druidic": {
+          "name": "Druídico",
+          "hint": "Você conhece Druídico, o idioma secreto dos druidas."
+        }
+      }
     },
     "phbdrdElementalF": {
       "name": "Fúria Elemental",
       "description": "<p>O poder dos elementos flui através de você. Você ganha uma das seguintes opções à sua escolha.</p><p><strong>Conjuração Poderosa.</strong> Adicione seu modificador de Sabedoria ao dano que causa com qualquer truque de druida.</p><p><strong>Golpe Primordial.</strong> Uma vez a cada um de seus turnos, quando acertar uma criatura com uma jogada de ataque usando uma arma ou um ataque da sua forma de fera durante a Forma Selvagem, você pode fazer com que o alvo sofra 1d8 pontos de dano elétrico, [[/damage 1d8 type=cold]]{gélido}, [[/damage 1d8 type=fire]]{ígneo} ou [[/damage 1d8 type=lightning]]{trovejante} (escolha quando acertar).</p><section id=\"secret-kkxN7n7UL9XB7kWf\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Você será solicitado a escolher durante o avanço.</p></section>",
-      "requirements": "Druida"
+      "requirements": "Druida",
+      "advancement": {
+        "Choose Elemental Fury": {
+          "name": "Escolha a Fúria Elemental"
+        }
+      }
     },
     "phbdrdEpicBoon00": {
       "name": "Bênção Épica",
@@ -838,12 +939,22 @@
     "phbdrdLandSpells": {
       "name": "Magias do Círculo da Terra",
       "description": "<p>Sempre que você terminar um descanso longo, escolha um tipo de terreno: árido, polar, temperado ou tropical. Veja a tabela correspondente ao tipo escolhido abaixo: você tem as magias listadas de seu nível de druida e abaixo preparadas.</p><table><caption>Terreno Árido</caption><thead><tr><td>Nível de Druida</td><td>Magias do Círculo</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplBlur000000]{Turvar}, @UUID[Compendium.dnd5e.spells24.Item.phbsplBurningHan]{Mãos Flamejantes}, @UUID[Compendium.dnd5e.spells24.Item.phbsplFireBolt00]{Raio de Fogo}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de Fogo}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplBlight0000]{Malogro}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofSton]{Muralha de Pedra}</td></tr></tbody></table><table><caption>Terreno Polar</caption><thead><tr><td>Nível de Druida</td><td>Magias do Círculo</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFogCloud00]{Névoa Obscurecente}, @UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{Imobilizar Pessoa}, @UUID[Compendium.dnd5e.spells24.Item.phbsplRayofFrost]{Raio de Gelo}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplSleetStorm]{Nevasca}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplIceStorm00]{Tempestade Glacial}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplConeofCold]{Cone de Frio}</td></tr></tbody></table><table><caption>Terreno Temperado</caption><thead><tr><td>Nível de Druida</td><td>Magias do Círculo</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Passo Nebuloso}, @UUID[Compendium.dnd5e.spells24.Item.phbsplShockingGr]{Toque Chocante}, @UUID[Compendium.dnd5e.spells24.Item.phbsplSleep00000]{Sono}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Relâmpago}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFreedomofM]{Movimentação Livre}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplTreeStride]{Passo Arbóreo}</td></tr></tbody></table><table><caption>Terreno Tropical</caption><thead><tr><td>Nível de Druida</td><td>Magias do Círculo</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplAcidSplash]{Bolha Ácida}, @UUID[Compendium.dnd5e.spells24.Item.phbsplRayofSickn]{Raio Nauseante}, @UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]{Teia}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nuvem Fétida}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polimorfia}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplInsectPlag]{Praga de Insetos}</td></tr></tbody></table><section class=\"secret\" id=\"secret-0B8V69GLRm5swkth\"><p><strong>Nota do Foundry</strong></p><p>Esse recurso não automatiza a alternância entre as opções de magias preparadas.</p></section>",
-      "requirements": "Círculo da Terra"
+      "requirements": "Círculo da Terra",
+      "advancement": {
+        "Choose Land Type": {
+          "name": "Escolha o Tipo de Terra"
+        }
+      }
     },
     "phbdrdLandsAid00": {
       "name": "Auxílio da Terra",
       "description": "<p>Como uma ação mágica, você pode gastar um uso de Forma a Selvagem e escolher um ponto a até 18 metros de você. Flores de vitalidade e espinhos que drenam vida aparecem por um momento dentro de uma esfera de 3 metros de raio centrada nesse ponto. Cada criatura à sua escolha nessa esfera deve fazer uma salvaguarda de Constituição contra sua CD para evitar magia, sofrendo 2d6 pontos de dano necrótico se falhar, ou metade desse dano em caso de sucesso. Além disso, uma criatura à sua escolha nessa área recupera [[/healing @scale.land.lands-aid]]{[[lookup @scale.land.lands-aid]] pontos de vida}.</p><p>O dano e a cura aumentam em 1d6 quando você atinge os níveis de druida 10 (3d6) e 14 (4d6).</p><section class=\"secret\" id=\"secret-T1DFK6QJjzeJsysz\"><p><strong>Nota do Foundry</strong></p><p>Esse recurso inclui uma atividade para a Salvaguarda e cura.</p><p>Os valores de cura/dano são ajustados automaticamente à medida que você sobe de nível.</p></section>",
-      "requirements": "Círculo da Terra"
+      "requirements": "Círculo da Terra",
+      "advancement": {
+        "Damage & Healing": {
+          "name": "Dano e Cura"
+        }
+      }
     },
     "phbdrdNaturalRec": {
       "name": "Recuperação Natural",
@@ -906,12 +1017,22 @@
         "Nature's Ward: Tropical": {
           "name": "Proteção Natural: Tropical"
         }
+      },
+      "advancement": {
+        "Poisoned Immunity": {
+          "name": "Imunidade a Envenenado"
+        }
       }
     },
     "phbdrdPrimalOrde": {
       "name": "Ordem Primordial",
       "description": "<p>Você se dedicou a uma das seguintes funções sagradas à sua escolha.</p><p><strong>Mágico.</strong> Você conhece um truque adicional da lista de magias de Druida. Além disso, sua conexão mística com a natureza lhe concede um bônus em seus testes de Inteligência (Arcanismo ou Natureza). O bônus é igual ao seu modificador de Sabedoria (bônus mínimo de +1).</p><p><strong>Guarda.</strong> Treinado para a batalha, você adquire proficiência com armas Marciais e treinamento com armadura Média.</p><section id=\"secret-SgYOtpnQW9hL4WJ8\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Você será solicitado a escolher durante o avanço.</p></section>",
-      "requirements": "Druida"
+      "requirements": "Druida",
+      "advancement": {
+        "Choose Primal Order": {
+          "name": "Escolha a Ordem Primordial"
+        }
+      }
     },
     "phbdrdSpellcasti": {
       "name": "Conjuração",
@@ -964,6 +1085,14 @@
             }
           }
         }
+      },
+      "advancement": {
+        "Known Forms": {
+          "name": "Formas Conhecidas"
+        },
+        "Wild Shape CR": {
+          "name": "ND da Forma Selvagem"
+        }
       }
     },
     "phbfstBlessedWar": {
@@ -972,7 +1101,7 @@
       "requirements": "Paladino",
       "advancement": {
         "Choose Cantrips": {
-          "title": "Escolha Truques",
+          "name": "Escolha Truques",
           "hint": "Você aprende dois truques de clérigo à sua escolha. Chama sagrada e orientação são recomendadas. Os truques escolhidos contam como magias de paladino para você, e Carisma é seu atributo de conjuração para eles. Sempre que você ganhar um nível de paladino poderá substituir um desses truques por outro truque de clérigo."
         }
       }
@@ -983,28 +1112,38 @@
       "requirements": "Guardião",
       "advancement": {
         "Choose Cantrips": {
-          "title": "Escolha Truques",
+          "name": "Escolha Truques",
           "hint": "Você aprende dois truques de druida à sua escolha. Brilho estrelado e Orientação são recomendados. Os truques escolhidos contam como magias de guardião para você, e Sabedoria é seu atributo de conjuração para eles. Sempre que você ganhar um nível de guardião poderá substituir um desses truques por outro truque de druida."
         }
       }
     },
     "phbftrActionSurg": {
       "name": "Surto de Ação",
-      "description": "<p>Você é capaz de superar seus limites normais momentaneamente. No seu turno, você pode executar uma ação adicional que não seja a ação mágica.</p><p>Uma vez que usar esta característica, você não poderá fazê-lo novamente até terminar um descanso curto ou longo. A partir do nível 17, você pode usá-la duas vezes antes de um descanso, mas apenas uma vez no mesmo turno.</p><section id=\"secret-nYOY8k3V38g8mZIS\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Essa característica inclui uma limitação de uso que aumenta automaticamente no nível 17.</p></section>"
+      "description": "<p>Você é capaz de superar seus limites normais momentaneamente. No seu turno, você pode executar uma ação adicional que não seja a ação mágica.</p><p>Uma vez que usar esta característica, você não poderá fazê-lo novamente até terminar um descanso curto ou longo. A partir do nível 17, você pode usá-la duas vezes antes de um descanso, mas apenas uma vez no mesmo turno.</p><section id=\"secret-nYOY8k3V38g8mZIS\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Essa característica inclui uma limitação de uso que aumenta automaticamente no nível 17.</p></section>",
+      "advancement": {
+        "Action Surge Uses": {
+          "name": "Usos de Surto de Ação"
+        }
+      }
     },
     "phbftrAdditional": {
       "name": "Estilo de Luta Adicional",
-      "description": "<p>Você ganha outro @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{talento de Estilo de Luta} à sua escolha.</p>"
+      "description": "<p>Você ganha outro @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{talento de Estilo de Luta} à sua escolha.</p>",
+      "advancement": {
+        "Choose Fighting Style": {
+          "name": "Escolha um Estilo de Luta"
+        }
+      }
     },
     "phbftrChampion00": {
       "name": "Campeão",
       "description": "<blockquote><p>Busque a excelência físíca em combate.</p></blockquote><p>Um Campeão se concentra no desenvolvimento de proezas marciais em uma busca incessante pela vitória, combinando treinamento rigoroso e excelência física para desferir golpes devastadores, resistir ao perigo e conquistar a glória. Seja em competições atléticas ou batalhas sangrentas, Campeões lutam pelo título de vencedor.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         },
         "Fighting Style": {
-          "title": "Estilo de Luta"
+          "name": "Estilo de Luta"
         }
       }
     },
@@ -1021,43 +1160,51 @@
       "description": "<h3>Traços Principais do Guerreiro</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p><strong>Atributo Primário</strong></p></th><td><p>Força ou Destreza</p></td></tr><tr><th scope=\"row\"><p><strong>Dado de Vida</strong></p></th><td><p>D10 por nível de guerreiro</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Salvaguardas</strong></p></th><td><p>Força e Constituição</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Perícias</strong></p></th><td><p><em>Escolha 2:</em> Acrobacia, Atletismo, História, Intimidação, Lidar com Animais, Percepção, Persuasão ou Sobrevivência</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências com Armas</strong></p></th><td><p>Armas simples e marciais</p></td></tr><tr><th scope=\"row\"><p><strong>Treinamento com Armadura</strong></p></th><td><p>Armaduras leves, médias e pesadas, escudos</p></td></tr><tr><th scope=\"row\"><p><strong>Equipamento inicial</strong></p></th><td><p><em>Escolha A, B ou C:</em> (A) 8 @UUID[Compendium.dnd5e.equipment24.Item.phbwepJavelin000]{Azagaias}, @UUID[Compendium.dnd5e.equipment24.Item.phbarmChainMail0]{Cota de Malha}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espada Grande}, @UUID[Compendium.dnd5e.equipment24.Item.phbagDungeoneers]{Kit de Aventureiro}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepFlail00000]{Mangual} e [[/award 4GP]]; (B) 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}, @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Aljava}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepLongbow000]{Arco Longo}, @UUID[Compendium.dnd5e.equipment24.Item.phbarmStuddedLea]{Armadura de Couro Batido}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada Curta}, @UUID[Compendium.dnd5e.equipment24.Item.phbagDungeoneers]{Kit de Aventureiro} e [[/award 11GP]]; ou (C) [[/award 155GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbftrFighter000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um guerreiro...</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Guerreiro.</li><li>Ganhe as características de 1º nível de guerreiro, que estão listadas na Tabela Características de Guerreiro.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe as seguintes características da tabela Traços Principais do Guerreiro: Dado de vida, proficiência com armas marciais e treinamento com armaduras leves, médias e escudos.</li><li>Ganhe as características de 1º nível de guerreiro, que estão listadas na Tabela Características de Guerreiro.</li></ul>",
       "advancement": {
         "Class Features": {
-          "title": "Características de Classe"
+          "name": "Características de Classe"
         },
         "Action Surge": {
-          "title": "Surto de Ação"
+          "name": "Surto de Ação"
         },
         "Indomitable": {
-          "title": "Indomável"
+          "name": "Indomável"
         },
         "Second Wind": {
-          "title": "Recuperar Fôlego"
+          "name": "Recuperar Fôlego"
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiências em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
         },
         "Weapon Mastery": {
-          "title": "Maestria com Armas"
+          "name": "Maestria com Armas"
         },
         "Fighting Style": {
-          "title": "Estilo de Luta"
+          "name": "Estilo de Luta"
         },
         "Weapon Masteries Known": {
-          "title": "Maestrias com Armas Conhecidas"
+          "name": "Maestrias com Armas Conhecidas"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
     "phbftrFightingSt": {
       "name": "Estilo de Luta",
-      "description": "<p>Você apurou sua proeza marcial e ganha um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{talento de Estilo de Luta} à sua escolha. Defensivo é recomendado.</p>Sempre que ganhar um nível de guerreiro, você pode substituir o talento que escolheu por um talento de estilo de luta diferente. Em vez de escolhe um desses talentos, você pode escolher a opção abaixo.</p>"
+      "description": "<p>Você apurou sua proeza marcial e ganha um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{talento de Estilo de Luta} à sua escolha. Defensivo é recomendado.</p>Sempre que ganhar um nível de guerreiro, você pode substituir o talento que escolheu por um talento de estilo de luta diferente. Em vez de escolhe um desses talentos, você pode escolher a opção abaixo.</p>",
+      "advancement": {
+        "Fighting Style": {
+          "name": "Estilo de Luta"
+        }
+      }
     },
     "phbftrHeroicWarr": {
       "name": "Guerreiro Heroico",
@@ -1078,6 +1225,11 @@
       "activities": {
         "utility": {
           "roll": "Bônus"
+        }
+      },
+      "advancement": {
+        "Indomitable Uses": {
+          "name": "Usos de Indomável"
         }
       }
     },
@@ -1151,7 +1303,13 @@
     },
     "phbftrWeaponMast": {
       "name": "Maestria com Armas",
-      "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas, à sua escolha, com as quais tenha proficiência, como adagas e arcos curtos.</p><p>Sempre que você terminar um descanso longo, você poderá mudar os tipos de armas escolhidos. Por exemplo, você poderia passar a usar as propriedades de maestria de cimitarras e espadas curtas.</p>"
+      "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas, à sua escolha, com as quais tenha proficiência, como adagas e arcos curtos.</p><p>Sempre que você terminar um descanso longo, você poderá mudar os tipos de armas escolhidos. Por exemplo, você poderia passar a usar as propriedades de maestria de cimitarras e espadas curtas.</p>",
+      "advancement": {
+        "Weapon Mastery": {
+          "name": "Maestria com Armas",
+          "hint": "Seu treinamento com armas permite que você use as propriedades de maestria de mais tipos de armas."
+        }
+      }
     },
     "phbinvAgonizingB": {
       "name": "Explosão Agonizante",
@@ -1357,7 +1515,12 @@
     },
     "phbinvLessonsoft": {
       "name": "Ensinamentos dos Primeiros",
-      "description": "<blockquote><p>Pré-requisitos: bruxo de 2º nível ou superior</p></blockquote><p>Você recebeu conhecimentos de uma entidade anciã do multiverso, permitindo que ganhe um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento de origem} à sua escolha.</p><p><strong>Repetível. </strong>Você pode escolher essa Invocação mais de uma vez. Cada vez que o fizer, escolha um talento de origem diferente.</p>"
+      "description": "<blockquote><p>Pré-requisitos: bruxo de 2º nível ou superior</p></blockquote><p>Você recebeu conhecimentos de uma entidade anciã do multiverso, permitindo que ganhe um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento de origem} à sua escolha.</p><p><strong>Repetível. </strong>Você pode escolher essa Invocação mais de uma vez. Cada vez que o fizer, escolha um talento de origem diferente.</p>",
+      "advancement": {
+        "Choose Origin Feat": {
+          "name": "Escolha um Talento de Origem"
+        }
+      }
     },
     "phbinvLifedrinke": {
       "name": "Sorvedouro de Vida",
@@ -1486,7 +1649,15 @@
     },
     "phbinvPactTome00": {
       "name": "Pacto do Tomo",
-      "description": "<p>Tecendo fios de sombras, você conjura um livro em sua mão ao final de um descanso curto ou longo. Este @UUID[Compendium.dnd5e.classes24.Item.phbwlkBookOfShad]{Livro das Sombras} (você determina a aparência dele) contém magia sobrenatural que somente você pode acessar, concedendo-lhe os benefícios abaixo. O livro desaparece se você conjurar outro livro com essa característica ou se você morrer.</p><p><strong>Truques e Rituais.</strong> Quando o livro aparece, escolha três truques e escolha duas magias de 1° círculo que tenham a propriedade ritual. As magias podem ser da lista de magias de qualquer classe, e devem ser magias que você ainda não tem preparadas. Enquanto o livro estiver em seu poder, você tem as magias escolhidas preparadas, e elas funcionam como magias de bruxo para você.</p><p><strong>Foco de Conjuração.</strong> Você pode usar o livro como foco de conjuração.</p>"
+      "description": "<p>Tecendo fios de sombras, você conjura um livro em sua mão ao final de um descanso curto ou longo. Este @UUID[Compendium.dnd5e.classes24.Item.phbwlkBookOfShad]{Livro das Sombras} (você determina a aparência dele) contém magia sobrenatural que somente você pode acessar, concedendo-lhe os benefícios abaixo. O livro desaparece se você conjurar outro livro com essa característica ou se você morrer.</p><p><strong>Truques e Rituais.</strong> Quando o livro aparece, escolha três truques e escolha duas magias de 1° círculo que tenham a propriedade ritual. As magias podem ser da lista de magias de qualquer classe, e devem ser magias que você ainda não tem preparadas. Enquanto o livro estiver em seu poder, você tem as magias escolhidas preparadas, e elas funcionam como magias de bruxo para você.</p><p><strong>Foco de Conjuração.</strong> Você pode usar o livro como foco de conjuração.</p>",
+      "advancement": {
+        "Book of Shadows Cantrips": {
+          "name": "Truques do Livro das Sombras"
+        },
+        "Book of Shadows Rituals": {
+          "name": "Rituais do Livro das Sombras"
+        }
+      }
     },
     "phbinvRepellingB": {
       "name": "Explosão Repulsiva",
@@ -1753,32 +1924,38 @@
       "name": "Monge",
       "description": "<h3>Traços Principais do Monge</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p>Atributo Primário</p></th><td><p>Destreza e Sabedoria</p></td></tr><tr><th scope=\"row\"><p>Dado de Vida</p></th><td><p>D8 por nível de monge</p></td></tr><tr><th scope=\"row\"><p>Proficiência em Salvaguardas</p></th><td><p>Força e Destreza</p></td></tr><tr><th scope=\"row\"><p>Proficiências em Perícias</p></th><td><p><em>Escolha 2:</em> Acrobacia, Atletismo, História, Intuição, Religião ou Furtividade</p></td></tr><tr><th scope=\"row\"><p>Proficiências com Armas</p></th><td><p>Armas simples e armas marciais que tenham a propriedade leve</p></td></tr><tr><th scope=\"row\"><p>Proficiências com Ferramentas</p></th><td><p><em>Escolha um tipo de instrumento musical ou ferramentas de artesão</em></p></td></tr><tr><th scope=\"row\"><p>Treinamento com Armadura</p></th><td><p>Nenhum</p></td></tr><tr><th scope=\"row\"><p>Equipamento Inicial</p></th><td><p><em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000]{Lança}, 5 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Adagas}, Ferramentas de artesão ou instrumento musical escolhido na proficiência com ferramentas acima, @UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Kit de Explorador} e [[/award 11GP]]; ou (B) [[/award 50GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbmnkMonk000000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um monge</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Monge table.</li><li>Ganhe as características de 1º nível de monge, que estão listadas na Tabela Características de Monge.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe o traço dado de vida da tabela Traços Principais do Monge table.</li><li>Ganhe as características de 1º nível de monge, que estão listadas na Tabela Características de Monge.</li></ul>",
       "advancement": {
+        "OGo9kMbx7cFuGx00": {
+          "hint": "<p>Você ganha uma subclasse de Monge à sua escolha. As subclasses Guerreiro da Misericórdia, Guerreiro das Sombras, Guerreiro dos Elementos e Guerreiro da Mão Aberta são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Monge. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Monge ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
+          "name": "Características de Classe"
         },
         "Body and Mind": {
-          "title": "Corpo e Mente"
-        },
-        "Martial Arts Die": {
-          "title": "Dado de Artes Marciais"
+          "name": "Corpo e Mente"
         },
         "Unarmored Movement": {
-          "title": "Movimento sem Armadura"
+          "name": "Movimento sem Armadura"
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiência em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Tool Proficiencies": {
-          "title": "Proficiências com Ferramentas"
+          "name": "Proficiências com Ferramentas"
         },
         "Focus Points": {
-          "title": "Pontos de Foco"
+          "name": "Pontos de Foco"
+        },
+        "Martial Arts": {
+          "name": "Artes Marciais"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
@@ -1841,7 +2018,7 @@
       "description": "<blockquote><p>Domine as técnicas de combate desarmado</p></blockquote><p>Os Mestres da Mão Espalmada são especialistas em combate desarmado. Eles aprendem técnicas para empurrar e derrubar os oponentes e manipular sua própria energia para se proteger de danos.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         }
       }
     },
@@ -2015,7 +2192,12 @@
     },
     "phbpdnDevotionSp": {
       "name": "Magias do Juramento da Devoção",
-      "description": "<p>A mágica do seu juramento garante que você sempre tenha certas magias preparadas; ao atingir o nível de paladino especificado na tabela Magias do Juramento da Devoção, você sempre terá as magias listadas preparadas.</p><table><caption>Magias do Juramento da Devoção</caption><thead><tr><td>Nível de Paladino</td><td>Magias</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr]{Proteção contra o Bem e o Mal}, @UUID[Compendium.dnd5e.spells24.Item.phbsplShieldofFa]{Escudo da Fé}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplAid0000000]{Auxílio}, @UUID[Compendium.dnd5e.spells24.Item.phbsplZoneofTrut]{Zona da Verdade}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplBeaconofHo]{Sinal de Esperança}, @UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Dissipar Magia}</td></tr><tr><td>13</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFreedomofM]{Movimentação Livre}, @UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]{Defensor da Fé}</td></tr><tr><td>17</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommune000]{Comunhão}, @UUID[Compendium.dnd5e.spells24.Item.phbsplFlameStrik]{Coluna de Chamas}</td></tr></tbody></table><section class=\"secret\" id=\"secret-BJb1nvUMxSS77zuz\"><p><strong>Nota do Foundry</strong></p><p>As magias serão concedidas automaticamente à medida que você subir de nível.</p></section>"
+      "description": "<p>A mágica do seu juramento garante que você sempre tenha certas magias preparadas; ao atingir o nível de paladino especificado na tabela Magias do Juramento da Devoção, você sempre terá as magias listadas preparadas.</p><table><caption>Magias do Juramento da Devoção</caption><thead><tr><td>Nível de Paladino</td><td>Magias</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr]{Proteção contra o Bem e o Mal}, @UUID[Compendium.dnd5e.spells24.Item.phbsplShieldofFa]{Escudo da Fé}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplAid0000000]{Auxílio}, @UUID[Compendium.dnd5e.spells24.Item.phbsplZoneofTrut]{Zona da Verdade}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplBeaconofHo]{Sinal de Esperança}, @UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Dissipar Magia}</td></tr><tr><td>13</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFreedomofM]{Movimentação Livre}, @UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]{Defensor da Fé}</td></tr><tr><td>17</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommune000]{Comunhão}, @UUID[Compendium.dnd5e.spells24.Item.phbsplFlameStrik]{Coluna de Chamas}</td></tr></tbody></table><section class=\"secret\" id=\"secret-BJb1nvUMxSS77zuz\"><p><strong>Nota do Foundry</strong></p><p>As magias serão concedidas automaticamente à medida que você subir de nível.</p></section>",
+      "advancement": {
+        "Oath of Devotion Spells": {
+          "name": "Magias do Juramento da Devoção"
+        }
+      }
     },
     "phbpdnEpicBoon00": {
       "name": "Bênção Épica",
@@ -2031,7 +2213,12 @@
     },
     "phbpdnFightingSt": {
       "name": "Estilo de Luta",
-      "description": "<p>Você ganha um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{talento de Estilo de Luta} à sua escolha. Em vez de escolher um desses talentos, você pode escolher a opção abaixo.</p><hr /><p>@Embed[Compendium.dnd5e.classes24.Item.phbfstDruidicWar caption=false]</p>"
+      "description": "<p>Você ganha um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{talento de Estilo de Luta} à sua escolha. Em vez de escolher um desses talentos, você pode escolher a opção abaixo.</p><hr /><p>@Embed[Compendium.dnd5e.classes24.Item.phbfstDruidicWar caption=false]</p>",
+      "advancement": {
+        "Fighting Style": {
+          "name": "Estilo de Luta"
+        }
+      }
     },
     "phbpdnHolyNimbus": {
       "name": "Halo Sagrado",
@@ -2064,10 +2251,10 @@
       "description": "<blockquote><p>Defenda os ideais de justiça e ordem</p></blockquote><p>O Juramento da Devoção vincula os paladinos aos ideais de justiça e ordem. Esses paladinos se encaixam no arquétipo do cavaleiro de armadura brilhante. Eles mantêm os mais altos padrões de conduta e alguns, para o bem ou para o mal, impõem ao resto do mundo os mesmos padrões.</p><p>Muitos dos que fazem esse juramento são devotos de deuses da lei e do bem, e usam os princípios de seus deuses como medida pessoal de devoção. Outros têm os anjos como seus ideais e incorporam imagens de asas angelicais em seus elmos ou brasões.</p><p>Esses paladinos compartilham os seguintes princípios:</p><ul><li>Que sua palavra seja sua promessa.</li><li>Proteja os fracos e nunca tenha medo de agir.</li><li>Que seus atos de honra sejam um exemplo.</li></ul>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         },
         "Oath of Devotion Spells": {
-          "title": "Magias do Juramento da Devoção"
+          "name": "Magias do Juramento da Devoção"
         }
       }
     },
@@ -2075,41 +2262,47 @@
       "name": "Paladino",
       "description": "<h3>Traços Principais do Paladino</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p><strong>Atributo Primário</strong></p></th><td><p>Força e Carisma</p></td></tr><tr><th scope=\"row\"><p><strong>Dado de Vida</strong></p></th><td><p>D10 por nível de paladino</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Salvaguardas</strong></p></th><td><p>Carisma, Sabedoria</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Perícias</strong></p></th><td><p><em>Escolha 2: </em>Atletismo, Intuição, Intimidação, Medicina, Persuasão ou Religião</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências com Armas</strong></p></th><td><p>Armas simples e marciais</p></td></tr><tr><th scope=\"row\"><p><strong>Treinamento com Armadura</strong></p></th><td><p>Armaduras leves, médias e pesadas, escudos</p></td></tr><tr><th scope=\"row\"><p><strong>Equipamento inicial</strong></p></th><td><p><em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbarmChainMail0]{Cota de Malha}, @UUID[Compendium.dnd5e.equipment24.Item.phbarmShield0000]{Escudo}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada longa}, 6 @UUID[Compendium.dnd5e.equipment24.Item.phbwepJavelin000]{Azagaias}, @UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo Sagrado}, @UUID[Compendium.dnd5e.equipment24.Item.phbagPriestsPack]{Kit de Sacerdote} e [[/award 9GP]]; ou (B) [[/award 150GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbpdnPaladin000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um paladino...</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Paladino.</li><li>Ganhe as características de 1º nível do paladino, que estão listadas na tabela Características do Paladino.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe as seguintes características da tabela Traços Principais do Paladino table: Dado de vida, proficiência com armas marciais e treinamento com armaduras leves, médias e escudos.</li><li>Ganhe as características de 1º nível do paladino, que estão listadas na tabela Características do Paladino. Veja as regras de multiclasse no capítulo 2 para determinar seus espaços de magia disponíveis.</li></ul><blockquote><p><strong>Quebrando seu Juramento</strong></p><p>Um Paladino busca manter os mais altos padrões de conduta, mas até os mais dedicados podem falhar. Às vezes, um Paladino transgride seu juramento.</p><p>Ao quebrar um voto, um Paladino geralmente busca absolvição, passando a noite em vigília como sinal de penitência ou realizando um jejum. Após um rito de perdão, o Paladino retoma seu caminho.</p><p>Se o seu Paladino violar o juramento sem arrependimento, converse com seu Mestre. Nesse caso, o seu Paladino pode precisar escolher uma subclasse mais adequada ou até abandonar a classe em favor de outra.</p></blockquote>",
       "advancement": {
+        "tU89l5dpMkYJBBJ5": {
+          "hint": "<p>Você ganha uma subclasse de Paladino à sua escolha. As subclasses Juramento de Devoção, Juramento de Glória, Juramento dos Anciões e Juramento de Vingança são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Paladino. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Paladino ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
+          "name": "Características de Classe"
         },
         "Aura Distance": {
-          "title": "Distância da Aura"
-        },
-        "Max Prepared Spells": {
-          "title": "Máximo de Magias Preparadas"
-        },
-        "Channel Divinity Uses": {
-          "title": "Channel Divinity Uses"
+          "name": "Distância da Aura"
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiência em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
         },
         "Fighting Style": {
-          "title": "Estilo de Luta"
+          "name": "Estilo de Luta"
         },
         "Weapon Mastery": {
-          "title": "Maestria com Armas"
+          "name": "Maestria com Armas"
+        },
+        "Prepared Spells": {
+          "name": "Magias Preparadas"
+        },
+        "Channel Divinity": {
+          "name": "Canalizar Divindade"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
     "phbpdnPaladinsSm": {
       "name": "Destruição do Paladino",
-      "description": "<p>Você sempre tem a magia @UUID[Compendium.dnd5e.spells24.Item.phbsplDivineSmit]{Destruição Divina} preparada. Além disso, você pode conjurá-Ia sem gastar um espaço de magia, mas deve terminar um descanso longo antes de conjurá-Ia dessa forma novamente.</p><section id=\"secret-47mDL7wHB8aQP7SD\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Ao atingir esse nível, a magia Destruição Divina é adicionada à sua lista de magias como Sempre Preparada e com uma utilização livre.</p></section>"
+      "description": "<p>Você sempre tem a magia @UUID[Compendium.dnd5e.spells24.Item.phbsplDivineSmit]{Destruição Divina} preparada. Além disso, você pode conjurá-la sem gastar um espaço de magia, mas deve terminar um descanso longo antes de conjurá-la dessa forma novamente.</p><section id=\"secret-47mDL7wHB8aQP7SD\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Ao atingir esse nível, a magia Destruição Divina é adicionada à sua lista de magias como Sempre Preparada e com uma utilização livre.</p></section>"
     },
     "phbpdnProtection": {
       "name": "Aura de Proteção",
@@ -2171,7 +2364,13 @@
     },
     "phbpdnWeaponMast": {
       "name": "Maestria com Armas",
-      "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas à sua escolha com as quais você tem proficiência, como Arcos Longos e Espadas Curtas.</p><p>Sempre que completar um Descanso Longo, você pode alterar os tipos de armas que escolheu. Por exemplo, você pode mudar para usar as propriedades de maestria de Cimitarras e Espadas Longas.</p>"
+      "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas à sua escolha com as quais você tem proficiência, como Arcos Longos e Espadas Curtas.</p><p>Sempre que completar um Descanso Longo, você pode alterar os tipos de armas que escolheu. Por exemplo, você pode mudar para usar as propriedades de maestria de Cimitarras e Espadas Longas.</p>",
+      "advancement": {
+        "Weapon Mastery": {
+          "name": "Maestria com Armas",
+          "hint": "Seu treinamento com armas permite que você use as propriedades de maestria de mais tipos de armas."
+        }
+      }
     },
     "phbrgeCunningAct": {
       "name": "Ação Ardilosa",
@@ -2271,7 +2470,12 @@
     },
     "phbrgeExpertise0": {
       "name": "Especialista",
-      "description": "<p>Escolha duas perícias em que seja proficiente, mas não seja especialista. Você passa a ser especialista nessas perícias.</p><section class=\"secret\" id=\"secret-8Sp7JCTIzt2U5K6u\"><p><strong>Nota do Foundry</strong></p><p>Você será chamado a fazer a escolha quando alcançar este nível.</p></section>"
+      "description": "<p>Escolha duas perícias em que seja proficiente, mas não seja especialista. Você passa a ser especialista nessas perícias.</p><section class=\"secret\" id=\"secret-8Sp7JCTIzt2U5K6u\"><p><strong>Nota do Foundry</strong></p><p>Você será chamado a fazer a escolha quando alcançar este nível.</p></section>",
+      "advancement": {
+        "Expertise": {
+          "name": "Especialista"
+        }
+      }
     },
     "phbrgeFastHands0": {
       "name": "Mão Leve",
@@ -2305,43 +2509,49 @@
       "name": "Ladino",
       "description": "<h3>Traços Principais do Ladino</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p>Atributo Primário</p></th><td><p>Destreza</p></td></tr><tr><th scope=\"row\"><p>Dado de Vida</p></th><td><p>D8 por nível de ladino</p></td></tr><tr><th scope=\"row\"><p>Proficiência em Salvaguardas</p></th><td><p>Destreza e Inteligência</p></td></tr><tr><th scope=\"row\"><p>Proficiências em Perícias</p></th><td><p><em>Escolha 4: </em>Acrobacia, Atletismo, Enganação, Furtividade, Intimidação, Intuição, Investigação, Percepção, Persuasão ou Prestidigitação</p></td></tr><tr><th scope=\"row\"><p>Proficiências com Armas</p></th><td><p>Armas simples e armas marciais que tenham a propriedade leve ou acuidade</p></td></tr><tr><th scope=\"row\"><p>Proficiências com Ferramentas</p></th><td><p>Ferramentas de Ladrão</p></td></tr><tr><th scope=\"row\"><p>Treinamento com Armadura</p></th><td><p>Armaduras leves</p></td></tr><tr><th scope=\"row\"><p>Equipamento Inicial</p></th><td><p><em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de Couro}, 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Adagas}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada Curta}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00]{Arco Curto}, 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}, @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Aljava}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo]{Ferramentas de Ladrão}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBurglarsPac]{Kit de Assaltante} e [[/award 8GP]]; ou (B) [[/award 100GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbrgeRogue00000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um ladino...</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Ladino.</li><li>Ganhe as características de 1º nível do ladino, que estão listadas na Tabela Características do Ladino.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe as seguintes características da tabela Traços Principais do Ladino: Dado de vida, proficiência em uma perícia à sua escolha da lista de perícias do ladino, proficiência com ferramentas de ladrãoe treinamento com armaduras leves.</li><li>Ganhe as características de 1º nível do ladino, que estão listadas na @UUID[Compendium.dnd5e.content24.JournalEntry.phbRogue00000000.JournalEntryPage.gJV8iDqdNhRMLi5r#class-features]{Tabela Características do Ladino}.</li></ul>",
       "advancement": {
+        "YW6yxOO45ACMgnJT": {
+          "hint": "<p>Você ganha uma subclasse de Ladino à sua escolha. As subclasses Trapaceiro Arcano, Assassino, Lâmina da Alma e Ladrão são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Ladino. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Ladino ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
+          "name": "Características de Classe"
         },
         "Expertise": {
-          "title": "Especialista",
+          "name": "Especialista",
           "hint": "Você se torna Especialista em duas perícias nas quais tenha proficiência, à sua escolha. Furtividade e Prestidigitação são recomendadas, caso tenha proficiência nelas."
         },
         "sqWH6tnUg7jiGaEj": {
-          "title": "Especialista"
+          "name": "Especialista"
         },
         "Sneak Attack": {
-          "title": "Ataque Furtivo"
+          "name": "Ataque Furtivo"
         },
         "Thieves' Cant": {
-          "title": "Gíria do Ladrão",
+          "name": "Gíria do Ladrão",
           "hint": "Você aprendeu vários dialetos pelas comunidades em que atuou com seus talentos clandestinos. Você conhece a Gíria do Ladrão e um outro idioma à sua escolha dentre os idiomas abaixo."
         },
         "FiaNLovfP6tnY4tD": {
           "hint": "Sua mente perspicaz é excepcionalmente difícil de controlar. Você ganha proficiência nas salvaguardas de Sabedoria e Carisma."
         },
         "Weapon Mastery": {
-          "title": "Maestria com Armas"
+          "name": "Maestria com Armas"
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiências em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Tool Proficiencies": {
-          "title": "Proficiências com Ferramentas"
+          "name": "Proficiências com Ferramentas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
@@ -2390,7 +2600,7 @@
       "description": "<blockquote><p>Cace tesouros como um aventureiro clássico.</p></blockquote><p>Uma mistura de assaltante, caçador de tesouros e explorador, você é a epítome de um aventureiro. Além de melhorar sua agilidade e furtividade, você ganha habilidades úteis para imergir em ruínas e tirar proveito dos itens mágicos que lá encontrar.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         }
       }
     },
@@ -2400,7 +2610,13 @@
     },
     "phbrgeThievesCan": {
       "name": "Gíria do Ladrão",
-      "description": "<p>Você aprendeu vários idiomas nas comunidades onde usou seus talentos gatunos. Você conhece a Gíria dos Ladrões e outro idioma à sua escolha, que você escolhe nas tabelas de idiomas na @UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw#choose-languages]{criação de personagem}.</p><section class=\"secret\" id=\"secret-xG1Y223QZRsrOTCZ\"><p><strong>Nota do Foundry</strong></p><p>A Gíria do Ladrão será adicionada automaticamente à sua ficha e você será solicitado a escolher o idioma adicional.</p></section>"
+      "description": "<p>Você aprendeu vários idiomas nas comunidades onde usou seus talentos gatunos. Você conhece a Gíria dos Ladrões e outro idioma à sua escolha, que você escolhe nas tabelas de idiomas na @UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw#choose-languages]{criação de personagem}.</p><section class=\"secret\" id=\"secret-xG1Y223QZRsrOTCZ\"><p><strong>Nota do Foundry</strong></p><p>A Gíria do Ladrão será adicionada automaticamente à sua ficha e você será solicitado a escolher o idioma adicional.</p></section>",
+      "advancement": {
+        "Thieves' Cant": {
+          "name": "Gíria do Ladrão",
+          "hint": "Você aprendeu vários dialetos pelas comunidades em que atuou com seus talentos clandestinos. Você conhece a Gíria do Ladrão e um outro idioma à sua escolha dentre os idiomas abaixo."
+        }
+      }
     },
     "phbrgeUncannyDod": {
       "name": "Esquiva Sobrenatural",
@@ -2424,7 +2640,13 @@
     },
     "phbrgeWeaponMast": {
       "name": "Maestria com Armas",
-      "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas, à sua escolha, com as quais tenha proficiência, como adagas e arcos curtos.</p><p>Sempre que você terminar um descanso longo, você poderá mudar os tipos de armas escolhidos. Por exemplo, você poderia passar a usar as propriedades de maestria de cimitarras e espadas curtas.</p>"
+      "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas, à sua escolha, com as quais tenha proficiência, como adagas e arcos curtos.</p><p>Sempre que você terminar um descanso longo, você poderá mudar os tipos de armas escolhidos. Por exemplo, você poderia passar a usar as propriedades de maestria de cimitarras e espadas curtas.</p>",
+      "advancement": {
+        "Weapon Mastery": {
+          "name": "Maestria com Armas",
+          "hint": "Seu treinamento com armas permite que você use as propriedades de maestria de mais tipos de armas."
+        }
+      }
     },
     "phbrgrDefensiveT": {
       "name": "Táticas Defensivas",
@@ -2443,7 +2665,12 @@
     },
     "phbrgrDeftExplor": {
       "name": "Explorador Hábil",
-      "description": "<p>Thanks to your travels, you gain the following benefits.</p><p><strong>Expertise.</strong> Choose one of your skill proficiencies with which you lack Expertise. You gain Expertise in that skill.</p><p><strong>Languages.</strong> You know two languages of your choice from the language tables in chapter 2.</p><section class=\"secret\" id=\"secret-MKYXod5Sdpyj2x7V\"><p><strong>Nota do Foundry</strong></p><p>You will be prompted for choices when you add the Ranger class to your character sheet.</p></section>"
+      "description": "<p>Graças às suas viagens, você obtém os seguintes benefícios.</p><p><strong>Especialista.</strong> Escolha uma de suas perícias com a qual você tenha proficiência mas não seja Especialista. Você se torna Especialista nessa perícia.</p><p><strong>Idiomas.</strong> Você conhece dois idiomas à sua escolha das tabelas de idiomas do capítulo 2.</p><section class=\"secret\" id=\"secret-MKYXod5Sdpyj2x7V\"><p><strong>Nota do Foundry</strong></p><p>Ao adicionar a classe Guardião na sua planilha de personagem, você será solicitado a fazer as escolhas.</p></section>",
+      "advancement": {
+        "Expertise": {
+          "name": "Especialista"
+        }
+      }
     },
     "phbrgrEpicBoon00": {
       "name": "Bênção Épica",
@@ -2451,7 +2678,12 @@
     },
     "phbrgrExpertise0": {
       "name": "Especialista",
-      "description": "<p>Choose two of your skill proficiencies with which you lack Expertise. You gain Expertise in those skills.</p><section class=\"secret\" id=\"secret-8Sp7JCTIzt2U5K6u\"><p><strong>Nota do Foundry</strong></p><p>You will be prompted with a choice when you reach this level.</p></section>"
+      "description": "<p>Escolha uma de suas perícias com a qual você tenha proficiência mas não seja Especialista. Você se torna Especialista nessa perícia.</p><section class=\"secret\" id=\"secret-8Sp7JCTIzt2U5K6u\"><p><strong>Nota do Foundry</strong></p><p>Quando você chegar a esse nível, será solicitado que você faça uma escolha.</p></section>",
+      "advancement": {
+        "Expertise": {
+          "name": "Especialista"
+        }
+      }
     },
     "phbrgrExtraAttac": {
       "name": "Ataque Extra",
@@ -2462,7 +2694,7 @@
       "description": "<p>Você sempre tem a magia @UUID[Compendium.dnd5e.spells24.Item.phbsplHuntersMar]{Marca do Predador} preparada. Você pode conjurá-la duas vezes sem gastar um espaço de magia, e você restaura todos os usos gastos desta característica ao completar um Descanso Longo.</p><p>O número de vezes que você pode conjurar a magia sem um espaço de magia aumenta ao atingir certos níveis de Guardião, conforme mostrado na coluna Inimigo Favorito da tabela Características de Guardião.</p>",
       "advancement": {
         "Favored Enemy": {
-          "title": "Inimigo Favorito"
+          "name": "Inimigo Favorito"
         }
       }
     },
@@ -2477,7 +2709,12 @@
     },
     "phbrgrFightingSt": {
       "name": "Estilo de Luta",
-      "description": "<p>Você ganha um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{talento de Estilo de Luta} à sua escolha. Em vez de escolher um desses talentos, você pode escolher a opção abaixo.</p><hr /><p>@Embed[Compendium.dnd5e.classes24.Item.phbfstDruidicWar caption=false]</p>"
+      "description": "<p>Você ganha um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{talento de Estilo de Luta} à sua escolha. Em vez de escolher um desses talentos, você pode escolher a opção abaixo.</p><hr /><p>@Embed[Compendium.dnd5e.classes24.Item.phbfstDruidicWar caption=false]</p>",
+      "advancement": {
+        "Fighting Style": {
+          "name": "Estilo de Luta"
+        }
+      }
     },
     "phbrgrFoeSlayer0": {
       "name": "Matador de Inimigos Favoritos",
@@ -2493,7 +2730,7 @@
       "description": "<blockquote><p>Proteja a natureza e os povos da destruição</p></blockquote><p>Você persegue presas por todo lugar, usando suas habilidades como Caçador para proteger a natureza e os povos daqueles que buscam destruí-los.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         }
       }
     },
@@ -2532,41 +2769,47 @@
       "name": "Guardião",
       "description": "<h3>Traços Principais do Guardião</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p><strong>Atributo Primário</strong></p></th><td><p>Destreza e Sabedoria</p></td></tr><tr><th scope=\"row\"><p><strong>Dado de Vida</strong></p></th><td><p>D10 por nível de guardião</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Salvaguardas</strong></p></th><td><p>Força e Destreza</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Perícias</strong></p></th><td><p><em>Escolha 3:</em> Lidar com Animais, Atletismo, Intuição, Investigação, Natureza, Percepção, Furtividade ou Sobrevivência</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências com Armas</strong></p></th><td><p>Armas simples e marciais</p></td></tr><tr><th scope=\"row\"><p><strong>Treinamento com Armadura</strong></p></th><td><p>Armaduras leves e médias, escudos</p></td></tr><tr><th scope=\"row\"><p><strong>Equipamento inicial</strong></p></th><td><p><em>Escolha A ou B: </em>(A) @UUID[Compendium.dnd5e.equipment24.Item.phbarmStuddedLea]{Armadura de Couro Batido}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada Curta}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepLongbow000]{Arco Longo}, 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}, @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Aljava}, @UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Foco Druídico} (@UUID[Compendium.dnd5e.equipment24.Item.phbdfcSprigofmis]{ramo de visco}), @UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Kit de Explorador} e [[/award 7GP]]; ou (B) [[/award 150GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbrgrRanger0000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um guardião...</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Guardião table.</li><li>Ganhe as características de 1º nível do guardião, que estão listadas na Tabela Características de Guardião.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe as seguintes características da tabela Traços Principais do Guardião table: Dado de vida, proficiência com armas marciais, perícia em uma perícia à sua escolha da lista de perícias do guaridão e treinamento com armaduras leves, médias e escudos.</li><li>Ganhe as características de 1º nível do guardião, que estão listadas na Tabela Características de Guardião. Veja as regras de multiclasse no capítulo 2 para determinar seus espaços de magia disponíveis.</li></ul>",
       "advancement": {
+        "eJTiCO9yVqCP1Ptd": {
+          "hint": "<p>Você ganha uma subclasse de Guardião à sua escolha. As subclasses Mestre das Feras, Andarilho Feérico, Perseguidor Sombrio e Caçador são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Guardião. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Guardião ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
+          "name": "Características de Classe"
         },
         "Expertise": {
-          "title": "Especialista"
+          "name": "Especialista"
         },
         "Favored Enemy": {
-          "title": "Inimigo Favorito"
+          "name": "Inimigo Favorito"
         },
         "Deft Explorer": {
-          "title": "Explorador Hábil"
+          "name": "Explorador Hábil"
         },
         "Hunter's Mark Damage": {
-          "title": "Dano da Marca do Predador"
-        },
-        "Max Prepared Spells": {
-          "title": "Máximo de Magias Preparadas"
+          "name": "Dano da Marca do Predador"
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiência em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
         },
         "Fighting Style": {
-          "title": "Estilo de Luta"
+          "name": "Estilo de Luta"
         },
         "Weapon Mastery": {
-          "title": "Maestria com Armas"
+          "name": "Maestria com Armas"
+        },
+        "Prepared Spells": {
+          "name": "Magias Preparadas"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
@@ -2662,7 +2905,13 @@
     },
     "phbrgrWeaponMast": {
       "name": "Maestria com Armas",
-      "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas à sua escolha com as quais você tem proficiência, como Arcos Longos e Espadas Curtas.</p><p>Sempre que completar um Descanso Longo, você pode alterar os tipos de armas que escolheu. Por exemplo, você pode mudar para usar as propriedades de maestria de Cimitarras e Espadas Longas.</p>"
+      "description": "<p>Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas à sua escolha com as quais você tem proficiência, como Arcos Longos e Espadas Curtas.</p><p>Sempre que completar um Descanso Longo, você pode alterar os tipos de armas que escolheu. Por exemplo, você pode mudar para usar as propriedades de maestria de Cimitarras e Espadas Longas.</p>",
+      "advancement": {
+        "Weapon Mastery": {
+          "name": "Maestria com Armas",
+          "hint": "Seu treinamento com armas permite que você use as propriedades de maestria de mais tipos de armas."
+        }
+      }
     },
     "phbscrArcaneApot": {
       "name": "Apoteose Arcana",
@@ -2685,10 +2934,10 @@
       "description": "<blockquote><p>Respire a magia dos dragões</p></blockquote><p>Sua magia inata tem origem na dádiva de um dragão. Talvez um dragão ancião diante da morte tenha legado parte de seu poder mágico a você ou a seu antepassado. Você pode ter absorvido magia de um local infundido com o poder dos dragões. Ou talvez você tenha manuseado alguma peça retirada do tesouro de um dragão que estava impregnada de poder dracônico. Ou você pode ter um dragão como antepassado.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         },
         "Draconic Spells": {
-          "title": "Magias Dracônicas",
+          "name": "Magias Dracônicas",
           "hint": "Ao atingir o nível de feiticeiro especificado na tabela Magias Dracônicas, você sempre terá as magias listadas preparadas."
         },
         "8UnvG3X4TR3MpCGe": {
@@ -2698,7 +2947,13 @@
     },
     "phbscrDraconicSp": {
       "name": "Magias Dracônicas",
-      "description": "<p>Ao atingir o nível de feiticeiro especificado na tabela Magias Dracônicas, você sempre terá as magias listadas preparadas.</p><table><caption>Magias Dracônicas</caption><thead><tr><td>Nível de Feiticeiro</td><td>Magias</td></tr></thead><tbody><tr><td>3</td><td><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplAlterSelf0]{Alterar-se}, @UUID[Compendium.dnd5e.spells24.Item.phbsplChromaticO]{Orbe Cromático}, @UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Comando}, @UUID[Compendium.dnd5e.spells24.Item.phbsplDragonsBre]{Sopro de Dragão}</em></td></tr><tr><td>5</td><td><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]{Medo}, @UUID[Compendium.dnd5e.spells24.Item.phbsplFly0000000]{Voo}</em></td></tr><tr><td>7</td><td><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplArcaneEye0]{Olho Arcano}, @UUID[Compendium.dnd5e.spells24.Item.phbsplCharmMonst]{Enfeitiçar Monstro}</em></td></tr><tr><td>9</td><td><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLegendLore]{Lendas e Histórias}, @UUID[Compendium.dnd5e.spells24.Item.phbsplSummonDrag]{Convocar Dragão}</em></td></tr></tbody></table><section class=\"secret\" id=\"secret-kL8H0ClyrUNajoht\"><p><strong>Nota do Foundry</strong></p><p>As magias serão concedidas automaticamente à medida que você subir de nível.</p></section>"
+      "description": "<p>Ao atingir o nível de feiticeiro especificado na tabela Magias Dracônicas, você sempre terá as magias listadas preparadas.</p><table><caption>Magias Dracônicas</caption><thead><tr><td>Nível de Feiticeiro</td><td>Magias</td></tr></thead><tbody><tr><td>3</td><td><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplAlterSelf0]{Alterar-se}, @UUID[Compendium.dnd5e.spells24.Item.phbsplChromaticO]{Orbe Cromático}, @UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Comando}, @UUID[Compendium.dnd5e.spells24.Item.phbsplDragonsBre]{Sopro de Dragão}</em></td></tr><tr><td>5</td><td><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]{Medo}, @UUID[Compendium.dnd5e.spells24.Item.phbsplFly0000000]{Voo}</em></td></tr><tr><td>7</td><td><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplArcaneEye0]{Olho Arcano}, @UUID[Compendium.dnd5e.spells24.Item.phbsplCharmMonst]{Enfeitiçar Monstro}</em></td></tr><tr><td>9</td><td><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLegendLore]{Lendas e Histórias}, @UUID[Compendium.dnd5e.spells24.Item.phbsplSummonDrag]{Convocar Dragão}</em></td></tr></tbody></table><section class=\"secret\" id=\"secret-kL8H0ClyrUNajoht\"><p><strong>Nota do Foundry</strong></p><p>As magias serão concedidas automaticamente à medida que você subir de nível.</p></section>",
+      "advancement": {
+        "Draconic Spells": {
+          "name": "Magias Dracônicas",
+          "hint": "Ao atingir o nível de feiticeiro especificado na tabela Magias Dracônicas, você sempre terá as magias listadas preparadas."
+        }
+      }
     },
     "phbscrDragonComp": {
       "name": "Companheiro Dragão",
@@ -2751,6 +3006,11 @@
           "name": "Venenoso",
           "condition": "Quando você conjura uma magia que causa dano correspondente à sua afinidade elemental"
         }
+      },
+      "advancement": {
+        "Choose Elemental Affinity": {
+          "name": "Escolha a Afinidade Elemental"
+        }
       }
     },
     "phbscrEpicBoon00": {
@@ -2786,36 +3046,48 @@
     },
     "phbscrMetamagic0": {
       "name": "Metamagia",
-      "description": "<p>Como seu poder flui de dentro para fora, você pode alterar suas magias conforme necessário; você ganha duas opções de Metamagia à sua escolha dentre as “Opcões de Metamagia”, mais adiante na descrição dessa classe. Você usa as opções escolhidas para modificar temporariamente as magias que conjura. Para usar uma opção, você deve gastar o custo dela em pontos de feitiçaria.</p><p>Você só pode usar uma opção de Metamagia em cada magia que conjurar, a menos que a opção diga o contrário.</p><p>Sempre que você ganhar um nível de feiticeiro poderá substituir uma de suas opções de Metamagia por outra que não conhece. Você ganha duas opções adicionais no 10° nível de feiticeiro e mais duas no 17º nível de feiticeiro.</p><section id=\"secret-IKw7Qq4qXvzx5Iqj\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>À medida que você subir de nível, será solicitado que escolha opções de metamagia.</p></section>"
+      "description": "<p>Como seu poder flui de dentro para fora, você pode alterar suas magias conforme necessário; você ganha duas opções de Metamagia à sua escolha dentre as “Opcões de Metamagia”, mais adiante na descrição dessa classe. Você usa as opções escolhidas para modificar temporariamente as magias que conjura. Para usar uma opção, você deve gastar o custo dela em pontos de feitiçaria.</p><p>Você só pode usar uma opção de Metamagia em cada magia que conjurar, a menos que a opção diga o contrário.</p><p>Sempre que você ganhar um nível de feiticeiro poderá substituir uma de suas opções de Metamagia por outra que não conhece. Você ganha duas opções adicionais no 10° nível de feiticeiro e mais duas no 17º nível de feiticeiro.</p><section id=\"secret-IKw7Qq4qXvzx5Iqj\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>À medida que você subir de nível, será solicitado que escolha opções de metamagia.</p></section>",
+      "advancement": {
+        "Metamagic": {
+          "name": "Metamagia",
+          "hint": "Como seu poder flui de dentro para fora, você pode alterar suas magias conforme necessário; você ganha duas opções de Metamagia à sua escolha."
+        }
+      }
     },
     "phbscrSorcerer00": {
       "name": "Feiticeiro",
       "description": "<h3>Traços Principais do Feiticeiro</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p><strong>Atributo Primário</strong></p></th><td><p>Carisma</p></td></tr><tr><th scope=\"row\"><p><strong>Dado de Vida</strong></p></th><td><p>D6 por nível de feiticeiro</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Salvaguardas</strong></p></th><td><p>Constituição e Carisma</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Perícias</strong></p></th><td><p><em>Escolha 2:</em> Arcanismo, Enganação, Intuição, Intimidação, Persuasão ou Religião</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências com Armas</strong></p></th><td><p>Armas simples</p></td></tr><tr><th scope=\"row\"><p><strong>Treinamento com Armadura</strong></p></th><td><p>Nenhum</p></td></tr><tr><th scope=\"row\"><p><strong>Equipamento inicial</strong></p></th><td><p><em>Escolha A ou B: </em>(A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000]{Lança}, 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Adagas}, @UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco Arcano} (@UUID[Compendium.dnd5e.equipment24.Item.phbafcCrystal000]{cristal}), @UUID[Compendium.dnd5e.equipment24.Item.phbagDungeoneers]{Kit de Aventureiro} e [[/award 28GP]]; ou (B) [[/award 50GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbscrSorcerer00 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um feiticeiro</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Feiticeiro table.</li><li>Ganhe as características de 1º nível do feiticeiro, que estão listadas na @UUID[Compendium.dnd5e.content24.JournalEntry.phbSorcerer00000.JournalEntryPage.fsqRUA4acVXH4I3O#class-features]{tabela Características do Feiticeiro}.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe os dados de vida da tabela Traços Principais do Feiticeiro.</li><li>Ganhe as características de 1º nível do feiticeiro, que estão listadas na tabela Características do Feiticeiro. Veja as @UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.vcs4jfEKRxPCsgXm]{regras de multiclasse} para determinar seus espaços de magia disponíveis.</li></ul>",
       "advancement": {
+        "q7N6Am8hFSq15JTl": {
+          "hint": "<p>Você ganha uma subclasse de Feiticeiro à sua escolha. As subclasses Feitiçaria Aberrante, Feitiçaria Mecânica, Feitiçaria Dracônica e Feitiçaria da Magia Selvagem são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Feiticeiro. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Feiticeiro ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
-        },
-        "Max Prepared Spells": {
-          "title": "Máximo de Magias Preparadas"
-        },
-        "Cantrips Known": {
-          "title": "Truques Conhecidos"
+          "name": "Características de Classe"
         },
         "Metamagic": {
-          "title": "Metamagia",
+          "name": "Metamagia",
           "hint": "Como seu poder flui de dentro para fora, você pode alterar suas magias conforme necessário; você ganha duas opções de Metamagia à sua escolha."
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiência em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Sorcery Points": {
-          "title": "Pontos de Feitiçaria"
+          "name": "Pontos de Feitiçaria"
+        },
+        "Prepared Spells": {
+          "name": "Magias Preparadas"
+        },
+        "Cantrips": {
+          "name": "Truques"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
@@ -2846,7 +3118,12 @@
     },
     "phbwlkContactPat": {
       "name": "Contatar Patrono",
-      "description": "<p>No passado, você costumava contatar seu patrono por meio de intermediários. Agora você pode se comunicar diretamente; você sempre tem a magia @UUID[Compendium.dnd5e.spells24.Item.phbsplContactOth]{contato extra-planar} preparada. Com essa característica você pode conjurar a magia sem gastar um espaço de magia para contatar seu patrono e, além disso, é automaticamente bem-sucedido na salvaguarda da magia.</p><p>Uma vez que conjurar a magia dessa forma, você não poderá fazê-lo novamente até que termine um descanso longo.</p><section class=\"secret\" id=\"secret-ZobRIiK6iB3SlCis\"><p><strong>Nota do Foundry</strong></p><p>A magia é concedida a você automaticamente neste nível, com utilização gratuita.</p></section>"
+      "description": "<p>No passado, você costumava contatar seu patrono por meio de intermediários. Agora você pode se comunicar diretamente; você sempre tem a magia @UUID[Compendium.dnd5e.spells24.Item.phbsplContactOth]{contato extra-planar} preparada. Com essa característica você pode conjurar a magia sem gastar um espaço de magia para contatar seu patrono e, além disso, é automaticamente bem-sucedido na salvaguarda da magia.</p><p>Uma vez que conjurar a magia dessa forma, você não poderá fazê-lo novamente até que termine um descanso longo.</p><section class=\"secret\" id=\"secret-ZobRIiK6iB3SlCis\"><p><strong>Nota do Foundry</strong></p><p>A magia é concedida a você automaticamente neste nível, com utilização gratuita.</p></section>",
+      "advancement": {
+        "Contact Other Plane": {
+          "name": "Contatar Outro Plano"
+        }
+      }
     },
     "phbwlkDarkOnesBl": {
       "name": "Bênção do Tenebroso",
@@ -2870,7 +3147,12 @@
     },
     "phbwlkEldritchIn": {
       "name": "Invocações Místicas",
-      "description": "<p>Você descobriu Invocações Místicas, fragmentos de conhecimento proibido que lhe conferem uma habilidade mágica permanente ou outros ensinamentos. Você recebe uma invocação à sua escolha, como @UUID[Compendium.dnd5e.classes24.Item.phbinvPactTome00]{Pacto do Tomo}. As invocações são descritas na seção @UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000.JournalEntryPage.FA4hxx49eazhISIt]{Opções de Invocações Místicas}.</p><p><strong>Pré-requisitos.</strong> Se uma invocação tiver um pré-requisito, você deve atendê-lo para aprender essa invocação. Por exemplo, se uma invocação exigir que você seja um Bruxo de nível 5 ou superior, você pode selecionar a invocação quando alcançar o nível 5 de Bruxo.</p><p><strong>Substituindo e Obtendo Invocações.</strong> Ao alcançar um nível de Bruxo, você pode substituir uma de suas invocações por outra para a qual se qualifica. Você não pode substituir uma invocação se ela for um pré-requisito para outra invocação que você tenha.</p><p>Ao alcançar certos níveis de Bruxo, você adquire mais invocações à sua escolha, conforme mostrado na coluna Invocações da tabela Características do Bruxo.</p><p><strong>Máximo atual de Invocações Místicas:</strong> [[lookup @scale.warlock.invocations-known]]</p><p>Você não pode escolher a mesma invocação mais de uma vez, a menos que a descrição da invocação indique o contrário.</p><section class=\"secret\" id=\"secret-Oe1om6AaBjTtabpK\"><p><strong>Nota do Foundry</strong></p><p>Você será solicitado a fazer suas escolhas à medida que subir de nível. O sistema de avanço não impede que você escolha qualquer invocação; portanto, certifique-se de atender aos requisitos antes de selecionar uma.</p></section>"
+      "description": "<p>Você descobriu Invocações Místicas, fragmentos de conhecimento proibido que lhe conferem uma habilidade mágica permanente ou outros ensinamentos. Você recebe uma invocação à sua escolha, como @UUID[Compendium.dnd5e.classes24.Item.phbinvPactTome00]{Pacto do Tomo}. As invocações são descritas na seção @UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000.JournalEntryPage.FA4hxx49eazhISIt]{Opções de Invocações Místicas}.</p><p><strong>Pré-requisitos.</strong> Se uma invocação tiver um pré-requisito, você deve atendê-lo para aprender essa invocação. Por exemplo, se uma invocação exigir que você seja um Bruxo de nível 5 ou superior, você pode selecionar a invocação quando alcançar o nível 5 de Bruxo.</p><p><strong>Substituindo e Obtendo Invocações.</strong> Ao alcançar um nível de Bruxo, você pode substituir uma de suas invocações por outra para a qual se qualifica. Você não pode substituir uma invocação se ela for um pré-requisito para outra invocação que você tenha.</p><p>Ao alcançar certos níveis de Bruxo, você adquire mais invocações à sua escolha, conforme mostrado na coluna Invocações da tabela Características do Bruxo.</p><p><strong>Máximo atual de Invocações Místicas:</strong> [[lookup @scale.warlock.invocations-known]]</p><p>Você não pode escolher a mesma invocação mais de uma vez, a menos que a descrição da invocação indique o contrário.</p><section class=\"secret\" id=\"secret-Oe1om6AaBjTtabpK\"><p><strong>Nota do Foundry</strong></p><p>Você será solicitado a fazer suas escolhas à medida que subir de nível. O sistema de avanço não impede que você escolha qualquer invocação; portanto, certifique-se de atender aos requisitos antes de selecionar uma.</p></section>",
+      "advancement": {
+        "Choose Eldritch Invocation": {
+          "name": "Escolha uma Invocação Mística"
+        }
+      }
     },
     "phbwlkEldritchMa": {
       "name": "Mestre Místico",
@@ -2891,17 +3173,23 @@
       "description": "<blockquote><p>Faça um acordo com os Planos Inferiores.</p></blockquote><p>Seu pacto extrai os poderes dos Planos Inferiores, os reinos da perdição. Você pode fazer uma barganha com um lorde demônio, como Demogorgon ou Orcus; com um arquidiabo como Asmodeus, com um diabo do fosso, balor, yugoloth ou uma megera da noite muito poderosa. Os objetivos desse patrono são malignos: corromper e destruir todas as coisas, incluindo, em última análise, você, e seu caminho é definido pelo quanto você se esforça para evitar estes objetivos.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         },
         "Fiend Spells": {
-          "title": "Magias Ínferas",
+          "name": "Magias Ínferas",
           "hint": "A mágica do seu patrono garante que você sempre tenha certas magias preparadas; ao atingir o nível de bruxo especificado na tabela Magias Ínferas, você sempre terá as magias listadas preparadas."
         }
       }
     },
     "phbwlkFiendSpell": {
       "name": "Magias Ínferas",
-      "description": "<p>A mágica do seu patrono garante que você sempre tenha certas magias preparadas; ao atingir o nível de bruxo especificado na tabela Magias Ínferas, você sempre terá as magias listadas preparadas.</p><table><caption>Magias Ínferas</caption><thead><tr><td>Nível de Bruxo</td><td>Magias</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplBurningHan]{Mãos Flamejantes}, @UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Comando}, @UUID[Compendium.dnd5e.spells24.Item.phbsplScorchingR]{Raio Ardente}, @UUID[Compendium.dnd5e.spells24.Item.phbsplSuggestion]{Sugestão}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de Fogo}, @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nuvem Fétida}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireShield]{Escudo Ardente}, @UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Muralha de Fogo}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplGeas000000]{Missão}, @UUID[Compendium.dnd5e.spells24.Item.phbsplInsectPlag]{Praga de Insetos}</td></tr></tbody></table><section class=\"secret\" id=\"secret-Az5JbDGwh8PLTt7g\"><p><strong>Nota do Foundry</strong></p><p>À medida que você subir de nível, essas magias serão concedidas a você automaticamente.</p></section>"
+      "description": "<p>A mágica do seu patrono garante que você sempre tenha certas magias preparadas; ao atingir o nível de bruxo especificado na tabela Magias Ínferas, você sempre terá as magias listadas preparadas.</p><table><caption>Magias Ínferas</caption><thead><tr><td>Nível de Bruxo</td><td>Magias</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplBurningHan]{Mãos Flamejantes}, @UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Comando}, @UUID[Compendium.dnd5e.spells24.Item.phbsplScorchingR]{Raio Ardente}, @UUID[Compendium.dnd5e.spells24.Item.phbsplSuggestion]{Sugestão}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de Fogo}, @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nuvem Fétida}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireShield]{Escudo Ardente}, @UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Muralha de Fogo}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplGeas000000]{Missão}, @UUID[Compendium.dnd5e.spells24.Item.phbsplInsectPlag]{Praga de Insetos}</td></tr></tbody></table><section class=\"secret\" id=\"secret-Az5JbDGwh8PLTt7g\"><p><strong>Nota do Foundry</strong></p><p>À medida que você subir de nível, essas magias serão concedidas a você automaticamente.</p></section>",
+      "advancement": {
+        "Fiend Spells": {
+          "name": "Magias Ínferas",
+          "hint": "A mágica do seu patrono garante que você sempre tenha certas magias preparadas; ao atingir o nível de bruxo especificado na tabela Magias Ínferas, você sempre terá as magias listadas preparadas."
+        }
+      }
     },
     "phbwlkFiendishRe": {
       "name": "Resistência Ínfera",
@@ -2971,20 +3259,20 @@
       "name": "Arcanum Místico",
       "description": "<p>Seu patrono lhe revela um segredo mágico chamado arcanum. Escolha uma magia de 6° círculo de bruxo como seu arcanum.</p><p>Você pode conjurar sua magia de arcanum sem gastar um espaço de magia, e deve terminar um descanso longo antes de conjurá-la dessa forma novamente.</p><p>Você ganha outra magia de bruxo à sua escolha que pode ser conjurada dessa forma ao alcançar os níveis 13 (magia de 7° círculo), 15 (magia de 8° círculo) e 17 (magia de 9° círculo) de bruxo. Você recupera todos os usos de seu Arcanum Místico quando termina um descanso longo.</p><p>Sempre que você ganhar um nível de bruxo poderá substituir uma das suas magias de arcanum por outra magia de bruxo do mesmo círculo.</p>",
       "advancement": {
-        "Mystic Arcanum (6th level)": {
-          "title": "Arcanum Místico (6º círculo)",
+        "Choose Level 6 Spell": {
+          "name": "Escolha uma Magia de 6º Círculo",
           "hint": "Escolha uma magia de 6° círculo de bruxo como seu arcanum. Você pode conjurar sua magia de arcanum sem gastar um espaço de magia, e deve terminar um descanso longo antes de conjurá-la dessa forma novamente."
         },
-        "Mystic Arcanum (7th level)": {
-          "title": "Arcanum Místico (7º círculo)",
+        "Choose Level 7 Spell": {
+          "name": "Escolha uma Magia de 7º Círculo",
           "hint": "Escolha uma magia de 7° círculo de bruxo como seu arcanum. Você pode conjurar sua magia de arcanum sem gastar um espaço de magia, e deve terminar um descanso longo antes de conjurá-la dessa forma novamente."
         },
-        "Mystic Arcanum (8th level)": {
-          "title": "Arcanum Místico (8º círculo)",
+        "Choose Level 8 Spell": {
+          "name": "Escolha uma Magia de 8º Círculo",
           "hint": "Escolha uma magia de 8° círculo de bruxo como seu arcanum. Você pode conjurar sua magia de arcanum sem gastar um espaço de magia, e deve terminar um descanso longo antes de conjurá-la dessa forma novamente."
         },
-        "Mystic Arcanum (9th level)": {
-          "title": "Arcanum Místico (9º círculo)",
+        "Choose Level 9 Spell": {
+          "name": "Escolha uma Magia de 9º Círculo",
           "hint": "Escolha uma magia de 9° círculo de bruxo como seu arcanum. Você pode conjurar sua magia de arcanum sem gastar um espaço de magia, e deve terminar um descanso longo antes de conjurá-la dessa forma novamente."
         }
       }
@@ -2997,8 +3285,11 @@
       "name": "Bruxo",
       "description": "<h3>Traços Principais dos Bruxos</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p>Atributo Primário</p></th><td><p>Carisma</p></td></tr><tr><th scope=\"row\"><p>Dado de Vida</p></th><td><p>D8 por nível de bruxo</p></td></tr><tr><th scope=\"row\"><p>Proficiência em Salvaguardas</p></th><td><p>Carisma, Sabedoria</p></td></tr><tr><th scope=\"row\"><p>Proficiências em Perícias</p></th><td><p><em>Escolha 2: </em>Arcanismo, Enganação, História, Intimidação, Investigação, Natureza ou Religião</p></td></tr><tr><th scope=\"row\"><p>Proficiências com Armas</p></th><td><p>Armas simples</p></td></tr><tr><th scope=\"row\"><p>Treinamento com Armadura</p></th><td><p>Armaduras leves</p></td></tr><tr><th scope=\"row\"><p>Equipamento Inicial</p></th><td><p><em>Escolha A ou B: </em>(A) @UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de Couro}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepSickle0000]{Foice}, 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Adagas}, @UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco Arcano} (@UUID[Compendium.dnd5e.equipment24.Item.phbafcOrb0000000]{orbe}), @UUID[Compendium.dnd5e.equipment24.Item.phiPN9UzkXk3i5xh]{Livro} (conhecimento oculto), @UUID[Compendium.dnd5e.equipment24.Item.phbagScholarsPac]{Kit de Erudito} e [[/award 15GP]]; ou (B) [[/award 100GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbwlkWarlock000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um bruxo…</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais dos Bruxos table.</li><li>Ganhe as características de 1º nível do bruxo, que estão listadas na @UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000.JournalEntryPage.znue6EaGDDXgeQb0#class-features]{tabela Características do Bruxo}.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe as seguintes características da tabela Traços Principais dos Bruxos table: Dado de vida e treinamento com armaduras leves.</li><li>Ganhe as características de 1º nível do bruxo, que estão listadas na Tabela Características do Bruxo. Veja as @UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.vcs4jfEKRxPCsgXm]{regras de multiclasse} para determinar seus espaços de magia disponíveis.</li></ul>",
       "advancement": {
+        "KTLPtUpPuGbXWiap": {
+          "hint": "<p>Você ganha uma subclasse de Bruxo à sua escolha. As subclasses Patrono Arquifada, Patrono Celestial, Patrono Ínfero e Patrono Grande Antigo são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Bruxo. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Bruxo ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
+          "name": "Características de Classe"
         },
         "bwCLOdauuzoHofil": {
           "hint": "Você ganha o talento Aumento no Valor de Atributo ou outro talento à sua escolha para o qual se qualifique. Você ganha essa característica novamente nos níveis 8, 12 e 16 de bruxo."
@@ -3013,36 +3304,36 @@
           "hint": "Você ganha o talento Aumento no Valor de Atributo ou outro talento à sua escolha para o qual se qualifique. Você ganha essa característica novamente nos níveis 8, 12 e 16 de bruxo."
         },
         "Eldritch Invocations Known": {
-          "title": "Invocações Místicas Conhecidas"
-        },
-        "Cantrips Known": {
-          "title": "Truques Conhecidos"
-        },
-        "KTLPtUpPuGbXWiap": {
-          "hint": "Você ganha uma subclasse de bruxo à sua escolha. Uma subclasse é uma especialização que fornece algumas características em certos níveis de bruxo. Pelo resto de sua carreira, você ganha cada característica de sua subclasse que seja de seu nível de bruxo ou inferior."
-        },
-        "Max Pact Magic Spells": {
-          "title": "Magias de Pacto Máx."
+          "name": "Invocações Místicas Conhecidas"
         },
         "Eldritch Invocations": {
-          "title": "Invocações Místicas",
+          "name": "Invocações Místicas",
           "hint": "Você descobriu Invocações Místicas, fragmentos de conhecimento proibido que lhe conferem uma habilidade mágica permanente ou outros ensinamentos."
         },
         "Contact Patron": {
-          "title": "Contatar Patrono",
+          "name": "Contatar Patrono",
           "hint": "No passado, você costumava contatar seu patrono por meio de intermediários. Agora você pode se comunicar diretamente; você sempre tem a magia contato extra-planar preparada."
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiência em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
         },
         "Armor Training": {
-          "title": "Treinamento com Armadura"
+          "name": "Treinamento com Armadura"
+        },
+        "Cantrips": {
+          "name": "Truques"
+        },
+        "Prepared Spells": {
+          "name": "Magias Preparadas"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     },
@@ -3078,7 +3369,7 @@
       "description": "<blockquote><p>Crie efeitos elementais explosivos.</p></blockquote><p>Evocadores concentram seu estudo mágico na criação de efeitos elementais poderosos, como frio mordaz, chamas cauterizantes, trovões estrondosos, relâmpagos crepitantes e ácido ardente. Alguns encontram emprego em forças militares, servindo como artilharia para explodir exércitos inimigos de longe. Outros usam seus poderes para proteger os demais, enquanto os demais buscam o benefício próprio.</p>",
       "advancement": {
         "Subclass Features": {
-          "title": "Características de Subclasse"
+          "name": "Características de Subclasse"
         }
       }
     },
@@ -3110,7 +3401,12 @@
     },
     "phbwzdScholar000": {
       "name": "Estudioso",
-      "description": "<p>Enquanto estudava magia você também se especializou em outro campo de estudo. Escolha uma das seguintes perícias em que você tenha proficiência: Arcanismo, História, Investigação, Medicina, Natureza ou Religião. Você é Especialista na perícia escolhida.</p>"
+      "description": "<p>Enquanto estudava magia você também se especializou em outro campo de estudo. Escolha uma das seguintes perícias em que você tenha proficiência: Arcanismo, História, Investigação, Medicina, Natureza ou Religião. Você é Especialista na perícia escolhida.</p>",
+      "advancement": {
+        "Expertise": {
+          "name": "Especialista"
+        }
+      }
     },
     "phbwzdSculptSpel": {
       "name": "Esculpir Magias",
@@ -3165,27 +3461,33 @@
       "name": "Mago",
       "description": "<h3>Traços Principais do Mago</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p><strong>Atributo Primário</strong></p></th><td><p>Inteligência</p></td></tr><tr><th scope=\"row\"><p><strong>Dado de Vida</strong></p></th><td><p>D6 por nível de mago</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Salvaguardas</strong></p></th><td><p>Inteligência e Sabedoria</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências em Perícias</strong></p></th><td><p><em>Escolha 2:</em>Arcanismo, História, Intuição, Investigação, Medicina, Natureza ou Religião</p></td></tr><tr><th scope=\"row\"><p><strong>Proficiências com Armas</strong></p></th><td><p>Armas simples</p></td></tr><tr><th scope=\"row\"><p><strong>Treinamento com Armadura</strong></p></th><td><p>Nenhum</p></td></tr><tr><th scope=\"row\"><p><strong>Equipamento inicial</strong></p></th><td><p><em>Escolha A ou B:</em> (A) 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Adagas}, @UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco Arcano} (@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastão}), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Túnica}, @UUID[Compendium.dnd5e.items.Item.LBajgahniRJbAgDr]{livro de magias}, @UUID[Compendium.dnd5e.equipment24.Item.phbagScholarsPac]{Kit de Erudito} e [[/award 5GP]]; ou (B) [[/award 55GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbwzdWizard0000 inline classes=\"free-rules-embed\"]</p><h2>Tornando-se um mago...</h2><h3>Como um Personagem de 1º Nível</h3><ul><li>Ganhe todos os traços da tabela Traços Principais do Mago.</li><li>Ganhe as características de 1º nível do mago, que estão listadas na Tabela Características do Mago.</li></ul><h3>Como um Personagem Multiclasse</h3><ul><li>Ganhe os dados de vida da tabela Traços Principais do Mago.</li><li>Ganhe as características de 1º nível do mago, que estão listadas na @UUID[Compendium.dnd5e.content24.JournalEntry.phbWizard0000000.JournalEntryPage.g7cMRWzsgAsEF7zC#class-features]{tabela Características do Mago}. Veja as @UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.vcs4jfEKRxPCsgXm]{regras de multiclasse} para determinar seus espaços de magia disponíveis.</li></ul><aside class=\"notable\"><p><strong>Expandindo e Substituindo um Livro de Magias</strong></p><p>As magias que você adiciona ao seu livro de magias à medida que avança de nível refletem sua pesquisa mágica em andamento. Durante suas aventuras, você pode encontrar outras magias que podem ser incorporadas ao livro, como uma magia de Mago em um Pergaminho Mágico, que você pode copiar para o livro de magias.</p><p><strong>Copiando uma Magia para o Livro</strong> Ao encontrar uma magia de Mago de 1º círculo ou superior, você pode copiá-la para o seu livro de magias se for de um círculo que você possa preparar e se tiver tempo para copiá-la. Para cada círculo de magia, a transcrição leva 2 horas e custa 50 PO. Depois disso, você pode preparar a magia como as outras magias em seu livro de magias.</p><p><strong>Copiando o Livro.</strong> Você pode copiar uma magia do seu livro de magias para outro livro. Isso é como copiar uma nova magia em seu livro de magias, mas mais rápido, já que você já sabe como conjurá-la. Você precisa gastar apenas 1 hora e 10 PO para cada círculo de magia copiada.</p><p>Se você perder seu livro de magias, você pode usar o mesmo procedimento para transcrever as magias de Mago que preparou em um novo livro de magias. Preencher o restante do novo livro exige que você encontre novas magias para fazê-lo. Por esse motivo, muitos magos mantêm um livro de magias reserva.</p></aside>",
       "advancement": {
+        "KTYjh1MKLvOtrZ3u": {
+          "hint": "<p>Você ganha uma subclasse de Mago à sua escolha. As subclasses Abjurador, Adivinho, Evocador e Ilusionista são detalhadas após a descrição desta classe. Uma subclasse é uma especialização que concede características em determinados níveis de Mago. Pelo resto da sua carreira, você ganha cada característica da sua subclasse que seja do seu nível de Mago ou inferior.</p>"
+        },
         "Class Features": {
-          "title": "Características de Classe"
-        },
-        "Max Prepared Spells": {
-          "title": "Máximo de Magias Preparadas"
-        },
-        "Cantrips Known": {
-          "title": "Truques Conhecidos"
+          "name": "Características de Classe"
         },
         "Scholar": {
-          "title": "Estudioso",
+          "name": "Estudioso",
           "hint": "Enquanto estudava magia você também se especializou em outro campo de estudo. Escolha uma das seguintes perícias em que você tenha proficiência. Você é Especialista na perícia escolhida."
         },
         "Saving Throw Proficiencies": {
-          "title": "Proficiência em Salvaguardas"
+          "name": "Proficiências em Salvaguardas"
         },
         "Skill Proficiencies": {
-          "title": "Proficiências em Perícias"
+          "name": "Proficiências em Perícias"
         },
         "Weapon Proficiencies": {
-          "title": "Proficiências com Armas"
+          "name": "Proficiências com Armas"
+        },
+        "Prepared Spells": {
+          "name": "Magias Preparadas"
+        },
+        "Cantrips": {
+          "name": "Truques"
+        },
+        "Epic Boon": {
+          "name": "Bênção Épica"
         }
       }
     }

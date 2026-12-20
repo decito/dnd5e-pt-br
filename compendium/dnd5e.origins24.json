@@ -16,679 +16,458 @@
   },
   "entries": {
     "phbbgAcolyte0000": {
-      "name": "Acólito",
-      "description": "<p><strong>Valores de Atributo:</strong> Inteligência, Sabedoria, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Iniciado em Magia} (Clérigo)</p><p><strong>Proficiências em Perícias:</strong> Intuição e Religião</p><p><strong>Proficiência com Ferramentas:</strong> Suprimentos de Calígrafo</p><p><strong>Equipamento:</strong> <em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Suprimentos de Calígrafo}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Livro} (orações), @UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo Sagrado}, @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergaminho} (10 folhas), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Túnica}, 8 PO; ou (B) 50 PO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgAcolyte0000 inline classes=\"free-rules-embed\"]</p>",
       "advancement": {
-        "Background Ability Score Improvement": {
-          "title": "Aumento de Atributo de Antecedente",
-          "hint": "Seu antecedente permite que você aumente seus valores de Inteligência, Sabedoria e Carisma; aumente um em 2 e outro em 1, ou aumente os três em 1 cada. Nenhum desses aumentos pode elevar um valor acima de 2"
+        "kDI6zoUamHzFTvHG": {
+          "name": "Aumento de Atributo de Antecedente",
+          "hint": "Seu antecedente permite que você aumente seus valores de Inteligência, Sabedoria e Carisma; aumente um em 2 e outro em 1, ou aumente os três em 1 cada. Nenhum desses aumentos pode elevar um valor acima de 20."
         },
-        "Background Proficiencies": {
-          "title": "Proficiências do Antecedente",
-          "hint": "Seu antecedente lhe concede proficiência em Intuição e Religião. Ele também concede proficiência em Suprimentos de Calígrafo."
+        "Lk1ScjOCqRDtX2Tg": {
+          "name": "Proficiências do Antecedente",
+          "hint": "Seu antecedente lhe concede proficiência em Intuição e Religião. Ele também lhe concede proficiência com Suprimentos de Calígrafo."
         },
-        "Background Feat": {
-          "title": "Talento do Antecedente",
-          "hint": "Seu antecedente te concede o talento Iniciado em Magia (Clérigo)."
+        "ygyW1bVUTnCnjxY2": {
+          "name": "Talento do Antecedente",
+          "hint": "Seu antecedente lhe concede o talento Iniciado em Magia (Clérigo)."
         },
-        "Choose Languages": {
-          "title": "Escolha Idiomas",
-          "hint": "Seu personagem conhece pelo menos três idiomas: Comum e mais dois que você pode escolher na tabela Idiomas Padrão."
+        "McRHkSL3WnG2Po7g": {
+          "name": "Escolha Idiomas",
+          "hint": "Seu personagem conhece pelo menos três idiomas: Comum e mais dois que você pode rolar ou escolher na tabela Idiomas Padrão."
         }
-      }
+      },
+      "name": "Acólito",
+      "description": "<p><strong>Valores de Atributo:</strong> Inteligência, Sabedoria, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Iniciado em Magia} (Clérigo)</p><p><strong>Proficiências em Perícias:</strong> Intuição e Religião</p><p><strong>Proficiência com Ferramentas:</strong> Suprimentos de Calígrafo</p><p><strong>Equipamento:</strong> <em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Suprimentos de Calígrafo}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Livro} (orações), @UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo Sagrado}, @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergaminho} (10 folhas), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Túnica}, 8 PO; ou (B) 50 PO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgAcolyte0000 inline classes=\"free-rules-embed\"]</p>"
     },
     "phbbgCriminal000": {
-      "name": "Criminoso",
-      "description": "<p><strong>Valores de Atributo:</strong> Destreza, Constituição, Inteligência</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftAlert000000]{Alerta}</p><p><strong>Proficiências em Perícias:</strong> Prestidigitação e Furtividade</p><p><strong>Proficiência com Ferramentas:</strong> Ferramentas de Ladrão</p><p><strong>Equipamento:</strong> <em>Escolha A ou B:</em> (A) 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Adagas}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo]{Ferramentas de Ladrão}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Pé de Cabra}, 2 @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Bolsas}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Traje de Viajante}, 16 PO; ou (B) 50 PO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgCriminal000 inline classes=\"free-rules-embed\"]</p>",
       "advancement": {
-        "Background Ability Score Improvement": {
-          "title": "Aumento de Atributo de Antecedente",
-          "hint": "Seu antecedente permite que você aumente seus valores de Destreza, Constituição e Carisma; aumente um em 2 e outro em 1, ou aumente os três em 1 cada. Nenhum desses aumentos pode elevar um valor acima de 2"
+        "8gFHAigaFboVUSgH": {
+          "name": "Aumento de Atributo de Antecedente",
+          "hint": "Seu antecedente permite que você aumente seus valores de Destreza, Constituição e Inteligência; aumente um em 2 e outro em 1, ou aumente os três em 1 cada. Nenhum desses aumentos pode elevar um valor acima de 20."
         },
-        "Background Feat": {
-          "title": "Talento do Antecedente",
+        "WJA48TLxfqlc3ygz": {
+          "name": "Talento do Antecedente",
           "hint": "Seu antecedente lhe concede o talento Alerta."
         },
-        "Background Proficiencies": {
-          "title": "Proficiências do Antecedente",
-          "hint": "Seu antecedente lhe concede proficiência em Prestidigitação e Furtividade. Ele também concede proficiência em Ferramentas de Ladrão."
+        "CdiCt0Cr9bP9FQNO": {
+          "name": "Proficiências do Antecedente",
+          "hint": "Seu antecedente lhe concede proficiência em Prestidigitação e Furtividade. Ele também lhe concede proficiência com Ferramentas de Ladrão."
         },
-        "Choose Languages": {
-          "title": "Escolha Idiomas",
-          "hint": "Seu personagem conhece pelo menos três idiomas: Comum e mais dois que você pode escolher na tabela Idiomas Padrão."
+        "pLGiyOjTP7nwuwTl": {
+          "name": "Escolha Idiomas",
+          "hint": "Seu personagem conhece pelo menos três idiomas: Comum e mais dois que você pode rolar ou escolher na tabela Idiomas Padrão."
         }
-      }
+      },
+      "name": "Criminoso",
+      "description": "<p><strong>Valores de Atributo:</strong> Destreza, Constituição, Inteligência</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftAlert000000]{Alerta}</p><p><strong>Proficiências em Perícias:</strong> Prestidigitação e Furtividade</p><p><strong>Proficiência com Ferramentas:</strong> Ferramentas de Ladrão</p><p><strong>Equipamento:</strong> <em>Escolha A ou B:</em> (A) 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Adagas}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo]{Ferramentas de Ladrão}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Pé de Cabra}, 2 @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Bolsas}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Traje de Viajante}, 16 PO; ou (B) 50 PO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgCriminal000 inline classes=\"free-rules-embed\"]</p>"
     },
     "phbbgSage0000000": {
-      "name": "Sábio",
-      "description": "<p><strong>Valores de Atributo:</strong> Constituição, Inteligência, Sabedoria</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Iniciado em Magia} (Mago)</p><p><strong>Proficiências em Perícias:</strong> Arcanismo e História</p><p><strong>Proficiência com Ferramentas:</strong> Suprimentos de Calígrafo</p><p><strong>Equipamento:</strong> <em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastão}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Suprimentos de Calígrafo}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Livro} (história), @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergaminho} (8 folhas), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Túnica}, 8 PO; ou (B) 50 PO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSage0000000 inline classes=\"free-rules-embed\"]</p>",
       "advancement": {
-        "Background Ability Score Improvement": {
-          "title": "Aumento de Atributo de Antecedente",
-          "hint": "Seu antecedente permite que você aumente seus valores de Constituição, Inteligência e Sabedoria; aumente um em 2 e outro em 1, ou aumente os três em 1 cada. Nenhum desses aumentos pode elevar um valor acima de 2"
+        "3O61L5uTy5jRCqJb": {
+          "name": "Aumento de Atributo de Antecedente",
+          "hint": "Seu antecedente permite que você aumente seus valores de Constituição, Inteligência e Sabedoria; aumente um em 2 e outro em 1, ou aumente os três em 1 cada. Nenhum desses aumentos pode elevar um valor acima de 20."
         },
-        "Background Proficiencies": {
-          "title": "Proficiências do Antecedente",
-          "hint": "Seu antecedente lhe concede proficiência em Arcanismo e História. Ele também lhe concede proficiência em Suprimentos de Calígrafo."
+        "DMd8rikwPlZdpP1l": {
+          "name": "Proficiências do Antecedente",
+          "hint": "Seu antecedente lhe concede proficiência em Arcanismo e História. Ele também lhe concede proficiência com Suprimentos de Calígrafo."
         },
-        "Background Feat": {
-          "title": "Talento do Antecedente",
+        "kKt7VMmZUuRr35dP": {
+          "name": "Talento do Antecedente",
           "hint": "Seu antecedente lhe concede o talento Iniciado em Magia (Mago)."
         },
-        "Choose Languages": {
-          "title": "Escolha Idiomas",
-          "hint": "Seu personagem conhece pelo menos três idiomas: Comum e mais dois que você pode escolher na tabela Idiomas Padrão."
+        "pLGiyOjTP7nwuwTl": {
+          "name": "Escolha Idiomas",
+          "hint": "Seu personagem conhece pelo menos três idiomas: Comum e mais dois que você pode rolar ou escolher na tabela Idiomas Padrão."
         }
-      }
+      },
+      "name": "Sábio",
+      "description": "<p><strong>Valores de Atributo:</strong> Constituição, Inteligência, Sabedoria</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Iniciado em Magia} (Mago)</p><p><strong>Proficiências em Perícias:</strong> Arcanismo e História</p><p><strong>Proficiência com Ferramentas:</strong> Suprimentos de Calígrafo</p><p><strong>Equipamento:</strong> <em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastão}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Suprimentos de Calígrafo}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Livro} (história), @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergaminho} (8 folhas), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Túnica}, 8 PO; ou (B) 50 PO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSage0000000 inline classes=\"free-rules-embed\"]</p>"
     },
     "phbbgSoldier0000": {
+      "advancement": {
+        "5hLHlmqxzoAta0uf": {
+          "name": "Aumento de Atributo de Antecedente",
+          "hint": "Seu antecedente permite que você aumente seus valores de Força, Destreza e Constituição; aumente um em 2 e outro em 1, ou aumente os três em 1 cada. Nenhum desses aumentos pode elevar um valor acima de 20."
+        },
+        "y4FZ4I6wU0F8DEjO": {
+          "name": "Proficiências do Antecedente",
+          "hint": "Seu antecedente lhe concede proficiência em Atletismo e Intimidação. Ele também lhe concede proficiência com qualquer Kit de Jogos."
+        },
+        "tk8CFgIW7fXL0mlu": {
+          "name": "Talento do Antecedente",
+          "hint": "Seu antecedente lhe concede o talento Atacante Selvagem."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "name": "Escolha Idiomas",
+          "hint": "Seu personagem conhece pelo menos três idiomas: Comum e mais dois que você pode rolar ou escolher na tabela Idiomas Padrão."
+        }
+      },
       "name": "Soldado",
-      "description": "<p><strong>Valores de Atributo:</strong> Força, Destreza, Constituição</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftSavageAttac]{Atacante Selvagem}</p><p><strong>Proficiências em Perícias:</strong> Atletismo e Intimidação</p><p><strong>Proficiência com Ferramentas:</strong> <em>Escolha um tipo de Kit de Jogos</em> (veja o @UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.GCvg8n7Q7ltSPRxe#gaming-set-(varies)]{capítulo 6})</p><p><strong>Equipamento:</strong> <em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000]{Lança}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00]{Arco Curto}, 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}, Kit de Jogos (como acima), @UUID[Compendium.dnd5e.equipment24.Item.phbagHealersKit0]{Kit de Curandeiro}, @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Aljava}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Traje de Viajante}, 14 PO; ou (B) 50 PO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSoldier0000 inline classes=\"free-rules-embed\"]</p>",
-      "advancement": {
-        "Background Ability Score Improvement": {
-          "title": "Aumento de Atributo de Antecedente",
-          "hint": "Seu antecedente permite que você aumente seus valores de Força, Destreza e Constituição; aumente um em 2 e outro em 1, ou aumente os três em 1 cada. Nenhum desses aumentos pode elevar um valor acima de 2"
-        },
-        "Background Proficiencies": {
-          "title": "Proficiências do Antecedente",
-          "hint": "Seu antecedente lhe concede proficiência em Atletismo e Intimidação. Ele também lhe concede proficiência em qualquer Kit de Jogos."
-        },
-        "Background Feat": {
-          "title": "Talento do Antecedente",
-          "hint": "Seu antecedente te concede o talento Atacante Selvagem."
-        },
-        "Choose Languages": {
-          "title": "Escolha Idiomas",
-          "hint": "Seu personagem conhece pelo menos três idiomas: Comum e mais dois que você pode escolher na tabela Idiomas Padrão."
-        }
-      }
-    },
-    "phbspAbyssalTief": {
-      "name": "Tiferino Abissal",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"abyssal\">Abissal</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspAbyssalTief inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Traços de Tiferino</h3><p><strong>Tipo de Criatura</strong>: Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 1 a 1,2 metro de altura), escolhido ao selecionar esta espécie</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um tiferino, você tem esses traços especiais.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p><p><strong>Legado Ínfero.</strong> Você recebeu um legado que lhe concede habilidades sobrenaturais.</p><p>Quando seu personagem atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem esta magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço (escolha o atributo ao selecionar o legado).</p><p><strong>Presença Sobrenatural.</strong> Você conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{Taumaturgia}. Quando você o conjura usando este traço, a magia usa o mesmo atributo de conjuração usado para seu traço Legado Ínfero.</p><table><caption>Legado Ínfero Abissal</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Você tem resistência a dano venenoso. Você também conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplPoisonSpra]{Rajada de Veneno}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofSickn]{Raio Nauseante}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{Imobilizar Pessoa}</td></tr></tbody></table>",
-      "subtype": "Tiferino",
-      "advancement": {
-        "lskxIeib6rIreZ1h": {
-          "hint": "Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 1 a 1,2 metro de altura)."
-        },
-        "Tiefling Traits": {
-          "title": "Traços de Tiferino"
-        },
-        "Abyssal Tiefling Traits": {
-          "title": "Traços de Tiferino Abissal",
-          "hint": "Você tem resistência a dano venenoso."
-        },
-        "VhCiGFOLtG8H93jy": {
-          "title": "Traços de Tiferino Abissal",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
-        },
-        "KwcwntR3Ai0R5iPN": {
-          "title": "Traços de Tiferino Abissal",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
-        },
-        "9iZufhdzY3XN7Em3": {
-          "title": "Traços de Tiferino Abissal",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
-        },
-        "Otherworldly Presence": {
-          "title": "Presença Sobrenatural"
-        }
-      }
-    },
-    "phbspChthonicTie": {
-      "name": "Tiferino Ctônico",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"chthonic\">Chthonic</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspChthonicTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Traços de Tiferino</h3><p><strong>Tipo de Criatura:</strong> Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 1 a 1,2 metro de altura), escolhido ao selecionar esta espécie</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um tiferino, você tem esses traços especiais.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p><p><strong>Legado Ínfero.</strong> Você recebeu um legado que lhe concede habilidades sobrenaturais.</p><p>Quando seu personagem atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem esta magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço (escolha o atributo ao selecionar o legado).</p><p><strong>Presença Sobrenatural.</strong> Você conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{Taumaturgia}. Quando você o conjura usando este traço, a magia usa o mesmo atributo de conjuração usado para seu traço Legado Ínfero.</p><table><caption>Fiendish Legacies</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Você tem resistência a dano necrótico.Você também conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplChillTouch]{Toque Necrótico}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFalseLife0]{Vitalidade Vazia}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofEnfee]{Raio do Enfraquecimento}</td></tr></tbody></table>",
-      "subtype": "Tiferino",
-      "advancement": {
-        "lskxIeib6rIreZ1h": {
-          "hint": "Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 1 a 1,2 metro de altura)"
-        },
-        "Tiefling Traits": {
-          "title": "Traços de Tiferino"
-        },
-        "Otherworldly Presence": {
-          "title": "Presença Sobrenatural"
-        },
-        "Chthonic Tiefling Traits": {
-          "title": "Traços de Tiferino Ctônico",
-          "hint": "Você tem resistência a dano necrótico."
-        },
-        "pIi692Cevlw7qZRe": {
-          "title": "Traços de Tiferino Ctônico",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
-        },
-        "DU7Y6D1IJSSgObJK": {
-          "title": "Traços de Tiferino Ctônico",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
-        },
-        "R0k1RmQximNOQw1R": {
-          "title": "Traços de Tiferino Ctônico",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
-        }
-      }
+      "description": "<p><strong>Valores de Atributo:</strong> Força, Destreza, Constituição</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftSavageAttac]{Atacante Selvagem}</p><p><strong>Proficiências em Perícias:</strong> Atletismo e Intimidação</p><p><strong>Proficiência com Ferramentas:</strong> <em>Escolha um tipo de Kit de Jogos</em> (veja o @UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.GCvg8n7Q7ltSPRxe#gaming-set-(varies)]{capítulo 6})</p><p><strong>Equipamento:</strong> <em>Escolha A ou B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000]{Lança}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00]{Arco Curto}, 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}, Kit de Jogos (como acima), @UUID[Compendium.dnd5e.equipment24.Item.phbagHealersKit0]{Kit de Curandeiro}, @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Aljava}, @UUID[Compendium.dnd5e.equipment24.Item.phbagClothesTrav]{Traje de Viajante}, 14 PO; ou (B) 50 PO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSoldier0000 inline classes=\"free-rules-embed\"]</p>"
     },
     "phbspDragonborn0": {
       "name": "Draconato",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDragonborn0 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"dragonborn-traits\">Traços de Draconato</h3><p><strong>Tipo de Criatura: </strong>Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,5 a 2 metros de altura)</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um draconato, você tem os seguintes traços especiais.</p><p><strong>Ancestralidade Dracônica.</strong> Sua linhagem procede de um progenitor dragão. Escolha o tipo de dragão na tabela Ancestrais Dracônicos. Sua escolha afeta seu Sopro e traços de Resistência a Dano, bem como sua aparência.</p><table><caption>Ancestrais Dracônicos</caption><thead><tr><td>Dragão</td><td>Tipo de Dano</td><td>Dragão</td><td>Tipo de Dano</td></tr></thead><tbody><tr><td>Azul</td><td>Elétrico</td><td>Negro</td><td>Ácido</td></tr><tr><td>Branco</td><td>Gélido</td><td>Ouro</td><td>Ígneo</td></tr><tr><td>Bronze</td><td>Elétrico</td><td>Prata</td><td>Gélido</td></tr><tr><td>Cobre</td><td>Ácido</td><td>Verde</td><td>Venenoso</td></tr><tr><td>Latão</td><td>Ígneo</td><td>Vermelho</td><td>Ígneo</td></tr></tbody></table><p><strong>Sopro.</strong> Quando você executa a ação atacar em seu turno, você pode substituir um de seus ataques por uma exalação de energia mágica em um cone de 4,5 metros ou uma linha de 9 metros com 1,5 metro de largura (escolha a forma toda vez). Cada criatura nessa área deve fazer uma salvaguarda de Destreza (CD 8 mais seu modificador de Constituição e bônus de proficiência). Se falhar, a criatura sofre 1d10 pontos de dano do tipo determinado pelo seu traço Ancestralidade Dracônica. Em uma salvaguarda bem-sucedida, a criatura sofre metade do dano. Este dano aumenta em 1d10 quando você alcança os níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10). Você pode usar seu Sopro um número de vezes igual a seu bônus de proficiência e recupera todos os usos ao terminar um descanso longo.</p><p><strong>Resistência a Dano. </strong>Você tem resistência ao tipo de dano determinado pelo seu traço Ancestralidade Dracônica.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p><p><strong>Voo Dracônico.</strong> Ao atingir o 5º nível de personagem, você pode canalizar magia dracônica para voar temporariamente. Como uma ação bônus, asas espectrais brotam das suas costas e duram 10 minutos, até que você as retraia (nenhuma ação necessária) ou obtenha a condição incapacitado. Durante esse tempo, você tem deslocamento de voo igual ao seu deslocamento natural. Suas asas parecem ser feitas da mesma energia que seu Sopro. Uma vez que você usar este traço, não poderá usá- lo novamente até terminar um descanso longo.</p>",
-      "subtype": "Draconato",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDragonborn0 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"dragonborn-traits\">Traços de Draconato</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Médio (de 1,5 a 2 metros de altura)<br><strong>Deslocamento:</strong> 9 metros</p><p>Como um draconato, você tem os seguintes traços especiais.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptDraconiAnc caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptBreathWeap caption=false cite=false nameStyle=inline]</p><p><em><strong>Resistência a Dano.</strong></em><strong> </strong>Você tem &amp;Reference[Resistance] ao tipo de dano determinado pelo seu traço Ancestralidade Dracônica.</p><p><em><strong>Visão no Escuro.</strong></em><strong> </strong>Você tem &amp;Reference[Darkvision] com distância de 18 metros.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptDraconicFl caption=false cite=false nameStyle=inline]</p>",
       "advancement": {
         "65BqBxGcj6z4S803": {
-          "hint": "Médio (de 1,5 a 2 metros de altura)"
+          "hint": "<p>Médio (de 1,5 a 2 metros de altura)</p>"
         },
-        "Breath Weapon": {
-          "title": "Sopro"
-        },
-        "Draconic Ancestry": {
-          "title": "Ancestral Dracônico"
-        },
-        "Damage Resistance": {
-          "title": "Resistência a Dano",
-          "hint": "Você tem resistência ao tipo de dano determinado pelo seu traço Ancestralidade Dracônica."
-        },
-        "Draconic Flight": {
-          "title": "Voo Dracônico"
-        }
-      }
-    },
-    "phbspDrow0000000": {
-      "name": "Elfo Drow",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspElf00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"drow\">Drow</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDrow0000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"elf-traits\">Traços de Elfo</h3><p><strong>Tipo de Criatura:</strong> Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,5 a 1,8 metro de altura).</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um elfo, você possui esses traços especiais.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p><p><strong>Linhagem Élfica. </strong>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais.</p><p>Quando seu personagem atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem esta magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço (escolha o atributo ao selecionar a linhagem).</p><table><caption>Características de Linhagem Drow</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>A distância da sua Visão no Escuro aumenta para 36 metros. Você também conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{Luzes Dançantes}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Fogo das Fadas}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Escuridão}</td></tr></tbody></table><p><strong>Ancestralidade Feérica.</strong> Você tem vantagem em salvaguardas para evitar ou encerrar a condição &[Charmed].</p><p><strong>Sentidos Aguçados.</strong> Você tem proficiência nas perícias Intuição, Percepção ou Sobrevivência.</p><p><strong>Transe.</strong> Você não precisa dormir, e magia não pode fazer você dormir. Você pode concluir um descanso longo em 4 horas se passar essas horas meditando em transe, durante o qual você se mantém consciente.</p>",
-      "subtype": "Elfo",
-      "advancement": {
-        "5w2FaHXRKiN7v1rE": {
-          "hint": "Médio (de 1,5 a 1,8 metro de altura)."
-        },
-        "Elf Traits": {
-          "title": "Traços de Elfo"
-        },
-        "Keen Senses": {
-          "title": "Sentidos Aguçados",
-          "hint": "Você tem proficiência nas perícias Intuição, Percepção ou Sobrevivência."
-        },
-        "Drow Traits": {
-          "title": "Traços Drow",
-          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos para seu atributo de conjuração."
+        "Dragonborn Traits": {
+          "name": "Traços de Draconato"
         }
       }
     },
     "phbspDwarf000000": {
       "name": "Anão",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDwarf000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"dwarf-traits\">Traços de Anão</h3><p><strong>Tipo de Criatura: </strong>Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,2 a 1,5 metro de altura)</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um anão, você tem os seguintes traços especiais.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 36 metros.</p><p><strong>Resiliência Anã.</strong> Você tem resistência a dano venenoso. Você também tem vantagem em salvaguar das para evitar ou encerrar a condição envenenado.</p><p><strong>Tenacidade Anã.</strong> Seus pontos de vida máximos aumentam em 1, e mais 1 toda vez que você ganha um nível.</p><p><strong>Conhecimento de Pedras.</strong> Como uma ação bônus, você ganha sismicons ciência com distância de 18 metros por 10 minutos. Você deve estar em uma superfície de pedra ou tocando uma para usar sismiconsciência. A pedra pode ser natural ou trabalhada. Você pode usar esta ação bônus um número de vezes igual ao seu bônus de proficiência e recupera todos os usos gastos ao acabar um descanso longo.</p>",
-      "subtype": "Anão",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDwarf000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"dwarf-traits\">Traços de Anão</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Médio (de 1,2 a 1,5 metro de altura)<br><strong>Deslocamento:</strong> 9 metros</p><p>Como um anão, você tem os seguintes traços especiais.</p><div class=\"hide-secrets\"><p><em><strong>Visão no Escuro.</strong></em><strong> </strong>Você tem &amp;Reference[Darkvision] com distância de 36 metros.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptDwarvenRes caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptDwarvenTou caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStonecunni caption=false cite=false nameStyle=inline]</p></div>",
       "advancement": {
         "6HdONjMD4UozXSfC": {
-          "hint": "Médio (de 1,2 a 1,5 metro de altura)"
+          "hint": "<p>Médio (de 1,2 a 1,5 metro de altura)</p>"
         },
         "Dwarf Traits": {
-          "title": "Traços de Anão"
-        },
-        "Dwarven Resilience": {
-          "title": "Resiliência Anã",
-          "hint": "Você tem resistência a dano venenoso."
-        }
-      }
-    },
-    "phbspForestGnome": {
-      "name": "Gnomo Silvestre",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGnome000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"gnome-traits\">Traços de Gnomo</h3><p><strong>Tipo de Criatura: </strong>Humanoide</p><p><strong>Tamanho: </strong>Pequeno (de 1 a 1,2 metro de altura)</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um Gnomo, você tem os seguintes traços especiais.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p><p><strong>Astúcia Gnômica.</strong> Você tem vantagem em todas as salvaguardas de Inteligência, Sabedoria e Carisma.</p><p><strong>Linhagem Gnômica.</strong> Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais. Seja qual for a linhagem que você escolher, Carisma, Inteligência ou Sabedoria são seu atributo de conjuração para as magias que você conjura com este traço (escolha o atributo ao selecionar a linhagem):</p><p><strong>Gnomo Silvestre.</strong> Você conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplMinorIllus]{Ilusão Menor}. Você sempre tem a magia@UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Falar com Animais} preparada Você pode conjurá-la sem um espaço de magia um número de vezes igual ao seu bônus de proficiência, e recupera todos os usos gastos ao terminar um descanso longo. Você também pode usar quaisquer espaços de magia que possua para conjurar a magia.</p>",
-      "subtype": "Gnomo",
-      "advancement": {
-        "O7gYRGMSW3atQ2Yc": {
-          "hint": "Pequeno (de 1 a 1,2 metro de altura)."
-        },
-        "Gnome Traits": {
-          "title": "Traços de Gnomo"
-        },
-        "Forest Gnome Lineage Spell": {
-          "title": "Magia de Linhagem de Gnomo Silvestre",
-          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos para seu atributo de conjuração."
-        },
-        "Forest Gnome Lineage Cantrip": {
-          "title": "Truque de Linhagem de Gnomo Silvestre",
-          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos para seu atributo de conjuração."
+          "name": "Traços de Anão"
         }
       }
     },
     "phbspGoliath0000": {
       "name": "Golias",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGoliath0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"goliath-traits\">Traços dos Golias</h3><p><strong>Tipo de Criatura: </strong>Humanoide</p><p><strong>Tamanho: </strong>Médio (de 2 a 2,5 metros de altura)</p><p><strong>Deslocamento:</strong> 10,5 metros</p><p>Como um golias, você tem os seguintes traços especiais.</p><p><strong>Ancestralidade Gigante.</strong> Você é descendente de Gigantes. Escolha um dos seguintes benefícios — um benefício sobrenatural de sua ancestralidade; você pode usar o benefício escolhido um número de vezes igual ao seu Bônus de Proficiência, e você restaura todos os usos gastos quando completa um Descanso Longo:</p><p><strong>Caminhar nas Nuvens (gigante das nuvens). </strong>Como uma Ação Bônus, você se teleporta magicamente até 9 metros para um espaço desocupado à sua vista.</p><p><strong>Ardor do Fogo (gigante do fogo).</strong> Ao atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d10 pontos de dano Ígneo a esse alvo.</p><p><strong>Frio Congelante (gigante do gelo).</strong> Ao atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode infligir 1d6 pontos de dano Gélido a esse alvo e reduzir o Deslocamento dele em 3 metros até o início do seu próximo turno.</p><p><strong>Queda da Colina (gigante da colina). </strong>Ao atingir uma criatura Grande ou menor com uma jogada de ataque e causar dano a ela, você pode impor a esse alvo a condição &Reference[Prone].</p><p><strong>Resistência da Pedra (gigante da pedra).</strong> Ao sofrer dano, pode executar uma Reação para jogar 1d12. Adicione seu modificador de Constituição ao número obtido e reduza o dano desse total.</p><p><strong>Trovão da Tempestade (gigante da tempestade).</strong> Ao sofrer dano de uma criatura a até 18 metros de você, você pode executar uma Reação para causar 1d8 pontos de dano Trovejante a essa criatura.</p><p><strong>Forma Grande.</strong> A partir do nível 5 de personagem, você pode alterar seu tamanho para Grande como uma Ação Bônus se estiver em um espaço grande o suficiente. Essa transformação se mantém por 10 minutos ou até que você a encerrar (nenhuma ação é necessária). Pela duração, você tem Vantagem em testes de Força, e seu Deslocamento aumenta em 3 metros. Após usar este traço, você não pode utilizá-lo novamente até completar um Descanso Longo.</p><p><strong>Porte Poderoso.</strong> Você tem Vantagem em qualquer teste de atributo que realizar para encerrar a condição Imobilizado. Você também conta como um tamanho maior ao determinar sua capacidade de carga.</p>",
-      "subtype": "Golias",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGoliath0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"goliath-traits\">Traços de Golias</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Médio (de 2 a 2,5 metros de altura)<br><strong>Deslocamento:</strong> 10,5 metros</p><p>Como um golias, você tem os seguintes traços especiais.</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptGiantAnces caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptLargeForm0 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptPowerfulBu caption=false cite=false nameStyle=inline]</p></div>",
       "advancement": {
         "LETPMtBLvmzWUUb0": {
-          "hint": "Médio (de 2 a 2,5 metros de altura)"
+          "hint": "<p>Médio (de 2 a 2,5 metros de altura)</p>"
         },
         "Goliath Traits": {
-          "title": "Traços de Golias"
-        },
-        "Giant Ancestry": {
-          "title": "Ancestralidade Gigante",
-          "hint": "Você descende dos gigantes. Escolha um dos seguintes benefícios como uma vantagem da sua ancestralidade. Você pode usar o benefício escolhido um número de vezes igual a seu bônus de proficiência e recupera todos os usos ao terminar um descanso longo."
+          "name": "Traços de Golias"
         }
       }
     },
     "phbspHalfling000": {
       "name": "Pequenino",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHalfling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"halfling-traits\">Traços Raciais dos Pequeninos/h3><p><strong>Tipo de Criatura: </strong>Humanoide</p><p><strong>Tamanho: </strong>Pequeno (de 0,5 a 1 metro de altura)</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um pequenino, você tem os seguintes traços especiais.</p><p><strong>Corajoso.</strong> Você tem Vantagem nas salvaguardas que realizar para evitar ou encerrar a condição Amedrontado.</p><p><strong>Agilidade Pequenina.</strong> Você pode se mover pelo espaço de qualquer criatura que seja um tamanho maior que você, mas você não pode parar no mesmo espaço.</p><p><strong>Sorte.</strong> Ao tirar 1 no D20 de um Teste de D20, você pode jogar novamente o dado e deve usar a nova jogada.</p><p><strong>Furtividade Natural.</strong> Você pode executar a ação Esconder m</p>",
-      "subtype": "Pequenino",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHalfling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"halfling-traits\">Traços de Pequenino</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Pequeno (de 0,5 a 1 metro de altura)<br><strong>Deslocamento:</strong> 9 metros</p><p>Como um pequenino, você tem os seguintes traços especiais.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptBrave00000 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptHalflingNi caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptLuck000000 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptNaturallyS caption=false cite=false nameStyle=inline]</p>",
       "advancement": {
         "GYp1vi82hSEoe3mO": {
-          "hint": "Pequeno (de 0,5 a 1 metro de altura)."
+          "hint": "<p>Pequeno (de 0,5 a 1 metro de altura)</p>"
         },
         "Halfling Traits": {
-          "title": "Traços de Pequenino"
-        }
-      }
-    },
-    "phbspHighElf0000": {
-      "name": "Elfo, Alto",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspElf00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"high-elves\">Altos Elfos</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHighElf0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"elf-traits\">Traços Raciais dos Elfos</h3><p><strong>Tipo de Criatura:</strong> Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,5 a 1,8 metro de altura)</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um elfo, você possui esses traços especiais.</p><p><strong>Ancestralidade Feérica.</strong> Você tem vantagem em salvaguardas para evitar ou encerrar a condição enfeitiçado.</p><p><strong>Linhagem Élfica. </strong>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais.</p><p>Quando você atingte os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem esta magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Carisma, Inteligência ou Sabedoria são seu atributo de conjuração para as magias que você conjura com este traço (escolha a habilidade ao selecionar a linhagem).</p><table><caption>Traços de Linhagem de Alto Elfo</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Você sabe o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{prestidigitação arcana}. Sempre que você terminar um descanso longo, você pode substituir esse truque por outro da @UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{lista de magias de mago}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detectar magia}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Passo nebuloso}</td></tr></tbody></table><p><strong>Sentidos Aguçados.</strong> Você tem proficiência na perícia Intuição, Percepção ou Sobrevivência.</p><p><strong>Transe.</strong> Você não precisa dormir, e magia não pode fazer você dormir. Você pode concluir um descanso longo em 4 horas se passar essas horas meditando em transe, durante o qual você se mantém consciente.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p>",
-      "subtype": "Elfo",
-      "advancement": {
-        "5w2FaHXRKiN7v1rE": {
-          "hint": "Médio (de 1,5 a 1,8 metro de altura)."
-        },
-        "Elf Traits": {
-          "title": "Traços de Elfo"
-        },
-        "Keen Senses": {
-          "title": "Sentidos Aguçados",
-          "hint": "Você tem proficiência nas perícias Intuição, Percepção ou Sobrevivência."
-        },
-        "High Elf Traits": {
-          "title": "Traços de Alto Elfo",
-          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos para seu atributo de conjuração."
+          "name": "Traços de Pequenino"
         }
       }
     },
     "phbspHuman000000": {
       "name": "Humano",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHuman000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"human-traits\">Traços Raciais Humanos</h3><p><strong>Tipo de Criatura: </strong>Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 0,5 a 1,2 metro de altura), escolhido ao selecionar esta espécie</p><p><strong>Deslocamento: </strong>9 metros</p><p>Como um humano você tem os seguintes traços especiais.</p><p><strong>Engenhoso. </strong>Você ganha inspiração heroica sempre que você terminar um descanso longo.</p><p><strong>Hábil. </strong>Você ganha proficiência em uma perícia, à sua escolha.</p><p><strong>Versátil.</strong> Você ganha um talento de origem, à sua escolha (veja capítulo 5). Habilidoso é recomendável.</p>",
-      "subtype": "Humano",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHuman000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"human-traits\">Traços de Humano</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 0,5 a 1,2 metro de altura), escolhido ao selecionar esta espécie<br><strong>Deslocamento:</strong> 9 metros</p><p>Como um humano, você tem os seguintes traços especiais.</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptResourcefu caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptSkillful00 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptVersatile0 caption=false cite=false nameStyle=inline]</p></div>",
       "advancement": {
         "dLxv96vt2B2KOEe2": {
-          "hint": "Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 0,5 a 1,2 metro de altura), escolhido ao selecionar esta espécie"
+          "hint": "<p>Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 0,5 a 1,2 metro de altura), escolhido ao selecionar esta espécie</p>"
         },
         "Human Traits": {
-          "title": "Traços de Humano"
-        },
-        "Skillful": {
-          "title": "Hábil",
-          "hint": "Você ganha proficiência em uma perícia, à sua escolha."
-        },
-        "Versatile": {
-          "title": "Versátil",
-          "hint": "Você ganha um talento de origem, à sua escolha. Habilidoso é recomendável."
-        }
-      }
-    },
-    "phbspInfernalTie": {
-      "name": "Tiferino Infernal",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"infernal\">Infernal</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspInfernalTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Traços de Tiferino</h3><p><strong>Tipo de Criatura:</strong> Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 1 a 1,3 metro de altura), escolhido ao selecionar esta espécie</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um tiferino, você tem estes traços especiais.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p><p><strong>Legado Ínfero.</strong> Você é o portador de um legado que lhe confere poderes sobrenaturais.</p><p>Ao atingir os níveis de personagem 3 e 5, você aprende magias de círculo superior, conforme indicado na tabela. Essas magias estão sempre preparadas e podem ser conjuradas uma vez sem usar um espaço de magia, sendo restauradas quando completa um Descanso Longo. Além disso, você pode conjurá-las utilizando qualquer espaço de magia que possua do círculo correspondente. Atributos como Inteligência, Sabedoria ou Carisma servem como seu atributo de conjuração para essas magias (escolha um atributo ao selecionar o legado).</p><p><strong>Presença Sobrenatual.</strong> Você conhece o truque@UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{taumaturgia}. Ao conjurar com este traço, a magia usa o mesmo atributo de conjuração que você usa para sua Característica Legado Ínfero.</p><table><caption>Legados Ínferos</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Você tem Resistência a dano Ígneo. Você também conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplFireBolt00]{raio de fogo}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplHellishReb]{Repreensão Infernal}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Escuridão}</td></tr></tbody></table>",
-      "subtype": "Tiferino",
-      "advancement": {
-        "lskxIeib6rIreZ1h": {
-          "hint": "Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 1 a 1,2 metro de altura)."
-        },
-        "Tiefling Traits": {
-          "title": "Traços de Tiferino"
-        },
-        "Otherworldly Presence": {
-          "title": "Presença Sobrenatural"
-        },
-        "Infernal Tiefling Traits": {
-          "title": "Traços de Tiferino Infernal",
-          "hint": "Você tem resistência a dano Fire."
-        },
-        "gMovXMwHeD9cCL99": {
-          "title": "Traços de Tiferino Infernal",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
-        },
-        "ol3SWLw2FTNEiXrb": {
-          "title": "Traços de Tiferino Infernal",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
-        },
-        "cj8h25IH0Zvdy3Bm": {
-          "title": "Traços de Tiferino Infernal",
-          "hint": "Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço."
+          "name": "Traços de Humano"
         }
       }
     },
     "phbspOrc00000000": {
       "name": "Orc",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspOrc00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"orc-traits\">Traços de Orc</h3><p><strong>Tipo de Criatura: </strong>Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,8 a 2 metros de altura)</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um orc, você possui esses traços especiais.</p><p><strong>Surto de Adrenalina. </strong>Você pode executar a ação Correr como uma Ação Bônus. Ao executar isso, você adquire um número de Pontos de Vida Temporários igual ao seu Bônus de Proficiência. Você pode usar este traço um número de vezes igual ao seu Bônus de Proficiência, e você restaura todos os usos gastos quando completa um Descanso Curto ou Longo.</p><p><strong>Visão no Escuro.</strong> Você tem visão no escuro com distância de 36 metros.</p><p><strong>Resistência Implacável.</strong> Ao ser reduzido a 0 Pontos de Vida, mas não morto imediatamente, você fica com 1 Ponto de Vida. Após usar este traço, você não pode fazê-lo novamente até completar um Descanso Longo.</p>",
-      "subtype": "Orc",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspOrc00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"orc-traits\">Traços de Orc</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Médio (de 1,8 a 2 metros de altura)<br><strong>Deslocamento:</strong> 9 metros</p><p>Como um orc, você possui estes traços especiais.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptAdrenaline caption=false cite=false nameStyle=inline]</p><p><em><strong>Visão no Escuro.</strong></em><strong> </strong>Você tem &amp;Reference[Darkvision] com distância de 36 metros.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptRelentless caption=false cite=false nameStyle=inline]</p>",
       "advancement": {
         "B2sUOuY0KhoULqlX": {
-          "hint": "Médio (de 1,8 a 2 metros de altura)"
+          "hint": "<p>Médio (de 1,8 a 2 metros de altura)</p>"
         },
         "Orc Traits": {
-          "title": "Traços de Orc"
-        }
-      }
-    },
-    "phbspRockGnome00": {
-      "name": "Gnomo das Rochas",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGnome000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"gnome-traits\">Traços de Gnomo</h3><p><strong>Tipo de Criatura: </strong>Humanoide</p><p><strong>Tamanho: </strong>Pequeno (de 1 a 1,3 metro de altura)</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um gnomo, você tem os seguintes traços especiais.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p><p><strong>Astúcia Gnômica.</strong> Você tem Vantagem em salvaguardas de Inteligência, Sabedoria e Carisma.</p><p><strong>Linhagem Gnômica.</strong> Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais. Seja qual fora linhagem que você escolher, sua escolha determina se Inteligência, Sabedoria ou Carisma é seu atributo de conjuração para as magias desse traço (escolha o atributo quando selecionar a linhagem):</p><p><strong>Gnomo das Rochas.</strong> Você sabe os truques @UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{reparar} e @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{prestidigitação arcana}. Além disso, você pode gastar 10 minutos conjurando <em>prestidigitação arcana</em> para fabricar um dispositivo mecânico minúsculo (CA 5, 1 PV), como um brinquedo, isqueiro mecânico ou caixa de música. Ao fabricar o dispositivo, você determina a função dele escolhendo um efeito de <em>prestidigitação arcana</em>; o dispositivo produz esse efeito sempre que você ou outra criatura executa uma Ação Bônus para ativá-lo com um toque. Se o efeito escolhido tiver opções possíveis, você escolhe uma dessas opções para o dispositivo ao fabricá-lo. Por exemplo, se você escolher o efeito de Brincar com Fogo da magia, você determina se o dispositivo acende ou extingue fogo; o dispositivo não faz ambas as coisas. Você pode ter três desses dispositivos ao mesmo tempo, e cada um se desfaz 8 horas após ser fabricado ou quando você o desmonta com um toque como uma ação Usar Objeto.</p>",
-      "subtype": "Gnomo",
-      "advancement": {
-        "O7gYRGMSW3atQ2Yc": {
-          "hint": "Pequeno (de 1 a 1,2 metro de altura)."
-        },
-        "Gnome Traits": {
-          "title": "Traços de Gnomo"
-        },
-        "Rock Gnome Traits": {
-          "title": "Traços de Gnomo das Rochas",
-          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos para seu atributo de conjuração."
-        }
-      }
-    },
-    "phbspWoodElf0000": {
-      "name": "Elfo Silvestre",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspElf00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"wood-elves\">Elfos Silvestres</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspWoodElf0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"elf-traits\">Traços Raciais dos Elfos</h3><p><strong>Tipo de Criatura:</strong> Humanoide</p><p><strong>Tamanho: </strong>Médio (de 1,5 a 1,8 metro de altura)</p><p><strong>Deslocamento:</strong> 9 metros</p><p>Como um elfo, você possui esses traços especiais.</p><p><strong>Visão no Escuro. </strong>Você tem visão no escuro com distância de 18 metros.</p><p><strong>Linhagem Élfica. </strong>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais.</p><p>Quando você atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Carisma, Inteligência ou Sabedoria são seu atributo de conjuração para as magias que você conjura com este traço (escolha a habilidade ao selecionar a linhagem).</p><table><caption>Características de Linhagem de Elfo Silvestre</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Seu deslocamento aumenta para 10,5 metros. Você também sabe o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{arte druídica}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplLongstride]{Passos Largos}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{Passo sem Rastro}</td></tr></tbody></table><p><strong>Ancestralidade Feérica.</strong> Você tem vantagem em salvaguardas para evitar ou encerrar a condição enfeitiçado.</p><p><strong>Sentidos Aguçados.</strong> Você tem proficiência na perícia Intuição, Percepção ou Sobrevivência.</p><p><strong>Transe.</strong> Você não precisa dormir, e magia não pode fazer você dormir. Você pode concluir um descanso longo em 4 horas se passar essas horas meditando em transe, durante o qual você se mantém consciente.</p>",
-      "subtype": "Elfo",
-      "advancement": {
-        "5w2FaHXRKiN7v1rE": {
-          "hint": "Médio (de 1,5 a 1,8 metro de altura)."
-        },
-        "Elf Traits": {
-          "title": "Traços de Elfo"
-        },
-        "Wood Elf Traits": {
-          "title": "Traços de Elfo Silvestre"
-        },
-        "FRJszO7cYchbaGzt": {
-          "title": "Traços de Elfo Silvestre",
-          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos para seu atributo de conjuração."
-        },
-        "zFsEPXauTgmYxqiJ": {
-          "title": "Traços de Elfo Silvestre",
-          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos para seu atributo de conjuração."
-        },
-        "Keen Senses": {
-          "title": "Sentidos Aguçados",
-          "hint": "Você tem proficiência nas perícias Intuição, Percepção ou Sobrevivência."
+          "name": "Traços de Orc"
         }
       }
     },
     "phbsptAbyssalLeg": {
-      "name": "Legado Infernal Abissal",
-      "description": "<p>Você é o portador de um legado que lhe confere poderes sobrenaturais.</p><p>Ao atingir os níveis de personagem 3 e 5, você aprende magias de círculo superior, conforme indicado na tabela. Essas magias estão sempre preparadas e podem ser conjuradas uma vez sem usar um espaço de magia, sendo restauradas quando completa um Descanso Longo. Além disso, você pode conjurá-las utilizando qualquer espaço de magia que possua do círculo correspondente. Atributos como Inteligência, Sabedoria ou Carisma servem como seu atributo de conjuração para essas magias (escolha um atributo ao selecionar o legado).</p><h3 data-anchor=\"abyssal\">Abyssal</h3><p>A entropia do Abismo, o caos do Pandemônio e o desespero de Carceri chamam os tiferinos que  possuem o legado abissal. Chifres, pelos, presas e odores peculiares são características físicas comuns desses tiferinos, a maioria dos quais tem o sangue de demônios correndo em suas veias.</p><table><caption>Traços do Legado Abissal</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Você tem Resistência a dano venenoso. Você também conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplPoisonSpra]{rajada de veneno}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofSickn]{Raio nauseante}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{Imobilizar pessoa}</td></tr></tbody></table><section class=\"secret\" id=\"secret-AZFLMUN7pgAxMG7Q\"><p><strong>Nota do Foundry</strong></p><p>A Resistência e as magias são concedidas a você automaticamente, e você será solicitado a escolher o atributo de conjuração durante o avanço de nível.</p></section>",
-      "requirements": "Tiferino"
+      "name": "Abissal",
+      "description": "<table><caption><p>Traços do Legado Abissal</p></caption><thead><tr><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>Você tem &amp;Reference[Resistance] a dano venenoso. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplPoisonSpra]{rajada de veneno}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofSickn]{raio nauseante}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{imobilizar pessoa}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiferino",
+      "advancement": {
+        "V8h8fLg4XG1QGewy": {
+          "hint": "<p>Você tem Resistência a dano venenoso.</p>"
+        },
+        "Abyssal Traits": {
+          "name": "Traços Abissais"
+        }
+      }
     },
     "phbsptAdrenaline": {
       "name": "Surto de Adrenalina",
-      "description": "<p>Você pode executar a ação Correr como uma Ação Bônus. Ao executar isso, você adquire um número de Pontos de Vida Temporários igual ao seu Bônus de Proficiência. Você pode usar este traço um número de vezes igual ao seu Bônus de Proficiência, e você restaura todos os usos gastos quando completa um Descanso Curto ou Longo.</p>",
+      "description": "<p>Você pode executar a ação &amp;Reference[Dash] como uma ação bônus. Ao fazê-lo, você ganha um número de pontos de vida temporários igual ao seu bônus de proficiência. Você pode usar este traço um número de vezes igual ao seu bônus de proficiência e recupera todos os usos gastos ao terminar um descanso curto ou longo.</p>",
       "requirements": "Orc",
       "activities": {
-        "Adrenaline Rush: Dash": {
+        "jN5Zo6mDXll3c4Cz": {
           "name": "Surto de Adrenalina: Correr"
         }
       }
     },
     "phbsptBrave00000": {
       "name": "Corajoso",
-      "description": "<p>Você tem Vantagem nas salvaguardas que realizar para evitar ou encerrar a condição &Reference[Frightened].</p>",
+      "description": "<p>Você tem vantagem em salvaguardas para evitar ou encerrar a condição &amp;Reference[Frightened apply=false].</p>",
       "requirements": "Pequenino"
     },
     "phbsptBreathWeap": {
       "name": "Sopro",
-      "description": "<p>Quando você executa a ação atacar em seu turno, você pode substituir um de seus ataques por uma exalação de energia mágica em um cone de 4,5 metros ou uma linha de 9 metros com 1,5 metro de largura (escolha a forma toda vez). Cada criatura nessa área deve fazer uma salvaguarda de Destreza (CD 8 mais seu modificador de Constituição e bônus de proficiência). Se falhar, a criatura sofre 1d10 pontos de dano do tipo determinado pelo seu traço Ancestralidade Dracônica. Em uma salvaguarda bem-sucedida, a criatura sofre metade do dano. Este dano aumenta em 1d10 quando você alcança os níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10). Você pode usar seu Sopro um número de vezes igual a seu bônus de proficiência e recupera todos os usos ao terminar um descanso longo.</p><section class=\"secret\" id=\"secret-iuhfGfxgl8GeYWBf\"><p><strong>Nota do Foundry</strong></p><p>As atividades <strong>Sopro (Cone)</strong> e <strong>Sopro (Linha)</strong> estão ambas configuradas de acordo com seu modelo e incluem o tipo de dano. O dano também aumenta à medida que você sobe de nível.</p><p>Você pode selecionar o tipo de dano na caixa de diálogo do lançamento de dano. O sistema lembrará sua escolha posteriormente. Você pode editar as atividades para remover os outros tipos de dano e assim pular essa etapa.</p></section>",
+      "description": "<p>Quando você executa a ação atacar em seu turno, você pode substituir um de seus ataques por uma exalação de energia mágica em um cone de 4,5 metros ou em uma linha de 9 metros com 1,5 metro de largura (escolha a forma toda vez).</p><p>Cada criatura nessa área deve fazer uma salvaguarda de Destreza (CD 8 mais seu modificador de Constituição e bônus de proficiência). Se falhar, a criatura sofre 1d10 pontos de dano do tipo determinado pelo seu traço Ancestralidade Dracônica. Em uma salvaguarda bem-sucedida, a criatura sofre metade do dano.</p><p>Este dano aumenta em 1d10 quando você alcança os níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10). Você pode usar seu Sopro um número de vezes igual ao seu bônus de proficiência e recupera todos os usos gastos ao terminar um descanso longo.</p>",
       "requirements": "Draconato",
       "activities": {
-        "Breath Weapon (Cone)": {
-          "name": "Sopro (Cone)"
+        "4sH1AHKZndhRFTkD": {
+          "name": "Exalar em Cone"
         },
-        "Breath Weapon (Line)": {
-          "name": "Sopro (Linha)"
+        "aZ8ttfiUNwht6Xtz": {
+          "name": "Exalar em Linha"
         }
       }
     },
     "phbsptChthonicLe": {
-      "name": "Legado Infernal Ctônico",
-      "description": "<p>Você recebeu um legado que lhe concede habilidades sobrenaturais.</p><p>Quando seu personagem atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem esta magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Inteligência, Sabedoria ou Carisma são seu atributo de conjuração para as magias que você conjura com este traço (escolha o atributo ao selecionar o legado).</p><h3 data-anchor=\"chthonic\">Chthonic</h3><p>Os tiferinos que possuem o legado ctôníco sentem não apenas a atração de Carceri, mas também a ganância de Gehenna e a escuridão de Hades. A aparência de alguns desses tiferinos é cadavérica. Outros possuem a beleza sobrenatural de um súcubo ou têm características físicas em comum com uma megera da noite, um yugoloth ou algum outro ancestral ínfero neutro e mau.</p><table><caption>Traços do Legado Ctônico</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Você tem resistência a dano necrótico. Você também conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplChillTouch]{Toque necrótico}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFalseLife0]{Vitalidade vazia}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofEnfee]{Raio do enfraquecimento}</td></tr></tbody></table><section class=\"secret\" id=\"secret-GmBAOZVbkBYItbCL\"><p><strong>Nota do Foundry</strong></p><p>A Resistência e as magias são concedidas a você automaticamente, e você será solicitado a escolher o atributo de conjuração durante o avanço de nível.</p></section>",
-      "requirements": "Tiferino"
+      "name": "Ctônico",
+      "description": "<table><caption><p>Traços do Legado Ctônico</p></caption><thead><tr><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>Você tem &amp;Reference[Resistance] a dano necrótico. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplChillTouch]{toque necrótico}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFalseLife0]{vitalidade vazia}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofEnfee]{raio do enfraquecimento}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiferino",
+      "advancement": {
+        "O6M9VGAwHx9Kkfhj": {
+          "hint": "<p>Você tem Resistência a dano necrótico.</p>"
+        },
+        "Chthonic Traits": {
+          "name": "Traços Ctônicos"
+        }
+      }
     },
     "phbsptCloudsJaun": {
-      "name": "Caminhar nas Nuvens",
-      "description": "<p>Como uma Ação Bônus, você se teleporta magicamente até 9 metros para um espaço desocupado à sua vista.</p>",
-      "requirements": "Golias (Gigante das Nuvens)",
+      "name": "Caminhar nas Nuvens (Gigante das Nuvens)",
+      "description": "<p>Como uma ação bônus, você se teleporta magicamente até 9 metros para um espaço desocupado que você possa ver.</p>",
+      "requirements": "Golias",
       "activities": {
-        "Cloud's Jaunt": {
-          "name": "Caminhar nas Nuvens",
-          "target": "Espaço desocupado"
+        "t4npBWLqABsnPZwL": {
+          "name": "Caminhar nas Nuvens"
         }
       }
     },
     "phbsptDraconicFl": {
       "name": "Voo Dracônico",
-      "description": "<p>Ao atingir o 5º nível de personagem, você pode canalizar magia dracônica para voar temporariamente. Como uma ação bônus, asas espectrais brotam das suas costas e duram 10 minutos, até que você as retraia (nenhuma ação necessária) ou obtenha a condição incapacitado. Durante esse tempo, você tem deslocamento de voo igual ao seu deslocamento natural. Suas asas parecem ser feitas da mesma energia que seu Sopro. Uma vez que você usar este traço, não poderá usá- lo novamente até terminar um descanso longo.</p><section id=\"secret-pP4PH5jVYBp1OEa3\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect for tracking but it does not automatically grant the Fly Speed.</p></section>",
-      "requirements": "Draconato",
+      "description": "<p>Ao atingir o 5º nível de personagem, você pode canalizar magia dracônica para voar temporariamente. Como uma ação bônus, asas espectrais brotam das suas costas e duram 10 minutos, até que você as retraia (nenhuma ação necessária) ou obtenha a condição incapacitado. Durante esse tempo, você tem deslocamento de voo igual ao seu deslocamento. Suas asas parecem ser feitas da mesma energia que seu Sopro. Uma vez que você usar este traço, não poderá usá-lo novamente até terminar um descanso longo.</p>",
       "activities": {
-        "Draconic Flight": {
-          "name": "Voo Dracônico"
-        }
-      },
-      "effects": {
-        "Draconic Flight": {
+        "FrsJbUcch66Cr7OZ": {
           "name": "Voo Dracônico"
         }
       }
     },
     "phbsptDrowElfLin": {
-      "name": "Linhagem Élfica Drow",
-      "description": "<p>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais.</p><p>Quando você atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Carisma, Inteligência ou Sabedoria são seu atributo de conjuração para as magias que você conjura com este traço (escolha a habilidade ao selecionar a linhagem).</p><h3>Características de Linhagem Drow</h3><table><thead><tr><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>A distância da sua Visão no Escuro aumenta para 36 metros. Você também sabe o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{luzes dançantes}.</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Fogo das Fadas}</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Escuridão}</p></td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota do Foundry</strong></p><p>Você receberá automaticamente as características e magias correspondentes ao selecionar a espécie e à medida que subir de nível.</p></section>",
-      "requirements": "Elfo (Drow)"
-    },
-    "phbsptDwarvenRes": {
-      "name": "Resiliência Anã",
-      "description": "<p>Você tem Resistência a Dano Venenoso. Você também tem Vantagem nas salvaguardas que realizar para evitar ou encerrar a condição Envenenado.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Você receberá automaticamente resistência ao dano por veneno, mas não terá vantagem nas salvaguardas para evitar ou encerrar a condição de envenenado.</p></section>",
-      "requirements": "Anão"
-    },
-    "phbsptDwarvenTou": {
-      "name": "Tenacidade Anã",
-      "description": "<p>Seus Pontos de Vida máximos aumentam em 1, e mais 1 toda vez que você ganha um nível.</p><section class=\"secret\" id=\"secret-FK9DFLudP5EzEss9\"><p><strong>Nota do Foundry</strong></p><p>O aumento do máximo de Pontos de Vida é calculado automaticamente a cada nível.</p></section>",
-      "requirements": "Anão",
-      "effects": {
-        "Dwarven Toughness": {
-          "name": "Tenacidade Anã"
+      "name": "Drow",
+      "description": "<table><caption><p>Características da Linhagem Drow</p></caption><thead><tr><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>O alcance da sua &amp;Reference[Darkvision] aumenta para 36 metros. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{luzes dançantes}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{fogo das fadas}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{escuridão}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "Drow Traits": {
+          "name": "Traços de Drow"
         }
       }
     },
+    "phbsptDwarvenRes": {
+      "name": "Resiliência Anã",
+      "description": "<p>Você tem &amp;Reference[Resistance] a dano venenoso. Você também tem vantagem em salvaguardas para evitar ou encerrar a condição &amp;Reference[Poisoned apply=false].</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Você receberá automaticamente a Resistência a dano venenoso, mas não a vantagem em salvaguardas para evitar ou encerrar a condição envenenado.</p></section>",
+      "requirements": "Anão",
+      "advancement": {
+        "S3kro3b0bq0Ks6Y8": {
+          "hint": "<p>Você tem Resistência a dano venenoso.</p>"
+        }
+      }
+    },
+    "phbsptDwarvenTou": {
+      "name": "Tenacidade Anã",
+      "description": "<p>Seus pontos de vida máximos aumentam em 1, e aumentam em 1 novamente sempre que você ganha um nível.</p>",
+      "requirements": "Anão"
+    },
     "phbsptFeyAncestr": {
       "name": "Ancestralidade Feérica",
-      "description": "<p>Você tem vantagem em salvaguardas para evitar ou encerrar a condição &Reference[Charmed] .</p>",
+      "description": "<p>Você tem vantagem em salvaguardas para evitar ou encerrar a condição &amp;Reference[Charmed apply=false].</p>",
       "requirements": "Elfo"
     },
     "phbsptFiresBurn0": {
-      "name": "Ardor do Fogo",
-      "description": "<p>Ao atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d10 pontos de dano Ígneo a esse alvo.</p>",
-      "requirements": "Golias (Gigante do Fogo)",
+      "name": "Ardor do Fogo (Gigante do Fogo)",
+      "description": "<p>Ao acertar um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d10 pontos de dano ígneo a esse alvo.</p>",
+      "requirements": "Golias",
       "activities": {
-        "Burn": {
-          "name": "Ardor",
-          "condition": "Atingir um alvo com uma jogada de ataque e causar dano a ele"
+        "002cv19dj8WGzSl2": {
+          "name": "Ardor"
         }
       }
     },
     "phbsptForestGnom": {
-      "name": "Linhagem Gnômica Silvestre",
-      "description": "<p>Você conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplMinorIllus]{Ilusão Menor}. Você sempre tem a magia@UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Falar com Animais} preparada Você pode conjurá-la sem um espaço de magia um número de vezes igual ao seu bônus de proficiência, e recupera todos os usos gastos ao terminar um descanso longo. Você também pode usar quaisquer espaços de magia que possua para conjurar a magia.</p><section id=\"secret-CwVBuqSGI27gl6R9\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The free castings are included in the spell.</p></section>",
-      "requirements": "Gnomo (Silvestre)"
+      "name": "Gnomo Silvestre",
+      "description": "<p>Você sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMinorIllus]{ilusão menor}</em>. Você também sempre tem a magia <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{falar com animais}</em> preparada. Você pode conjurá-la sem um espaço de magia um número de vezes igual ao seu bônus de proficiência e recupera todos os usos gastos ao terminar um descanso longo. Você também pode usar quaisquer espaços de magia que possua para conjurar a magia.</p>",
+      "requirements": "Gnomo",
+      "advancement": {
+        "Cantrip": {
+          "name": "Truque"
+        },
+        "Spell": {
+          "name": "Magia"
+        }
+      }
     },
     "phbsptFrostsChil": {
-      "name": "Frio Congelante",
-      "description": "<p>Ao atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode infligir 1d6 pontos de dano Gélido a esse alvo e reduzir o Deslocamento dele em 3 metros até o início do seu próximo turno.</p><section id=\"secret-jxuUuY0r33aiP0zL\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Essa característica inclui um Efeito Ativo que pode ser usado para rastrear e reduz o deslocamento deles em 3.</p></section>",
-      "requirements": "Golias (Gigante do Gelo)",
+      "name": "Frio Congelante (Gigante do Gelo)",
+      "description": "<p>Ao acertar um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d6 pontos de dano gélido a esse alvo e reduzir o deslocamento dele em 3 metros até o início do seu próximo turno.</p>",
+      "requirements": "Golias",
       "activities": {
-        "Chill": {
-          "name": "Congelar",
-          "condition": "Atingir um alvo com uma jogada de ataque e causar dano a ele"
-        }
-      },
-      "effects": {
-        "Chilled": {
-          "name": "Congelado"
+        "6goWQaWLexUqgig8": {
+          "name": "Congelar"
         }
       }
     },
     "phbsptGiantAnces": {
       "name": "Ancestralidade Gigante",
-      "description": "<p>Você é descendente de Gigantes. Escolha um dos seguintes benefícios — um benefício sobrenatural de sua ancestralidade; você pode usar o benefício escolhido um número de vezes igual ao seu Bônus de Proficiência, e você restaura todos os usos gastos quando completa um Descanso Longo:</p><p><strong>Caminhar nas Nuvens (gigante das nuvens). </strong>Como uma Ação Bônus, você se teleporta magicamente até 9 metros para um espaço desocupado à sua vista.</p><p><strong>Ardor do Fogo (gigante do fogo).</strong> Ao atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d10 pontos de dano Ígneo a esse alvo.</p><p><strong>Frio Congelante (gigante do gelo).</strong> Ao atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode infligir 1d6 pontos de dano Gélido a esse alvo e reduzir o Deslocamento dele em 3 metros até o início do seu próximo turno.</p><p><strong>Queda da Colina (gigante da colina). </strong>Ao atingir uma criatura Grande ou menor com uma jogada de ataque e causar dano a ela, você pode impor a esse alvo a condição Caído.</p><p><strong>Resistência da Pedra (gigante da pedra).</strong> Ao sofrer dano, pode executar uma Reação para jogar 1d12. Adicione seu modificador de Constituição ao número obtido e reduza o dano desse total.</p><p><strong>Trovão da Tempestade (gigante da tempestade).</strong> Ao sofrer dano de uma criatura a até 18 metros de você, você pode executar uma Reação para causar 1d8 pontos de dano Trovejante a essa criatura.</p>",
-      "requirements": "Golias"
+      "description": "<p>Você descende dos gigantes. Escolha um dos seguintes benefícios, uma dádiva sobrenatural da sua ancestralidade; você pode usar o benefício escolhido um número de vezes igual ao seu bônus de proficiência e recupera todos os usos gastos ao terminar um descanso longo:</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptCloudsJaun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Caminhar nas Nuvens (Gigante das Nuvens)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiresBurn0 caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Ardor do Fogo (Gigante do Fogo)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFrostsChil caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Frio Congelante (Gigante do Gelo)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptHillsTumbl caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Queda da Colina (Gigante da Colina)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStonesEndu caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Resistência da Pedra (Gigante da Pedra)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStormsThun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Trovão da Tempestade (Gigante da Tempestade)}</p>",
+      "requirements": "Golias",
+      "advancement": {
+        "LrdYfRLrRlgsZrNn": {
+          "name": "Ancestralidade Gigante",
+          "hint": "<p>Você descende dos gigantes. Escolha um dos seguintes benefícios, uma dádiva sobrenatural da sua ancestralidade.</p>"
+        }
+      }
     },
     "phbsptGnomishCun": {
       "name": "Astúcia Gnômica",
-      "description": "<p>Você tem Vantagem em salvaguardas de Inteligência, Sabedoria e Carisma.</p>",
-      "requirements": "Gnomo",
-      "effects": {
-        "Gnomish Cunning": {
-          "name": "Astúcia Gnômica",
-          "description": "<p>Você tem Vantagem em salvaguardas de Inteligência, Sabedoria e Carisma.</p>"
-        }
-      }
+      "description": "<p>Você tem vantagem em salvaguardas de Inteligência, Sabedoria e Carisma.</p>",
+      "requirements": "Gnomo"
     },
     "phbsptHalflingNi": {
       "name": "Agilidade Pequenina",
-      "description": "<p>Você pode se mover pelo espaço de qualquer criatura que seja um tamanho maior que você, mas você não pode parar no mesmo espaço.</p>",
-      "requirements": "Pequenino",
-      "effects": {
-        "Halfling Nimbleness": {
-          "name": "Agilidade Pequenina"
+      "description": "<p>Você pode se mover através do espaço de qualquer criatura que seja um tamanho maior do que você, mas não pode parar no mesmo espaço.</p>",
+      "requirements": "Pequenino"
+    },
+    "phbsptHighElfLin": {
+      "name": "Alto Elfo",
+      "description": "<table><caption><p>Características da Linhagem de Alto Elfo</p></caption><thead><tr><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>Você sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{prestidigitação arcana}</em>. Sempre que terminar um descanso longo, você pode substituir esse truque por outro truque da lista de magias de Mago.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{detectar magia}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{passo nebuloso}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "High Elf Traits": {
+          "name": "Traços de Alto Elfo"
         }
       }
     },
-    "phbsptHighElfLin": {
-      "name": "Linhagem Élfica, Alto Elfo",
-      "description": "<p>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais.</p><p>Quando você atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Carisma, Inteligência ou Sabedoria são seu atributo de conjuração para as magias que você conjura com este traço (escolha a habilidade ao selecionar a linhagem).</p><table><caption>Linhagens Élficas</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Você sabe o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{prestidigitação arcana}. Sempre que você terminar um descanso longo, você pode substituir este truque por outro da lista de magias de Mago.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detectar Magia}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Passo nebuloso}</td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota do Foundry</strong></p><p>Você receberá automaticamente as habilidades e magias correspondentes ao selecionar a espécie e à medida que subir de nível.</p></section>",
-      "requirements": "Elfo (Alto)"
-    },
     "phbsptHillsTumbl": {
-      "name": "Queda da Colina",
-      "description": "<p>Ao atingir uma criatura Grande ou menor com uma jogada de ataque e causar dano a ela, você pode impor a esse alvo a condição &Reference[Prone].</p>",
-      "requirements": "Golias (Gigante da Colina)",
+      "name": "Queda da Colina (Gigante da Colina)",
+      "description": "<p>Ao acertar uma criatura Grande ou menor com uma jogada de ataque e causar dano a ela, você pode dar a esse alvo a condição &amp;Reference[Prone].</p>",
+      "requirements": "Golias",
       "activities": {
-        "Hill's Tumble": {
-          "name": "Queda da Colina",
-          "condition": "Atingir uma criatura Grande ou menor com uma jogada de ataque e causar dano a ela"
+        "I2wKOUDxhIb5hHb7": {
+          "name": "Queda da Colina"
         }
       }
     },
     "phbsptInfernalLe": {
-      "name": "Legado Ínfero, Infernal",
-      "description": "<p>Você é o portador de um legado que lhe confere poderes sobrenaturais.</p><p>Ao atingir os níveis de personagem 3 e 5, você aprende magias de círculo superior, conforme indicado na tabela. Essas magias estão sempre preparadas e podem ser conjuradas uma vez sem usar um espaço de magia, sendo restauradas quando completa um Descanso Longo. Além disso, você pode conjurá-las utilizando qualquer espaço de magia que possua do círculo correspondente. Atributos como Inteligência, Sabedoria ou Carisma servem como seu atributo de conjuração para essas magias (escolha um atributo ao selecionar o legado).</p><h3 data-anchor=\"infernal\">Infernal</h3><p>O legado infernal liga os tiferinos não apenas à Gehenna, mas também aos Nove Infernos e aos intensos campos de batalha de Aqueronte. Características físicas comuns incluem chifres, espinhos, caudas, olhos dourados e um leve odor de enxofre ou fumaça, sendo que a maioria desses tiferinos têm ancestrais diabólicos.</p><table><caption>Traços do Legado Infernal</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Você tem Resistência a dano Ígneo. Você também conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplFireBolt00]{raio de fogo}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplHellishReb]{Repreensão Infernal}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Escuridão}</td></tr></tbody></table><section class=\"secret\" id=\"secret-UpLnecebx3jeydEG\"><p><strong>Nota do Foundry</strong></p><p>A Resistência e as magias são concedidas a você automaticamente, e você será solicitado a escolher o atributo de conjuração durante o avanço de nível.</p></section>",
-      "requirements": "Tiferino"
+      "name": "Infernal",
+      "description": "<table><caption><p>Traços do Legado Infernal</p></caption><thead><tr><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>Você tem &amp;Reference[Resistance] a dano ígneo. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireBolt00]{raio de fogo}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHellishReb]{repreensão infernal}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{escuridão}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiferino",
+      "advancement": {
+        "9V9xGP0Fsqh3NDsB": {
+          "hint": "<p>Você tem Resistência a dano ígneo.</p>"
+        },
+        "Infernal Traits": {
+          "name": "Traços Infernais"
+        }
+      }
     },
     "phbsptKeenSenses": {
       "name": "Sentidos Aguçados",
-      "description": "<p>Você tem proficiência na perícia Intuição, Percepção ou Sobrevivência.</p><section id=\"secret-Tecxufp7EFDVqTEY\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Após selecionar essa espécie, será solicitado que você faça sua escolha.</p></section>",
-      "requirements": "Elfo"
+      "description": "<p>Você tem proficiência na perícia Intuição, Percepção ou Sobrevivência.</p>",
+      "requirements": "Elfo",
+      "advancement": {
+        "nccRK77cXNtEHCHX": {
+          "hint": "<p>Você tem proficiência na perícia Intuição, Percepção ou Sobrevivência.</p>"
+        }
+      }
     },
     "phbsptLargeForm0": {
       "name": "Forma Grande",
-      "description": "<p>A partir do nível 5 de personagem, você pode alterar seu tamanho para Grande como uma Ação Bônus se estiver em um espaço grande o suficiente. Essa transformação se mantém por 10 minutos ou até que você a encerrar (nenhuma ação é necessária). Pela duração, você tem Vantagem em testes de Força, e seu Deslocamento aumenta em 3 metros. Após usar este traço, você não pode utilizá-lo novamente até completar um Descanso Longo.</p><section class=\"secret\" id=\"secret-MnS2QCGjgh6nXxEa\"><p><strong>Nota do Foundry</strong></p><p>This feature includes an Active Effect which automates the increase to your Speed and the Advantage on Strength checks.</p></section>",
+      "description": "<p>A partir do 5º nível de personagem, você pode mudar seu tamanho para Grande como uma ação bônus, se estiver em um espaço grande o suficiente. A transformação dura 10 minutos ou até que você a encerre (nenhuma ação necessária). Durante esse período, você tem vantagem em testes de Força e seu &amp;Reference[Speed] aumenta em 3 metros. Uma vez que você usar este traço, não poderá usá-lo novamente até terminar um descanso longo.</p>",
       "requirements": "Golias",
       "activities": {
-        "Enlarge": {
-          "name": "Engrandecer"
-        }
-      },
-      "effects": {
-        "Large Form": {
-          "name": "Forma Grande",
-          "description": "<p>Pela duração, você tem Vantagem em testes de Força, e seu Deslocamento aumenta em 3 metros. Após usar este traço, você não pode utilizá-lo novamente até completar um Descanso Longo.</p>"
+        "5jJ0wfYo2b4k26Em": {
+          "name": "Aumentar"
         }
       }
     },
     "phbsptLuck000000": {
       "name": "Sorte",
-      "description": "<p>Ao tirar 1 no D20 de um Teste de D20, você pode jogar novamente o dado e deve usar a nova jogada.</p>",
-      "requirements": "Pequenino",
-      "effects": {
-        "Luck": {
-          "name": "Sorte"
-        }
-      }
+      "description": "<p>Ao tirar 1 no d20 em um &amp;Reference[D20 Test], você pode jogar o dado novamente, mas deverá usar o novo resultado.</p>",
+      "requirements": "Pequenino"
     },
     "phbsptNaturallyS": {
       "name": "Furtividade Natural",
-      "description": "<p>Você pode executar a ação &Reference[Hide] mesmo quando estiver encoberto apenas por uma criatura que seja pelo menos um tamanho maior que você.</p>",
+      "description": "<p>Você pode realizar a ação &amp;Reference[Hide] mesmo quando estiver obscurecido apenas por uma criatura com ao menos uma categoria de tamanho acima da sua.</p>",
       "requirements": "Pequenino"
     },
     "phbsptOtherworld": {
       "name": "Presença Sobrenatural",
-      "description": "<p>Você conhece o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{Taumaturgia}{taumaturgia}. Ao conjurar com este traço, a magia usa o mesmo atributo de conjuração que você usa para sua Característica Legado Ínfero.</p><section id=\"secret-i3PjM9HLuO2Xcae7\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Quando você receber essa magia, ela permitirá que você escolha seu atributo de conjuração.</p></section>",
-      "requirements": "Tiferino"
-    },
-    "phbsptPowerfulBu": {
-      "name": "Porte Poderoso",
-      "description": "<p>Você tem Vantagem em qualquer teste de atributo que realizar para encerrar a condição &Reference[Grappled apply=false]. Você também conta como um tamanho maior ao determinar sua capacidade de carga.</p><section class=\"secret\" id=\"secret-7qaTRjmRe4PD41G3\"><p><strong>Nota do Foundry</strong></p><p>Esse recurso inclui um Efeito Ativo que ajusta automaticamente o seu tamanho ao determinar a capacidade de carga.</p></section>",
-      "requirements": "Golias",
-      "effects": {
-        "Powerful Build": {
-          "name": "Porte Poderoso"
+      "description": "<p>Você sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{taumaturgia}</em>. Quando você o conjura usando este traço, a magia usa o mesmo atributo de conjuração usado para seu traço Legado Ínfero.</p>",
+      "requirements": "Tiferino",
+      "advancement": {
+        "Cantrip": {
+          "name": "Truque"
         }
       }
     },
+    "phbsptPowerfulBu": {
+      "name": "Porte Poderoso",
+      "description": "<p>Você tem vantagem em qualquer teste de atributo para encerrar a condição &amp;Reference[Grappled apply=false]. Você também conta como um tamanho maior ao determinar sua capacidade de carga.</p>",
+      "requirements": "Golias"
+    },
     "phbsptRelentless": {
       "name": "Resistência Implacável",
-      "description": "<p>Ao ser reduzido a 0 Pontos de Vida, mas não morto imediatamente, você fica com 1 Ponto de Vida. Após usar este traço, você não pode fazê-lo novamente até completar um Descanso Longo.</p>",
+      "description": "<p>Quando você for reduzido a 0 ponto de vida, mas não morrer imediatamente, pode ficar com 1 ponto de vida em vez disso. Uma vez que você usar este traço, não poderá usá-lo novamente até terminar um descanso longo.</p>",
       "requirements": "Orc",
       "activities": {
-        "Relentlessly Endure": {
-          "name": "Implacavelmente Resistente",
-          "condition": "Ao ser reduzido a 0 Pontos de Vida, mas não morto imediatamente"
+        "DULUqgjDy0u99UKM": {
+          "name": "Resistir Implacavelmente"
         }
       }
     },
     "phbsptResourcefu": {
       "name": "Engenhoso",
-      "description": "<p>Você ganha inspiração heroica sempre que você terminar um descanso longo.</p>",
+      "description": "<p>Você ganha @UUID[Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.AQ1oTG7jHy5kZuN9]{Inspiração Heroica} sempre que terminar um descanso longo.</p><section id=\"secret-76Fxj5ArEsAJk2ZO\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Usar a atividade desta característica não concede Inspiração Heroica automaticamente.</p></section>",
       "requirements": "Humano"
     },
     "phbsptRockGnomeL": {
-      "name": "Linhagem Gnômica, das Rochas",
-      "description": "<p>Você sabe os truques @UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{reparar} e @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{prestidigitação arcana}. Além disso, você pode gastar 10 minutos conjurando <em>prestidigitação arcana</em> para fabricar um dispositivo mecânico minúsculo (CA 5, 1 PV), como um brinquedo, isqueiro mecânico ou caixa de música. Ao fabricar o dispositivo, você determina a função dele escolhendo um efeito de <em>prestidigitação arcana</em>; o dispositivo produz esse efeito sempre que você ou outra criatura executa uma Ação Bônus para ativá-lo com um toque. Se o efeito escolhido tiver opções possíveis, você escolhe uma dessas opções para o dispositivo ao fabricá-lo. Por exemplo, se você escolher o efeito de Brincar com Fogo da magia, você determina se o dispositivo acende ou extingue fogo; o dispositivo não faz ambas as coisas. Você pode ter três desses dispositivos ao mesmo tempo, e cada um se desfaz 8 horas após ser fabricado ou quando você o desmonta com um toque como uma ação Usar Objeto.</p>",
-      "requirements": "Gnomo (Rochas)"
+      "name": "Gnomo das Rochas",
+      "description": "<p>Você sabe os truques <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{reparar}</em> e <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{prestidigitação arcana}</em>. Além disso, você pode passar 10 minutos conjurando <em>prestidigitação arcana</em> para criar um dispositivo mecânico Minúsculo (CA 5, 1 PV), como um brinquedo, pederneira ou caixa de música. Ao criar o dispositivo, você determina sua função escolhendo um efeito de <em>prestidigitação arcana</em>; o dispositivo produz esse efeito sempre que você ou outra criatura realizar uma ação bônus para ativá-lo com um toque. Se o efeito escolhido possuir opções, escolha uma delas para o dispositivo ao criá-lo. Por exemplo, se você escolher o efeito de acender/apagar da magia, você determina se o dispositivo acende ou apaga o fogo; o dispositivo não faz ambos. Você pode ter três desses dispositivos ao mesmo tempo, e cada um deles se desfaz 8 horas após sua criação ou quando você o desmonta com um toque com a ação &amp;Reference[Utilize].</p>",
+      "requirements": "Gnomo",
+      "advancement": {
+        "Cantrips": {
+          "name": "Truques"
+        }
+      }
     },
     "phbsptSkillful00": {
       "name": "Hábil",
-      "description": "<p>Você ganha proficiência em uma perícia, à sua escolha.</p><section id=\"secret-lvP62g2xTxkz2VN3\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Você será solicitado a fazer essa escolha ao selecionar esta espécie.</p></section>",
-      "requirements": "Humano"
+      "description": "<p>Você ganha proficiência em uma perícia, à sua escolha.</p>",
+      "requirements": "Humano",
+      "advancement": {
+        "Skillful": {
+          "name": "Hábil",
+          "hint": "<p>Você ganha proficiência em uma perícia, à sua escolha.</p>"
+        }
+      }
     },
     "phbsptStonecunni": {
       "name": "Conhecimento de Pedras",
-      "description": "<p>Como uma Ação Bônus, você adquire &Reference[Tremorsense] com um alcance de 18 metros por 10 minutos. Você deve estar em, ou tocar, uma superfície de pedra para usar a Sismiconsciência. A pedra pode ser natural ou trabalhada. Você pode usar essa Ação Bônus um número de vezes igual ao seu Bônus de Proficiência, e você restaura todos os usos gastos quando completa um Descanso Longo.</p><section class=\"secret\" id=\"secret-7BtT80083mC3Eavg\"><p><strong>Nota do Foundry</strong></p><p>Essa habilidade inclui os usos limitados e um Efeito Ativo que concede a você 18 metros de “Sismiconsciência”. Ela não atualiza automaticamente as configurações de visão do seu Token.</p></section>",
+      "description": "<p>Como uma ação bônus, você ganha &amp;Reference[Tremorsense] com distância de 18 metros por 10 minutos. Você deve estar em uma superfície de pedra ou tocando uma para usar essa sismiconsciência. A pedra pode ser natural ou trabalhada. Você pode usar esta ação bônus um número de vezes igual ao seu bônus de proficiência e recupera todos os usos gastos ao terminar um descanso longo.</p>",
       "requirements": "Anão",
       "activities": {
-        "Stonecunning": {
-          "name": "Conhecimento de Pedras"
-        }
-      },
-      "effects": {
-        "Stonecunning": {
+        "NTjnXm1AYqdOUJOB": {
           "name": "Conhecimento de Pedras"
         }
       }
     },
     "phbsptStonesEndu": {
-      "name": "Resistência da Pedra",
-      "description": "<p>Ao sofrer dano, pode executar uma Reação para jogar 1d12. Adicione seu modificador de Constituição ao número obtido e reduza o dano desse total.</p>",
-      "requirements": "Golias (Gigante da Pedra)",
-      "activities": {
-        "heal": {
-          "condition": "Ao sofrer dano"
-        }
-      }
+      "name": "Resistência da Pedra (Gigante da Pedra)",
+      "description": "<p>Ao sofrer dano, você pode usar uma reação para rolar 1d12. Adicione seu modificador de Constituição ao número rolado e reduza o dano por esse total.</p>",
+      "requirements": "Golias"
     },
     "phbsptStormsThun": {
-      "name": "Trovão da Tempestade",
-      "description": "<p>Ao sofrer dano de uma criatura a até 18 metros de você, você pode executar uma Reação para causar 1d8 pontos de dano Trovejante a essa criatura.</p>",
-      "requirements": "Golias (Gigante da Tempestade)",
+      "name": "Trovão da Tempestade (Gigante da Tempestade)",
+      "description": "<p>Ao sofrer dano de uma criatura a até 18 metros de você, você pode usar uma reação para causar 1d8 pontos de dano trovejante a essa criatura.</p>",
+      "requirements": "Golias",
       "activities": {
-        "Storm's Thunder": {
-          "name": "Trovão da Tempestade",
-          "condition": "Ao sofrer dano de uma criatura a até 18 metros de você"
+        "3eWfDnXfYJVJqT1z": {
+          "name": "Trovão da Tempestade"
         }
       }
     },
@@ -699,13 +478,149 @@
     },
     "phbsptVersatile0": {
       "name": "Versátil",
-      "description": "<p>Você ganha um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento de origem}, à sua escolha @UUID[Compendium.dnd5e.feats24.Item.phbftSkilled0000]{Habilidoso} é recomendado.</p><section id=\"secret-9E1yve6WHohyBage\" class=\"secret\"><p><strong>Nota do Foundry</strong></p><p>Será solicitado que você faça sua escolha ao selecionar esta espécie.</p></section>",
-      "requirements": "Humano"
+      "description": "<p>Você ganha um @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento de origem} à sua escolha. @UUID[Compendium.dnd5e.feats24.Item.phbftSkilled0000]{Habilidoso} é recomendado.</p>",
+      "requirements": "Humano",
+      "advancement": {
+        "Versatile": {
+          "name": "Versátil",
+          "hint": "<p>Você ganha um talento de origem à sua escolha. Habilidoso é recomendado.</p>"
+        }
+      }
     },
     "phbsptWoodElfLin": {
-      "name": "Linhagem Élfica, Elfo Silvestre",
-      "description": "<p>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais.</p><p>Quando você atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a habilidade de conjurá-la dessa forma ao final de um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Carisma, Inteligência ou Sabedoria são seu atributo de conjuração para as magias que você conjura com este traço (escolha a habilidade ao selecionar a linhagem).</p><table><caption>Características de Linhagem de Elfo Silvestre</caption><thead><tr><td>Nível 1</td><td>Nível 3</td><td>Nível 5</td></tr></thead><tbody><tr><td>Seu deslocamento aumenta para 10,5 metros. Você também sabe o truque @UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{arte druídica}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplLongstride]{Passos Largos}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{Passo sem Rastro}</td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota do Foundry</strong></p><p>Você receberá automaticamente as características e magias correspondentes ao selecionar a espécie e à medida que subir de nível.</p></section>",
-      "requirements": "Elfo (Silvestre)"
+      "name": "Elfo Silvestre",
+      "description": "<table><caption><p>Características da Linhagem de Elfo Silvestre</p></caption><thead><tr><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>Seu deslocamento aumenta para 10,5 metros. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{arte druídica}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLongstride]{passos largos}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{passo sem rastro}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "Wood Elf Traits": {
+          "name": "Traços de Elfo Silvestre"
+        },
+        "FRJszO7cYchbaGzt": {
+          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos como seu atributo de conjuração."
+        },
+        "zFsEPXauTgmYxqiJ": {
+          "hint": "Inteligência, Sabedoria ou Carisma podem ser escolhidos como seu atributo de conjuração."
+        }
+      }
+    },
+    "phbspElf00000000": {
+      "name": "Elfo",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspElf00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"drow\">Drow</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDrow0000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"high-elves\">Altos Elfos</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHighElf0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"wood-elves\">Elfos Silvestres</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspWoodElf0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"elf-traits\">Traços de Elfo</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Médio (de 1,5 a 1,8 metro de altura)<br><strong>Deslocamento:</strong> 9 metros</p><p>Como um elfo, você possui estes traços especiais.</p><p><em><strong>Visão no Escuro.</strong></em><strong> </strong>Você tem &amp;Reference[Darkvision] com distância de 18 metros.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptElvenLinea caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFeyAncestr caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptKeenSenses caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptTrance0000 caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "5w2FaHXRKiN7v1rE": {
+          "hint": "<p>Médio (de 1,5 a 1,8 metro de altura)</p>"
+        },
+        "Elf Traits": {
+          "name": "Traços de Elfo"
+        }
+      }
+    },
+    "phbspGnome000000": {
+      "name": "Gnomo",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGnome000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"gnome-traits\">Traços de Gnomo</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Pequeno (de 1 a 1,2 metro de altura)<br><strong>Deslocamento:</strong> 9 metros</p><p>Como um gnomo, você tem os seguintes traços especiais.</p><p><em><strong>Visão no Escuro.</strong></em><strong> </strong>Você tem Visão no Escuro com distância de 18 metros.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptGnomishCun caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptGnomishLin caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "O7gYRGMSW3atQ2Yc": {
+          "hint": "<p>Pequeno (de 1 a 1,2 metro de altura)</p>"
+        },
+        "Gnome Traits": {
+          "name": "Traços de Gnomo"
+        }
+      }
+    },
+    "phbspTiefling000": {
+      "name": "Tiferino",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"abyssal\">Abissal</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspAbyssalTief inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"chthonic\">Ctônico</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspChthonicTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"infernal\">Infernal</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspInfernalTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Traços de Tiferino</h3><p><strong>Tipo de Criatura:</strong> Humanoide<br><strong>Tamanho: </strong>Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 1 a 1,2 metro de altura), escolhido ao selecionar esta espécie<br><strong>Deslocamento:</strong> 9 metros</p><p>Como um tiferino, você tem os seguintes traços especiais.</p><p><em><strong>Visão no Escuro.</strong></em><strong> </strong>Você tem &amp;Reference[Darkvision] com distância de 18 metros.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiendishLe caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptOtherworld caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "lskxIeib6rIreZ1h": {
+          "hint": "<p>Médio (de 1,2 a 2 metros de altura) ou Pequeno (de 1 a 1,2 metro de altura), escolhido ao selecionar esta espécie</p>"
+        },
+        "Tiefling Traits": {
+          "name": "Traços de Tiferino"
+        }
+      }
+    },
+    "phbsptDraconiAnc": {
+      "name": "Ancestralidade Dracônica",
+      "description": "<p>Sua linhagem procede de um progenitor dragão. Escolha o tipo de dragão na tabela Ancestrais Dracônicos. Sua escolha afeta seus traços Sopro e Resistência a Dano, bem como sua aparência.</p><table><caption><p>Ancestrais Dracônicos</p></caption><thead><tr><th><p>Dragão</p></th><th><p>Tipo de Dano</p></th><th><p>Dragão</p></th><th><p>Tipo de Dano</p></th></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncBlac]{Negro}</p></td><td><p>Ácido</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncGold]{Ouro}</p></td><td><p>Ígneo</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncBlue]{Azul}</p></td><td><p>Elétrico</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncGree]{Verde}</p></td><td><p>Venenoso</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncBras]{Latão}</p></td><td><p>Ígneo</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncRed0]{Vermelho}</p></td><td><p>Ígneo</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncBron]{Bronze}</p></td><td><p>Elétrico</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncSilv]{Prata}</p></td><td><p>Gélido</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncCopp]{Cobre}</p></td><td><p>Ácido</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncWhit]{Branco}</p></td><td><p>Gélido</p></td></tr></tbody></table>",
+      "advancement": {
+        "XFXxfGcc0Z3nB070": {
+          "name": "Escolha a Ancestralidade",
+          "hint": "<p>Sua linhagem procede de um progenitor dragão. Escolha o tipo de dragão na tabela Ancestrais Dracônicos. Sua escolha afeta seus traços Sopro e Resistência a Dano, bem como sua aparência.</p>"
+        }
+      }
+    },
+    "phbsptDrgAncBlac": {
+      "name": "Ancestral Dracônico Negro",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncBlue": {
+      "name": "Ancestral Dracônico Azul",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncBras": {
+      "name": "Ancestral Dracônico de Latão",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncBron": {
+      "name": "Ancestral Dracônico de Bronze",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncCopp": {
+      "name": "Ancestral Dracônico de Cobre",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncGold": {
+      "name": "Ancestral Dracônico de Ouro",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncGree": {
+      "name": "Ancestral Dracônico Verde",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncRed0": {
+      "name": "Ancestral Dracônico Vermelho",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncSilv": {
+      "name": "Ancestral Dracônico de Prata",
+      "requirements": "Draconato"
+    },
+    "phbsptDrgAncWhit": {
+      "name": "Ancestral Dracônico Branco",
+      "requirements": "Draconato"
+    },
+    "phbsptElvenLinea": {
+      "name": "Linhagem Élfica",
+      "description": "<p>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais. Escolha uma linhagem da tabela Linhagens Élficas. Você ganha o benefício de 1º nível dessa linhagem.</p><p>Quando seu personagem atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia e recupera a habilidade de conjurá-la dessa forma ao terminar um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Inteligência, Sabedoria ou Carisma é seu atributo de conjuração para as magias que você conjura com este traço (escolha o atributo ao selecionar a linhagem).</p><table><caption><p>Linhagens Élficas</p></caption><thead><tr><td><p>Linhagem</p></td><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrowElfLin]{Drow}</p></td><td><p>O alcance da sua Visão no Escuro aumenta para 36 metros. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{luzes dançantes}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{fogo das fadas}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{escuridão}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptHighElfLin]{Alto Elfo}</p></td><td><p>Você sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{prestidigitação arcana}</em>. Sempre que terminar um descanso longo, você pode substituir esse truque por outro truque da lista de magias de Mago.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{detectar magia}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{passo nebuloso}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptWoodElfLin]{Elfo Silvestre}</p></td><td><p>Seu deslocamento aumenta para 10,5 metros. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{arte druídica}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLongstride]{passos largos}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{passo sem rastro}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "UXq1v36a9kxrZFZC": {
+          "name": "Escolha a Linhagem",
+          "hint": "<p>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais. Escolha uma linhagem da tabela Linhagens Élficas.</p>"
+        }
+      }
+    },
+    "phbsptFiendishLe": {
+      "name": "Legado Ínfero",
+      "description": "<p>Você recebeu um legado que lhe concede habilidades sobrenaturais. Escolha um legado da tabela Legados Ínferos. Você ganha o benefício de 1º nível do legado escolhido.</p><p>Quando seu personagem atinge os níveis 3 e 5, você aprende uma magia de círculo mais alto, como indicado na tabela. Você sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia e recupera a habilidade de conjurá-la dessa forma ao terminar um descanso longo. Você também pode conjurar a magia usando quaisquer espaços de magia do círculo apropriado que tiver. Inteligência, Sabedoria ou Carisma é seu atributo de conjuração para as magias que você conjura com este traço (escolha o atributo ao selecionar o legado).</p><table><caption><p>Legados Ínferos</p></caption><thead><tr><td><p>Legado</p></td><td><p>Nível 1</p></td><td><p>Nível 3</p></td><td><p>Nível 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptAbyssalLeg]{Abissal}</p></td><td><p>Você tem &amp;Reference[Resistance] a dano venenoso. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplPoisonSpra]{rajada de veneno}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofSickn]{raio nauseante}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{imobilizar pessoa}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptChthonicLe]{Ctônico}</p></td><td><p>Você tem &amp;Reference[Resistance] a dano necrótico. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplChillTouch]{toque necrótico}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFalseLife0]{vitalidade vazia}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofEnfee]{raio do enfraquecimento}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptInfernalLe]{Infernal}</p></td><td><p>Você tem &amp;Reference[Resistance] a dano ígneo. Você também sabe o truque <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireBolt00]{raio de fogo}</em>.</p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHellishReb]{repreensão infernal}</em></p></td><td><p><em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{escuridão}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiferino",
+      "advancement": {
+        "rQL2Qm4vq3c3DBDk": {
+          "name": "Escolha o Legado",
+          "hint": "<p>Você recebeu um legado que lhe concede habilidades sobrenaturais. Escolha um legado da tabela Legados Ínferos.</p>"
+        }
+      }
+    },
+    "phbsptGnomishLin": {
+      "name": "Linhagem Gnômica",
+      "description": "<p>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais. Qualquer que seja sua escolha, Inteligência, Sabedoria ou Carisma é seu atributo de conjuração para as magias que você conjura com este traço (escolha o atributo ao selecionar a linhagem).</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptForestGnom caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptRockGnomeL caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p></div>",
+      "requirements": "Gnomo",
+      "advancement": {
+        "wC1sjM4Uf7Bc9Gg3": {
+          "name": "Escolha a Linhagem",
+          "hint": "<p>Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais.</p>"
+        }
+      }
     }
   }
 }
